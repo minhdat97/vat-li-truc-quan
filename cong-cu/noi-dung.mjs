@@ -58,10 +58,10 @@ export const VIDEO = [
       ['Electron có tốc độ 4·10⁷ m/s bay vuông góc với từ trường 5·10⁻⁵ T. Tính bán kính quỹ đạo. Lấy m = 9,1·10⁻³¹ kg, e = 1,6·10⁻¹⁹ C.', 'Lực Lorentz đóng vai trò lực hướng tâm: evB = mv²/r, suy ra r = mv/(eB) = (9,1·10⁻³¹ × 4·10⁷) / (1,6·10⁻¹⁹ × 5·10⁻⁵) ≈ 4,6 m.'],
       ['Vì sao cực quang là một vòng quanh cực, không phải một đốm ngay tại cực?', 'Electron được tăng tốc ở đuôi từ rồi đi theo đường sức. Những đường sức ấy chạm khí quyển ở quanh vĩ độ từ 65° tới 70°, nối lại thành một vòng. Đường sức ở ngay cực thì kéo ra rất xa, ít electron được tăng tốc đi theo xuống.'],
     ] },
-  { ma: 'vi-sao-tau-thep-noi-duoc', ten: 'Vì sao tàu thép nổi được', lop: 'Lớp 8', cap: '2', giay: 200, anh: 13,
+  { ma: 'vi-sao-tau-thep-noi-duoc', ten: 'Vì sao tàu thép nổi được', lop: 'Lớp 8', cap: '2', giay: 200, anh: 13.8,
     hoi: 'Viên bi thép 10 gam chìm, con tàu thép 50 000 tấn lại nổi. Vì sao?',
     moTa: 'Lực đẩy Archimedes từ đâu ra, bằng bao nhiêu, và vì sao gò thép thành hộp rỗng thì nó nổi.',
-    alt: 'Con tàu chở hàng nổi trên mặt nước, bên cạnh là viên bi thép nằm dưới đáy bể',
+    alt: 'Viên bi thép chìm dưới đáy bể kính, bên cạnh là tàu chở container đang nổi trên biển, thấy cả phần vỏ đỏ chìm dưới nước',
     lienQuan: 'noi-hay-chim',
     cauHoi: [
       ['Hộp thép trong video nặng 78 N, đáy 30 cm × 30 cm, cao 20 cm. Chở thêm được nhiều nhất bao nhiêu ki-lô-gam thì nước chưa tràn vào? Lấy 1 kg nặng 10 N.', 'Thể tích hộp là 30 × 30 × 20 = 18 000 cm³ = 18 lít, nên lực đẩy lớn nhất là 180 N. Phần còn lại cho hàng: 180 − 78 = 102 N, tức là khoảng 10,2 kg.'],
