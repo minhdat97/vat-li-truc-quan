@@ -95,7 +95,7 @@ ghi('index.html', khung({ ten: `${TRANG.ten}: thí nghiệm ảo và video cho c
   <h1><span>Đoán trước.</span> <span>Làm thử.</span> <span>Rồi xem vì sao.</span></h1>
   <p>${TRANG.moTa.replace(/cấp (\d)/g, 'cấp&nbsp;$1')}</p>
 </div></div>
-<div class="day"><canvas aria-hidden="true"></canvas><button class="hat" aria-label="Gảy sợi dây"></button><p class="phu"><span class="khung" style="display:block">Kéo sợi dây rồi thả ra.</span></p></div>
+<div class="day"><canvas aria-hidden="true"></canvas><button class="hat" aria-label="Gảy sợi dây"></button><p class="loi-day" aria-live="polite">Kéo thử đi</p></div>
 <main class="khung">
   <div class="loc" role="group" aria-label="Chọn cấp học" hidden><button data-loc="" aria-pressed="true">Tất cả</button><button data-loc="2" aria-pressed="false">Cấp 2</button><button data-loc="3" aria-pressed="false">Cấp 3</button></div>
   <section class="muc" id="thi-nghiem"><h2>Thí nghiệm</h2><ul class="luoi">

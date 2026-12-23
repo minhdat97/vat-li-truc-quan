@@ -46,13 +46,13 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .mo span { white-space: nowrap; }
 .mo h1 { font-size: clamp(2.35rem, 6.6vw, 5.1rem); line-height: 1.08; letter-spacing: -.028em; max-width: 13em; padding-top: clamp(28px, 6vw, 76px); }
 .mo p { font-size: clamp(1.05rem, 1.6vw, 1.25rem); max-width: 34em; margin-top: 22px; }
-.day { position: relative; height: 240px; margin-top: -1px; background: linear-gradient(var(--vang) 111px, #fff 111px); }
+.day { position: relative; height: 212px; margin-top: -1px; background: linear-gradient(var(--vang) 111px, #fff 111px); }
 .day.san { background: none; }
 .day canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hat { position: absolute; left: 0; top: 0; width: 60px; height: 60px; margin: -30px 0 0 -30px; border: 0; padding: 0; background: none; border-radius: 50%; cursor: grab; touch-action: none; }
 .hat:active { cursor: grabbing; } .hat::before { content: ""; position: absolute; inset: 15px; border-radius: 50%; background: var(--muc); }
 .hat:focus-visible { border-radius: 50%; outline-offset: -8px; }
-.day .phu { position: absolute; bottom: 22px; left: 0; right: 0; pointer-events: none; }
+.loi-day { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } /* chữ thấy được do day.js vẽ trên dây */
 
 .loc { display: inline-flex; margin-bottom: 14px; }
 .loc[hidden], .bai[hidden] { display: none !important; }
@@ -101,7 +101,7 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
   .rong { display: flex; align-items: stretch; } .rong .anh { margin-bottom: 10px; } .rong h3 { font-size: 1.45rem; } .rong .hoi { font-size: 1.1rem; margin: 6px 0; }
   .dau nav { gap: 18px; font-size: 16px; } .hieu { font-size: 17px; gap: 8px; } .hieu svg { width: 38px; height: 25px; }
 }
-@media (max-width: 430px) { .dau .khung { flex-wrap: wrap; } .day { height: 210px; } }
+@media (max-width: 430px) { .dau .khung { flex-wrap: wrap; } }
 </style>
 </head>
 <body>
