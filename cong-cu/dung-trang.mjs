@@ -1,8 +1,8 @@
 // Dựng toàn bộ trang từ noi-dung.mjs: node cong-cu/dung-trang.mjs
-import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url'; import { homedir } from 'os';
+import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
 import { TRANG, THI_NGHIEM, VIDEO } from './noi-dung.mjs'; import { net, oVuong, MUC } from './logo.mjs';
 const CC = path.dirname(fileURLToPath(import.meta.url)), GOC = path.join(CC, '..');
-const NGUON = process.env.MO_PHONG || path.join(homedir(), 'Documents/mo-phong-vat-li');
+const NGUON = process.env.MO_PHONG || path.join(GOC, '../mo-phong');
 const doc = (f) => fs.readFileSync(path.join(CC, f), 'utf8');
 const ghi = (f, s) => { const p = path.join(GOC, f); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, s); };
 const h = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
