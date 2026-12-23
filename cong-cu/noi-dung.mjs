@@ -77,10 +77,10 @@ export const VIDEO = [
       ['Vì sao giữa trưa mùa hè ở nước ta hầu như không thấy cầu vồng trên trời?', 'Lúc đó Mặt Trời cao hơn 42° nhiều, nên cả vòng cầu vồng nằm dưới đường chân trời.'],
       ['Trong giọt nước, tia sáng bị đổi hướng mấy lần? Lần nào làm các màu tách nhau ra?', 'Ba lần: khúc xạ khi vào, phản xạ ở mặt sau, khúc xạ khi ra. Các màu tách ra ở hai lần khúc xạ, vì nước bẻ cong mỗi màu một khác. Phản xạ thì như nhau với mọi màu.'],
     ] },
-  { ma: 'vong-tron-an-trong-lo-xo', ten: 'Vòng tròn ẩn trong lò xo', lop: 'Lớp 11', cap: '3', giay: 270, anh: 186,
+  { ma: 'vong-tron-an-trong-lo-xo', ten: 'Vòng tròn ẩn trong lò xo', lop: 'Lớp 11', cap: '3', giay: 270, anh: 64.3,
     hoi: 'Hai lò xo giống hệt nhau, một bên kéo xa gấp đôi. Thả cùng lúc, bên nào về trước?',
     moTa: 'Từ cái bóng của một điểm quay tròn đều đến công thức chu kì con lắc lò xo, chứng minh từng bước.',
-    alt: 'Hai điểm cùng quay trên hai vòng tròn, bóng của chúng trùng với hai con lắc lò xo',
+    alt: 'Viên bi xanh ở đầu tay quay được đèn chiếu từ trên xuống, bóng của nó thẳng hàng với khối kim loại màu cam gắn lò xo',
     lienQuan: 'con-lac-lo-xo',
     cauHoi: [
       ['Ở vị trí nào vật chuyển động nhanh nhất? Ở đó gia tốc bằng bao nhiêu?', 'Ở vị trí cân bằng. Tại đó x = 0 nên a = −ω²x = 0. Ra tới biên thì ngược lại: vận tốc bằng 0, gia tốc có độ lớn cực đại ω²A.'],
