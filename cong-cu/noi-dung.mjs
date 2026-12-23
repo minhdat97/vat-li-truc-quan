@@ -38,6 +38,16 @@ export const THI_NGHIEM = [
     alt: 'Sóng từ hai khe chồng lên nhau, trên màn hiện các vân sáng tối' },
 ];
 export const VIDEO = [
+  { ma: 'electron-cham-dong-co-quay', ten: 'Electron bò chậm, sao động cơ quay được?', lop: 'Lớp 12', cap: '3', giay: 225, anh: 214,
+    hoi: 'Electron trong dây dẫn bò chậm hơn cả ốc sên. Lấy gì làm quay động cơ?',
+    moTa: 'Từ lực Lorentz lên một electron, cộng lại thành lực Ampere F = BIL, rồi tới khung dây và cổ góp của động cơ điện.',
+    alt: 'Cuộn dây đồng quay giữa hai cực nam châm, một cạnh bị đẩy lên, cạnh kia bị đẩy xuống',
+    lienQuan: 'luc-tu-len-day-dan',
+    cauHoi: [
+      ['Một đoạn dây dài 20 cm có dòng điện 2 A, đặt vuông góc với đường sức của từ trường 0,05 T. Lực từ lên dây bằng bao nhiêu? Nếu xoay dây nằm dọc theo đường sức thì sao?', 'F = BIL = 0,05 × 2 × 0,2 = 0,02 N. Khi dây nằm dọc theo đường sức, góc bằng 0 nên sin của góc bằng 0, lực cũng bằng 0.'],
+      ['Electron trôi chưa tới 0,1 mm mỗi giây. Vì sao vừa bật công tắc, động cơ đã quay ngay?', 'Electron có sẵn ở khắp sợi dây. Khi đóng mạch, điện trường lan dọc dây rất nhanh, nên electron ở mọi chỗ gần như cùng lúc bắt đầu trôi. Không cần chờ electron đi từ pin tới động cơ.'],
+      ['Nếu đổi chiều dòng điện, đồng thời đổi chỗ hai cực nam châm, khung dây quay theo chiều nào?', 'Vẫn quay theo chiều cũ. Đổi chiều dòng điện làm lực đổi chiều một lần, đổi chiều từ trường làm lực đổi chiều thêm một lần nữa.'],
+    ] },
   { ma: 'vi-sao-tau-thep-noi-duoc', ten: 'Vì sao tàu thép nổi được', lop: 'Lớp 8', cap: '2', giay: 200, anh: 13,
     hoi: 'Viên bi thép 10 gam chìm, con tàu thép 50 000 tấn lại nổi. Vì sao?',
     moTa: 'Lực đẩy Archimedes từ đâu ra, bằng bao nhiêu, và vì sao gò thép thành hộp rỗng thì nó nổi.',
