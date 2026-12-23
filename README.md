@@ -9,6 +9,6 @@ Sáu bài thí nghiệm vật lý tương tác, mỗi bài là một tệp HTML 
 - **Sóng ngang** (`song.html`): bước sóng, tốc độ sóng và sóng dừng.
 - **Mạch điện** (`mach-dien.html`): mắc nối tiếp, song song, đo điện trở và dây tóc bóng đèn.
 
-Ba phim ngắn có lời đọc và phụ đề tiếng Việt (`phim.html`), dừng giữa chừng để đoán kết quả: Galileo, Newton và Rutherford. Giọng đọc do máy tạo bằng [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS). Muốn xem không cần mạng thì tải `phim.html` cùng các tệp `phim-*.mp4` và `phim-*.jpg` vào chung một thư mục.
+Sáu phim ngắn cho học sinh cấp 2 và cấp 3, có lời đọc và phụ đề tiếng Việt (`phim.html`), dừng giữa chừng để đoán kết quả: Galileo, Newton, Rutherford, Faraday, Pascal và Archimedes. Mỗi phim có câu hỏi thảo luận theo cấp. Giọng đọc do máy tạo bằng [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS). Muốn xem không cần mạng thì tải `phim.html` cùng các tệp `phim-*.mp4` và `phim-*.jpg` vào chung một thư mục.
 
 Mở trang: https://minhdat97.github.io/vat-ly-bang-giay/
