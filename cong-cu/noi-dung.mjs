@@ -4,6 +4,14 @@ export const TRANG = {
   moTa: 'Thí nghiệm ảo và video về vật lí, khoa học cho học sinh cấp 2 và cấp 3. Mở là dùng, không cần tài khoản.',
 };
 export const THI_NGHIEM = [
+  { ma: 'luc-tu-len-day-dan', nguon: 'Lực từ lên dây dẫn.html', ten: 'Lực từ lên dây dẫn', lop: 'Lớp 12', cap: '3',
+    hoi: 'Dây dẫn không phải nam châm, vì sao nam châm đẩy được nó?',
+    lam: 'Đóng mạch cho thanh dẫn văng khỏi nam châm. Dùng cân dòng điện đo lực khi đổi dòng điện, chiều dài và góc, rồi tìm cảm ứng từ của nam châm lạ.',
+    alt: 'Thanh dẫn treo giữa hai cực nam châm bị lực từ đẩy lệch sang một bên' },
+  { ma: 'hat-dien-trong-tu-truong', nguon: 'Hạt điện trong từ trường.html', ten: 'Hạt điện trong từ trường', lop: 'Lớp 12, phần mở rộng về lực Lorentz', cap: '3',
+    hoi: 'Hạt bay nhanh gấp đôi, nó đi hết một vòng có nhanh hơn không?',
+    lam: 'Bắn electron, proton, hạt alpha vào từ trường để thấy đường tròn và đường xoắn ốc. Đo bán kính, chu kì, rồi dùng khối phổ kế nhận ra đồng vị.',
+    alt: 'Hạt mang điện để lại vệt xoắn ốc quanh các đường sức từ' },
   { ma: 'noi-hay-chim', nguon: 'Nổi hay chìm.html', ten: 'Nổi hay chìm', lop: 'Lớp 8', cap: '2',
     hoi: 'Vật nặng gấp đôi có được nước đẩy mạnh gấp đôi không?',
     lam: 'Nhúng vật vào bình tràn, đọc lực kế và cân phần nước tràn để tìm ra lực đẩy Archimedes. Rồi thử xem vương miện có phải vàng ròng không.',
