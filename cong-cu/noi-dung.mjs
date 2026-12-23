@@ -68,10 +68,10 @@ export const VIDEO = [
       ['Một viên gạch nằm ở đáy bể nông, rồi được chuyển sang nằm ở đáy bể sâu hơn. Lực đẩy lên nó có đổi không?', 'Không. Nó đã chìm hẳn, nên phần nước bị chiếm chỗ vẫn vậy. (Xét khi nước vẫn lọt được xuống dưới viên gạch.)'],
       ['Tàu đi từ sông ra biển thì nổi cao hơn hay chìm sâu hơn? Biết nước biển nặng hơn nước sông một chút.', 'Nổi cao hơn. Trọng lượng tàu không đổi nên lực đẩy cũng không đổi. Nước biển có trọng lượng riêng lớn hơn, nên chỉ cần chiếm chỗ ít nước hơn.'],
     ] },
-  { ma: 'vi-sao-cau-vong-cong', ten: 'Vì sao cầu vồng cong', lop: 'Lớp 9', cap: '2', giay: 206, anh: 5,
+  { ma: 'vi-sao-cau-vong-cong', ten: 'Vì sao cầu vồng cong', lop: 'Lớp 9', cap: '2', giay: 206, anh: 5.5,
     hoi: 'Đi về phía cầu vồng bao xa cũng không tới gần được. Vì sao, và vì sao nó cong?',
     moTa: 'Theo một tia nắng vào trong giọt mưa, tìm ra góc 42 độ, rồi thấy cầu vồng thật ra là cả một vòng tròn.',
-    alt: 'Tia sáng trắng đi vào giọt nước, phản xạ rồi tách thành các màu',
+    alt: 'Cầu vồng trên đồng cỏ sau mưa, một người mặc áo mưa vàng đứng quay lưng về phía Mặt Trời, bóng đổ về phía trước',
     cauHoi: [
       ['Buổi chiều, em thấy cầu vồng. Mặt Trời đang ở phía nào so với em?', 'Ở phía sau lưng. Cầu vồng luôn nằm ở phía ngược với Mặt Trời. Buổi chiều Mặt Trời ở phía tây, nên cầu vồng ở phía đông.'],
       ['Vì sao giữa trưa mùa hè ở nước ta hầu như không thấy cầu vồng trên trời?', 'Lúc đó Mặt Trời cao hơn 42° nhiều, nên cả vòng cầu vồng nằm dưới đường chân trời.'],
