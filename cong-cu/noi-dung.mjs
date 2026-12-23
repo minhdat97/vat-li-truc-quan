@@ -87,10 +87,10 @@ export const VIDEO = [
       ['Vẫn lò xo đó, muốn chu kì dài gấp đôi thì khối lượng phải thay đổi thế nào?', 'Tăng gấp 4 lần. Chu kì T = 2π√(m/k) tỉ lệ với căn bậc hai của khối lượng.'],
       ['Vật 0,4 kg, lò xo 40 N/m, kéo ra 4 cm rồi thả nhẹ. Tốc độ lớn nhất của vật là bao nhiêu?', 'ω = √(40/0,4) = 10 rad/s, nên v lớn nhất = ωA = 10 × 4 = 40 cm/s.'],
     ] },
-  { ma: 've-tinh-dang-roi', ten: 'Vệ tinh đang rơi', lop: 'Lớp 10', cap: '3', giay: 256, anh: 72,
+  { ma: 've-tinh-dang-roi', ten: 'Vệ tinh đang rơi', lop: 'Lớp 10', cap: '3', giay: 256, anh: 1.5,
     hoi: 'Ở độ cao 400 km, trọng lực vẫn còn gần 90% so với mặt đất. Vậy vì sao trạm vũ trụ không rơi xuống?',
     moTa: 'Khẩu pháo tưởng tượng của Newton, cách tính tốc độ 7,9 km/s và lí do phi hành gia lơ lửng.',
-    alt: 'Khẩu pháo trên đỉnh núi bắn các viên đạn đi xa dần, viên cuối bay vòng quanh Trái Đất',
+    alt: 'Trạm Vũ trụ Quốc tế với tám cánh pin mặt trời bay phía trên đường chân trời cong của Trái Đất',
     cauHoi: [
       ['Nếu trọng lực đột nhiên biến mất, trạm vũ trụ sẽ chuyển động thế nào?', 'Bay thẳng đều theo tiếp tuyến của quỹ đạo tại điểm đó, vì không còn lực nào đổi hướng vận tốc của nó.'],
       ['Một trạm vũ trụ nặng gấp đôi ở cùng độ cao thì có phải bay nhanh hơn không?', 'Không. Từ g = v²/r suy ra v = √(gr), trong đó không có khối lượng.'],
