@@ -3,33 +3,176 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vật lý bằng giấy</title>
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<style>
-  * { box-sizing:border-box; } body { margin:0; min-height:100dvh; background:#ead9b8; color:#3a2d25; font:17px/1.5 'Avenir Next','Segoe UI',system-ui,sans-serif; padding:clamp(24px,6vw,72px) 20px; }
-  main { max-width:1020px; margin:auto; } h1 { font:700 clamp(2rem,5vw,3rem)/1.1 'Times New Roman',Times,serif; margin:0 0 12px; display:flex; align-items:center; gap:.4em; } .logo { flex:none; width:1.45em; height:1.45em; } main > p { margin:0 0 32px; color:#5f4e40; }
-  ul { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:28px; }
-  a { display:block; height:100%; color:inherit; text-decoration:none; background:#fdf8ec; border-radius:5px; overflow:hidden; box-shadow:0 0 0 1px rgb(90 62 40/.5),1px 3px 0 1px rgb(120 88 56/.5),0 8px 18px rgb(74 44 34/.22); transition:transform .18s; }
-  a:hover { transform:translateY(-3px); } a:focus-visible { outline:3px solid #2f7f9a; outline-offset:3px; }
-  li img { display:block; width:100%; height:auto; aspect-ratio:8/5; object-fit:cover; } div { padding:16px 20px 20px; } h2 { font:700 1.45rem/1.2 'Times New Roman',Times,serif; margin:0 0 6px; } div p { margin:0; }
-  @media (prefers-reduced-motion:reduce) { a { transition:none; } }
+<title>Vật lí trực quan: thí nghiệm ảo và video cho cấp 2, cấp 3</title>
+<meta name="description" content="Thí nghiệm ảo và video về vật lí, khoa học cho học sinh cấp 2 và cấp 3. Mở là dùng, không cần tài khoản.">
+<link rel="canonical" href="https://vatly.trolygiaovien.id.vn/">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#ffc42e">
+<meta property="og:site_name" content="Vật lí trực quan">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Vật lí trực quan: thí nghiệm ảo và video cho cấp 2, cấp 3">
+<meta property="og:description" content="Thí nghiệm ảo và video về vật lí, khoa học cho học sinh cấp 2 và cấp 3. Mở là dùng, không cần tài khoản.">
+<meta property="og:url" content="https://vatly.trolygiaovien.id.vn/">
+<meta property="og:image" content="https://vatly.trolygiaovien.id.vn/anh/chia-se.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/phong/be-vietnam-pro-vietnamese-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face { font-family: BVP; font-weight: 400; font-display: swap; src: url(/phong/be-vietnam-pro-latin-400-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215; }
+@font-face { font-family: BVP; font-weight: 400; font-display: swap; src: url(/phong/be-vietnam-pro-vietnamese-400-normal.woff2) format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: BVP; font-weight: 600; font-display: swap; src: url(/phong/be-vietnam-pro-latin-600-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215; }
+@font-face { font-family: BVP; font-weight: 600; font-display: swap; src: url(/phong/be-vietnam-pro-vietnamese-600-normal.woff2) format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+:root { --muc: #17263a; --muc-nhat: #55657a; --vang: #ffc42e; --xanh: #1f5fbf; --ke: #d3dbe1; --le: clamp(20px, 5vw, 72px); }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 24px; }
+body { margin: 0; background: #fff; color: var(--muc); font: 17px/1.6 BVP, system-ui, sans-serif; }
+h1, h2, h3, p, ul, ol { margin: 0; } ul, ol { padding: 0; list-style: none; }
+h1, h2, h3 { font-weight: 600; line-height: 1.18; text-wrap: balance; }
+img, video { display: block; width: 100%; height: auto; }
+a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+:focus-visible { outline: 3px solid var(--xanh); outline-offset: 3px; border-radius: 4px; }
+.khung { max-width: 1240px; margin-inline: auto; padding-inline: var(--le); }
+.phu { color: var(--muc-nhat); font-size: 15px; }
+
+.dau { background: var(--vang); }
+.dau .khung { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; padding-block: 18px; }
+.dau a { color: var(--muc); text-decoration: none; }
+.hieu { display: flex; align-items: center; gap: 11px; font-weight: 600; font-size: 19px; white-space: nowrap; }
+.hieu svg { width: 46px; height: 30px; }
+.dau nav { display: flex; gap: 6px 26px; }
+.dau nav a { padding-block: 8px; } .dau nav a:hover, .cuoi a:hover { text-decoration: underline; }
+
+.mo { background: var(--vang); }
+.mo span { white-space: nowrap; }
+.mo h1 { font-size: clamp(2.35rem, 6.6vw, 5.1rem); line-height: 1.08; letter-spacing: -.028em; max-width: 13em; padding-top: clamp(28px, 6vw, 76px); }
+.mo p { font-size: clamp(1.05rem, 1.6vw, 1.25rem); max-width: 34em; margin-top: 22px; }
+.day { position: relative; height: 240px; margin-top: -1px; background: linear-gradient(var(--vang) 111px, #fff 111px); }
+.day.san { background: none; }
+.day canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hat { position: absolute; left: 0; top: 0; width: 60px; height: 60px; margin: -30px 0 0 -30px; border: 0; padding: 0; background: none; border-radius: 50%; cursor: grab; touch-action: none; }
+.hat:active { cursor: grabbing; } .hat::before { content: ""; position: absolute; inset: 15px; border-radius: 50%; background: var(--muc); }
+.hat:focus-visible { border-radius: 50%; outline-offset: -8px; }
+.day .phu { position: absolute; bottom: 22px; left: 0; right: 0; pointer-events: none; }
+
+.muc { padding-block: 24px 40px; } .muc + .muc { padding-top: 56px; }
+.muc > h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); letter-spacing: -.015em; margin-bottom: 26px; }
+.luoi { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 52px 40px; }
+.bai { display: flex; flex-direction: column; gap: 6px; }
+.bai h3 a { color: inherit; text-decoration: none; }
+.anh { display: block; position: relative; overflow: hidden; border-radius: 6px; background: #0e1420; margin-bottom: 16px; }
+.anh img { aspect-ratio: 9 / 5; object-fit: cover; } .video .anh img { aspect-ratio: 16 / 9; }
+.anh::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px rgb(23 38 58 / .16); }
+.anh:hover::after, .bai:has(h3 a:hover) .anh::after { box-shadow: inset 0 0 0 5px var(--vang); }
+.bai h3 { font-size: 1.45rem; } .bai .hoi { font-size: 1.1rem; margin: 8px 0 6px; }
+.bai .tai { margin-top: 8px; }
+.bai h3 a:hover, .anh:hover + div h3 a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
+.bai .phu { max-width: 40em; }
+.rong { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 0 40px; align-items: center; }
+.rong .anh { margin: 0; } .rong h3 { font-size: clamp(1.7rem, 3vw, 2.3rem); letter-spacing: -.015em; } .rong .hoi { font-size: 1.25rem; margin: 12px 0 10px; }
+.phat { position: absolute; left: 16px; bottom: 16px; display: flex; align-items: center; gap: 9px; background: var(--vang); color: var(--muc); font-weight: 600; font-size: 15px; line-height: 1; padding: 11px 15px 11px 13px; border-radius: 5px; font-variant-numeric: tabular-nums; }
+.phat svg { width: 13px; height: 15px; }
+
+.cuoi { border-top: 1px solid var(--ke); margin-top: 64px; padding-block: 28px 44px; font-size: 15px; color: var(--muc-nhat); }
+.cuoi .khung { display: grid; gap: 8px; } .cuoi p { max-width: 62em; } .cuoi a { color: inherit; }
+
+.xem h1 { font-size: clamp(1.9rem, 4vw, 3rem); letter-spacing: -.02em; margin-top: 6px; }
+.xem .hoi { font-size: 1.2rem; max-width: 40em; margin-top: 12px; }
+.xem header { padding-block: 36px 26px; }
+.rap { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 0 28px; align-items: stretch; }
+.rap video { aspect-ratio: 16 / 9; background: #0f1218; border-radius: 6px; }
+.loi { position: relative; min-height: 0; } .loi h2 { font-size: 1.05rem; margin-bottom: 10px; }
+.loi-cuon { position: absolute; inset: 34px 0 0; overflow-y: auto; border-top: 1px solid var(--ke); overscroll-behavior: contain; }
+.loi button { display: block; width: 100%; text-align: left; border: 0; background: none; color: var(--muc-nhat); font: inherit; font-size: 15px; line-height: 1.5; padding: 7px 12px; cursor: pointer; }
+.loi button:hover { color: var(--muc); text-decoration: underline; } .loi button[aria-current] { background: var(--vang); color: var(--muc); }
+.loi button:focus-visible { outline-offset: -3px; }
+.duoi { display: flex; flex-wrap: wrap; gap: 6px 28px; margin-top: 16px; }
+.sau { margin-top: 48px; max-width: 46em; } .sau h2 { font-size: 1.5rem; margin-bottom: 10px; }
+.sau li { border-top: 1px solid var(--ke); padding-block: 16px; } .sau li:last-child { border-bottom: 1px solid var(--ke); }
+.sau summary { color: var(--xanh); cursor: pointer; margin-top: 6px; width: fit-content; } .sau details p { margin-top: 6px; }
+
+@media (max-width: 1000px) { .rap { grid-template-columns: minmax(0, 1fr); } .loi { height: 300px; margin-top: 24px; } }
+@media (max-width: 760px) {
+  .luoi { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .rong { display: flex; align-items: stretch; } .rong .anh { margin-bottom: 10px; } .rong h3 { font-size: 1.45rem; } .rong .hoi { font-size: 1.1rem; margin: 6px 0; }
+  .dau nav { gap: 18px; font-size: 16px; } .hieu { font-size: 17px; gap: 8px; } .hieu svg { width: 38px; height: 25px; }
+}
+@media (max-width: 430px) { .dau .khung { flex-wrap: wrap; } .day { height: 210px; } }
 </style>
 </head>
 <body>
-<main>
-  <h1><img class="logo" src="favicon.svg" width="64" height="64" alt="">Vật lý bằng giấy</h1>
-  <p>Chọn một bài, dự đoán trước rồi tự làm thí nghiệm.</p>
-  <ul>
-    <li><a href="con-lac.html"><img src="con-lac.jpg" width="960" height="600" alt="Con lắc giấy treo trước bảng chia độ"><div><h2>Con lắc đơn</h2><p>Điều gì làm con lắc dao động nhanh hay chậm? Đo chu kỳ và tìm gia tốc trọng trường.</p></div></a></li>
-    <li><a href="don-bay.html"><img src="don-bay.jpg" width="960" height="600" alt="Bập bênh giấy ở nông trại với các con vật"><div><h2>Đòn bẩy</h2><p>Cún và Thỏ có nâng nổi Voi con không? Giữ thăng bằng bập bênh bằng mômen lực.</p></div></a></li>
-    <li><a href="tau-luon.html"><img src="tau-luon.jpg" width="960" height="600" alt="Tàu lượn giấy có một vòng tròn trong hội chợ"><div><h2>Tàu lượn và cơ năng</h2><p>Thả từ độ cao nào thì tàu qua được vòng tròn? Theo dõi thế năng, động năng và nhiệt.</p></div></a></li>
-    <li><a href="mat-trang.html"><img src="mat-trang.jpg" width="960" height="600" alt="Bảng trời đêm bằng giấy có Trái Đất và Mặt Trăng"><div><h2>Mặt Trăng</h2><p>Vì sao trăng tròn rồi khuyết? Đi tìm nhật thực, nguyệt thực theo ngày thật.</p></div></a></li>
-    <li><a href="song.html"><img src="song.jpg" width="960" height="600" alt="Sân khấu có dãy thẻ giấy tạo thành sóng"><div><h2>Sóng ngang</h2><p>Sóng mang theo cái gì? Đo bước sóng, tốc độ và tạo sóng dừng.</p></div></a></li>
-    <li><a href="mach-dien.html"><img src="mach-dien.jpg" width="960" height="600" alt="Mạch điện giấy có pin, công tắc và hai bóng đèn sáng"><div><h2>Mạch điện</h2><p>Mắc thêm một bóng đèn thì đèn sáng hơn hay mờ đi? So sánh nối tiếp, song song và đo điện trở.</p></div></a></li>
-    <li><a href="phim.html"><img src="phim.jpg" width="960" height="600" alt="Cảnh phim giấy: hai quả cầu rơi bên tháp nghiêng Pisa"><div><h2>Phim ngắn</h2><p>Sáu phim kể chuyện khám phá, từ Archimedes đến Rutherford, dừng giữa chừng để đoán kết quả.</p></div></a></li>
-  </ul>
+<div class="dau"><div class="khung">
+  <a class="hieu" href="/"><svg viewBox="0 14 64 36" aria-hidden="true"><g fill="none" stroke="#17263a" stroke-width="4"><path d="M-6 47.38C-3.89 46.03 -1.78 44.2 0.33 42.04C2.44 39.89 4.56 37.42 6.67 34.86C8.78 32.29 10.89 29.64 13 27.14C15.11 24.64 17.22 22.3 19.33 20.33C21.44 18.35 23.56 16.75 25.67 15.66C27.78 14.57 29.89 14 32 14C34.11 14 36.22 14.57 38.33 15.66C40.44 16.75 42.56 18.35 44.67 20.33C46.78 22.3 48.89 24.64 51 27.14C53.11 29.64 55.22 32.29 57.33 34.86C59.44 37.42 61.56 39.89 63.67 42.04C65.78 44.2 67.89 46.03 70 47.38"/><path d="M-6 16.62C-3.89 17.97 -1.78 19.8 0.33 21.96C2.44 24.11 4.56 26.58 6.67 29.14C8.78 31.71 10.89 34.36 13 36.86C15.11 39.36 17.22 41.7 19.33 43.67C21.44 45.65 23.56 47.25 25.67 48.34C27.78 49.43 29.89 50 32 50C34.11 50 36.22 49.43 38.33 48.34C40.44 47.25 42.56 45.65 44.67 43.67C46.78 41.7 48.89 39.36 51 36.86C53.11 34.36 55.22 31.71 57.33 29.14C59.44 26.58 61.56 24.11 63.67 21.96C65.78 19.8 67.89 17.97 70 16.62"/></g><circle cx="32" cy="32" r="8" fill="#17263a"/></svg>Vật lí trực quan</a>
+  <nav aria-label="Các phần"><a href="/#thi-nghiem">Thí nghiệm</a><a href="/#video">Video</a></nav>
+</div></div>
+<div class="mo"><div class="khung">
+  <h1><span>Đoán trước.</span> <span>Làm thử.</span> <span>Rồi xem vì sao.</span></h1>
+  <p>Thí nghiệm ảo và video về vật lí, khoa học cho học sinh cấp&nbsp;2 và cấp&nbsp;3. Mở là dùng, không cần tài khoản.</p>
+</div></div>
+<div class="day"><canvas aria-hidden="true"></canvas><button class="hat" aria-label="Gảy sợi dây"></button><p class="phu"><span class="khung" style="display:block">Kéo sợi dây rồi thả ra.</span></p></div>
+<main class="khung">
+  <section class="muc" id="thi-nghiem"><h2>Thí nghiệm</h2><ul class="luoi">
+    <li class="bai rong"><a class="anh" href="/thi-nghiem/con-lac-lo-xo/" tabindex="-1" aria-hidden="true"><img src="/anh/con-lac-lo-xo.jpg" width="1280" height="711" alt="Vật nặng treo dưới lò xo, bên cạnh là băng giấy ghi đường hình sin"></a>
+      <div><h3><a href="/thi-nghiem/con-lac-lo-xo/">Con lắc lò xo</a></h3><p class="phu">Lớp 11</p><p class="hoi">Kéo vật ra xa gấp đôi, nó có về chậm hơn không?</p><p class="phu">Đo chu kì khi đổi biên độ, khối lượng, độ cứng và cả nơi làm thí nghiệm. Rồi dùng lò xo để cân một vật và tìm g của hành tinh lạ.</p>
+      <p class="phu tai"><a href="/thi-nghiem/con-lac-lo-xo/" download="Con lắc lò xo.html">Tải về dùng không cần mạng (1,2 MB)</a></p></div></li>
+    <li class="bai"><a class="anh" href="/thi-nghiem/tu-truong-dong-dien/" tabindex="-1" aria-hidden="true"><img src="/anh/tu-truong-dong-dien.jpg" width="1280" height="711" alt="Dây dẫn thẳng xuyên qua bàn, các kim nam châm xếp thành vòng quanh dây" loading="lazy"></a>
+      <div><h3><a href="/thi-nghiem/tu-truong-dong-dien/">Từ trường của dòng điện</a></h3><p class="phu">Lớp 12, phần Khám phá dùng được cho lớp 7</p><p class="hoi">Đóng mạch điện, vì sao kim nam châm quay?</p><p class="phu">Không gian 3D xoay được. Xem đường sức quanh dây thẳng, vòng dây, ống dây, đo từ trường rồi tìm sợi dây giấu trong tường.</p>
+      <p class="phu tai"><a href="/thi-nghiem/tu-truong-dong-dien/" download="Từ trường của dòng điện.html">Tải về dùng không cần mạng (0,8 MB)</a></p></div></li>
+    <li class="bai"><a class="anh" href="/thi-nghiem/giao-thoa-anh-sang/" tabindex="-1" aria-hidden="true"><img src="/anh/giao-thoa-anh-sang.jpg" width="1280" height="711" alt="Sóng từ hai khe chồng lên nhau, trên màn hiện các vân sáng tối" loading="lazy"></a>
+      <div><h3><a href="/thi-nghiem/giao-thoa-anh-sang/">Giao thoa ánh sáng</a></h3><p class="phu">Lớp 11</p><p class="hoi">Bớt đi một nguồn sáng, vì sao chỗ tối lại sáng lên?</p><p class="phu">Hai khe, một màn, một thước kẹp. Đo khoảng vân, tìm bước sóng của đèn laser lạ và chiết suất của chất lỏng lạ.</p>
+      <p class="phu tai"><a href="/thi-nghiem/giao-thoa-anh-sang/" download="Giao thoa ánh sáng.html">Tải về dùng không cần mạng (1,2 MB)</a></p></div></li>
+  </ul></section>
+  <section class="muc" id="video"><h2>Video</h2><ul class="luoi">
+    <li class="bai video"><a class="anh" href="/video/vong-tron-an-trong-lo-xo/" tabindex="-1" aria-hidden="true"><img src="/anh/vong-tron-an-trong-lo-xo.jpg" width="1280" height="720" alt="Hai điểm cùng quay trên hai vòng tròn, bóng của chúng trùng với hai con lắc lò xo" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>4:30</span></a>
+      <div><h3><a href="/video/vong-tron-an-trong-lo-xo/">Vòng tròn ẩn trong lò xo</a></h3><p class="phu">Lớp 11</p><p class="hoi">Hai lò xo giống hệt nhau, một bên kéo xa gấp đôi. Thả cùng lúc, bên nào về trước?</p></div></li>
+    <li class="bai video"><a class="anh" href="/video/ve-tinh-dang-roi/" tabindex="-1" aria-hidden="true"><img src="/anh/ve-tinh-dang-roi.jpg" width="1280" height="720" alt="Khẩu pháo trên đỉnh núi bắn các viên đạn đi xa dần, viên cuối bay vòng quanh Trái Đất" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>4:16</span></a>
+      <div><h3><a href="/video/ve-tinh-dang-roi/">Vệ tinh đang rơi</a></h3><p class="phu">Lớp 10</p><p class="hoi">Ở độ cao 400 km, trọng lực vẫn còn gần 90% so với mặt đất. Vậy vì sao trạm vũ trụ không rơi xuống?</p></div></li>
+  </ul></section>
 </main>
+<footer class="cuoi"><div class="khung">
+  <p>Mỗi thí nghiệm là một tệp duy nhất. Tải về máy là dùng được trong lớp không có mạng.</p>
+  <p>Giọng đọc trong video do máy tạo bằng <a href="https://github.com/pnnbao97/VieNeu-TTS">VieNeu-TTS</a>. Hình ảnh dựng bằng Manim, p5.js và three.js. <a href="/giay-phep.txt">Giấy phép các thư viện</a></p>
+</div></footer>
+<script>// Sợi dây hai đầu cố định: giải phương trình sóng bằng sai phân (c·dt = dx nên sóng truyền đúng dạng),
+// thêm cản nhỏ theo vận tốc và theo độ cong để dây lặng dần về bụng sóng cơ bản.
+(() => {
+  const o = document.querySelector('.day'), cv = o.querySelector('canvas'), g = cv.getContext('2d'), hat = o.querySelector('.hat');
+  const N = 240, Y0 = 110, HAT = 0.5, it = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let u = new Float64Array(N + 1), v = new Float64Array(N + 1), w = 1, h = 1, keo = null, chay = 0, truoc = 0, du = 0;
+  const buoc = () => {
+    const m = new Float64Array(N + 1);
+    for (let i = 1; i < N; i++) { const ut = u[i] - v[i]; m[i] = u[i] + ut * 0.9985 + 0.985 * (u[i - 1] - 2 * u[i] + u[i + 1]) + 0.006 * ((u[i - 1] - v[i - 1]) - 2 * ut + (u[i + 1] - v[i + 1])); }
+    v = u; u = m;
+  };
+  const cao = (x) => { const s = Math.max(0, Math.min(1, x / w)) * N, i = Math.min(N - 1, s | 0); return u[i] + (u[i + 1] - u[i]) * (s - i); };
+  function ve() {
+    g.clearRect(0, 0, w, h); g.beginPath(); g.moveTo(-9, Y0);
+    for (let i = 0; i <= N; i++) g.lineTo(i / N * w, Y0 + u[i]);
+    g.lineTo(w + 9, Y0); g.lineTo(w + 9, -9); g.lineTo(-9, -9); g.closePath(); g.fillStyle = '#ffc42e'; g.fill();
+    g.beginPath(); for (let i = 0; i <= N; i++) g.lineTo(i / N * w, Y0 + u[i]); g.lineWidth = 4; g.lineJoin = 'round'; g.strokeStyle = '#17263a'; g.stroke();
+    const x = (keo ? keo.x : HAT) * w; hat.style.transform = `translate(${x}px,${Y0 + cao(x)}px)`;
+  }
+  function dat(px, y) { const p = Math.max(0.08, Math.min(0.92, px)), d = Math.max(-80, Math.min(80, y)); for (let i = 0; i <= N; i++) { const s = i / N; u[i] = d * (s < p ? s / p : (1 - s) / (1 - p)); } v.set(u); return p; }
+  function vong(t) {
+    du += Math.min(50, t - truoc); truoc = t;
+    while (du > 2) { buoc(); du -= 2; }                       // 500 bước mỗi giây: sóng đi hết dây trong khoảng 0,5 s
+    let E = 0; for (let i = 0; i <= N; i++) E = Math.max(E, Math.abs(u[i]), 8 * Math.abs(u[i] - v[i]));
+    if (E < 0.3) { u.fill(0); v.fill(0); chay = 0; ve(); return; }
+    ve(); chay = requestAnimationFrame(vong);
+  }
+  const tha = () => { cancelAnimationFrame(chay); du = 0; truoc = performance.now(); chay = requestAnimationFrame(vong); };
+  const dung = () => { cancelAnimationFrame(chay); chay = 0; };
+  const keoToi = (e) => { const r = o.getBoundingClientRect(); keo.x = dat((e.clientX - r.left) / w, e.clientY - r.top - Y0); ve(); };
+  const bat = (e, el) => { dung(); keo = { x: HAT }; el.setPointerCapture(e.pointerId); keoToi(e); e.preventDefault(); };
+  hat.addEventListener('pointerdown', (e) => { bat(e, hat); hat.focus({ preventScroll: true }); });
+  cv.addEventListener('pointerdown', (e) => { if (e.pointerType === 'mouse' && Math.abs(e.offsetY - Y0 - cao(e.offsetX)) < 34) bat(e, cv); });
+  cv.addEventListener('pointermove', (e) => { if (!keo) cv.style.cursor = e.pointerType === 'mouse' && Math.abs(e.offsetY - Y0 - cao(e.offsetX)) < 34 ? 'grab' : ''; });
+  for (const el of [hat, cv]) { el.addEventListener('pointermove', (e) => keo && keoToi(e)); for (const s of ['pointerup', 'pointercancel']) el.addEventListener(s, () => { if (keo) { keo = null; tha(); } }); }
+  hat.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); dung(); dat(HAT, 60); tha(); } });
+  const co = () => { const r = o.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1); w = r.width; h = r.height; cv.width = w * d; cv.height = h * d; g.setTransform(d, 0, 0, d, 0, 0); ve(); };
+  addEventListener('resize', co); co(); o.classList.add('san');
+  if (!it) setTimeout(() => { if (!keo && !chay) { dat(0.22, 46); tha(); } }, 500);   // gảy một lần lúc mở trang
+  window.__day = { nang: () => Math.max(...u.map(Math.abs)), dat, buoc, ve, lay: () => u };
+})();
+</script>
 </body>
 </html>

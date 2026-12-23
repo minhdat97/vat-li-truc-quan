@@ -1,14 +1,16 @@
-# Vật lý bằng giấy
+# Vật lí trực quan
 
-Sáu bài thí nghiệm vật lý tương tác, mỗi bài là một tệp HTML chạy được không cần mạng:
+Thí nghiệm ảo và video về vật lí, khoa học cho học sinh cấp 2 và cấp 3: https://vatly.trolygiaovien.id.vn/
 
-- **Con lắc đơn** (`con-lac.html`): chu kỳ phụ thuộc vào điều gì, tìm gia tốc trọng trường từ đồ thị.
-- **Đòn bẩy** (`don-bay.html`): mômen lực và điều kiện cân bằng.
-- **Tàu lượn và cơ năng** (`tau-luon.html`): thế năng, động năng, nhiệt và điều kiện qua vòng tròn.
-- **Mặt Trăng** (`mat-trang.html`): các pha, nhật thực và nguyệt thực theo ngày thật.
-- **Sóng ngang** (`song.html`): bước sóng, tốc độ sóng và sóng dừng.
-- **Mạch điện** (`mach-dien.html`): mắc nối tiếp, song song, đo điện trở và dây tóc bóng đèn.
+- **Thí nghiệm** (`thi-nghiem/`): con lắc lò xo, từ trường của dòng điện (3D), giao thoa ánh sáng. Mỗi bài là một tệp HTML chạy được không cần mạng.
+- **Video** (`video/`): Vòng tròn ẩn trong lò xo, Vệ tinh đang rơi. Có lời đọc, phụ đề, lời thoại bấm được và câu hỏi kèm lời giải.
 
-Sáu phim ngắn cho học sinh cấp 2 và cấp 3, có lời đọc và phụ đề tiếng Việt (`phim.html`), dừng giữa chừng để đoán kết quả: Galileo, Newton, Rutherford, Faraday, Pascal và Archimedes. Mỗi phim có câu hỏi thảo luận theo cấp. Giọng đọc do máy tạo bằng [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS). Muốn xem không cần mạng thì tải `phim.html` cùng các tệp `phim-*.mp4` và `phim-*.jpg` vào chung một thư mục.
+## Thêm bài
 
-Mở trang: https://vatly.trolygiaovien.id.vn/
+1. Thêm một mục vào `cong-cu/noi-dung.mjs`. Ảnh đại diện để ở `anh/<mã bài>.jpg`, video và phụ đề ở `video/<mã bài>.mp4` và `.srt` (Cloudflare Pages giới hạn 25 MB mỗi tệp).
+2. Chạy `node cong-cu/dung-trang.mjs`.
+3. Đẩy lên nhánh `main`, trang tự cập nhật.
+
+Không sửa tay các tệp `index.html`, `404.html`, `.vtt`, `sitemap.xml`: bộ dựng sẽ ghi đè.
+
+Bản cũ "Vật lý bằng giấy" (sáu bài thí nghiệm giấy và sáu phim ngắn) nằm ở tag `ban-giay-23-12-2026`.

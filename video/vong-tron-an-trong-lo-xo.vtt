@@ -1,0 +1,232 @@
+WEBVTT
+
+00:00:00.050 --> 00:00:01.938
+Đây là hai lò xo giống hệt nhau,
+
+00:00:01.938 --> 00:00:06.210
+gắn hai vật nặng có khối lượng bằng nhau, đặt trên mặt sàn không ma sát.
+
+00:00:06.567 --> 00:00:09.237
+Vật ở trên, ta kéo ra một đoạn ngắn.
+
+00:00:09.557 --> 00:00:12.237
+Vật ở dưới, ta kéo ra xa gấp đôi.
+
+00:00:12.450 --> 00:00:16.450
+Nếu thả nhẹ cả hai cùng lúc, vật nào sẽ về lại chỗ thả trước?
+
+00:00:17.450 --> 00:00:20.429
+Vật ở dưới phải đi quãng đường dài gấp đôi.
+
+00:00:20.750 --> 00:00:23.099
+Vậy mà, hai vật về đích cùng một lúc.
+
+00:00:23.419 --> 00:00:24.639
+Lần nào cũng vậy.
+
+00:00:24.750 --> 00:00:27.580
+Vì sao kéo xa hơn mà không hề lâu hơn?
+
+00:00:27.900 --> 00:00:31.560
+Câu trả lời nằm ở một nơi rất bất ngờ: một vòng tròn.
+
+00:00:35.383 --> 00:00:36.753
+Tạm quên lò xo đi.
+
+00:00:37.073 --> 00:00:39.103
+Hãy nhìn một điểm chuyển động tròn đều.
+
+00:00:39.423 --> 00:00:42.923
+Tốc độ của nó không đổi, chỉ có hướng là thay đổi liên tục.
+
+00:00:43.283 --> 00:00:46.682
+Bây giờ, chiếu một chùm sáng song song từ trên xuống,
+
+00:00:46.682 --> 00:00:49.413
+và chỉ nhìn cái bóng của nó trên mặt sàn.
+
+00:00:49.766 --> 00:00:51.946
+Cái bóng chạy qua, rồi chạy lại.
+
+00:00:52.266 --> 00:00:54.136
+Ở giữa, nó lướt nhanh nhất.
+
+00:00:54.456 --> 00:00:58.386
+Ra tới hai biên, nó chậm dần, dừng lại, rồi quay đầu.
+
+00:00:58.750 --> 00:01:00.130
+Trông rất quen phải không?
+
+00:01:00.450 --> 00:01:02.710
+Ta đặt lò xo xuống ngay bên dưới.
+
+00:01:03.030 --> 00:01:05.060
+Hai chuyển động khớp nhau hoàn toàn.
+
+00:01:06.566 --> 00:01:08.586
+Nhưng trông giống nhau thì chưa đủ.
+
+00:01:08.906 --> 00:01:12.106
+Ta cần chứng minh, chúng tuân theo cùng một quy luật.
+
+00:01:13.216 --> 00:01:14.546
+Bắt đầu với lò xo.
+
+00:01:14.866 --> 00:01:17.216
+Chọn gốc tọa độ ở vị trí cân bằng.
+
+00:01:17.536 --> 00:01:21.906
+Khi vật có li độ x, lò xo kéo nó về với một lực tỉ lệ với x.
+
+00:01:22.226 --> 00:01:23.986
+Kéo càng xa, lực càng mạnh.
+
+00:01:24.333 --> 00:01:27.649
+Dấu trừ cho biết, lực luôn ngược chiều với li độ,
+
+00:01:27.649 --> 00:01:30.253
+tức là luôn hướng về vị trí cân bằng.
+
+00:01:30.599 --> 00:01:34.529
+Theo phương thẳng đứng, trọng lực và phản lực của sàn cân bằng nhau.
+
+00:01:34.849 --> 00:01:36.799
+Vậy hợp lực chính là lực đàn hồi.
+
+00:01:37.119 --> 00:01:41.459
+Theo định luật hai Newton, lấy lực chia cho khối lượng, ta được gia tốc.
+
+00:01:42.999 --> 00:01:45.819
+Giờ quay lại vòng tròn, có bán kính A.
+
+00:01:46.139 --> 00:01:50.989
+Tốc độ góc ω cho biết, mỗi giây bán kính quét được một góc bao nhiêu.
+
+00:01:51.332 --> 00:01:54.800
+Điểm chuyển động tròn đều có gia tốc luôn hướng vào tâm,
+
+00:01:54.800 --> 00:01:57.992
+với độ lớn bằng ω² nhân bán kính.
+
+00:01:58.332 --> 00:01:59.972
+Hãy so sánh hai mũi tên.
+
+00:02:00.292 --> 00:02:02.642
+Mũi tên xanh đi từ tâm ra điểm.
+
+00:02:02.962 --> 00:02:04.592
+Mũi tên đỏ là gia tốc.
+
+00:02:04.912 --> 00:02:06.665
+Chúng luôn ngược chiều nhau,
+
+00:02:06.665 --> 00:02:10.622
+nên gia tốc bằng trừ ω² nhân với mũi tên xanh.
+
+00:02:10.966 --> 00:02:15.086
+Hệ thức này đúng cho hai mũi tên, nên cũng đúng cho bóng của chúng.
+
+00:02:15.406 --> 00:02:17.596
+Bóng của mũi tên xanh là x.
+
+00:02:17.916 --> 00:02:21.496
+Bóng của mũi tên đỏ, là trừ ω² nhân x.
+
+00:02:25.432 --> 00:02:27.142
+Đặt hai công thức cạnh nhau.
+
+00:02:27.462 --> 00:02:28.762
+Chúng có cùng một dạng!
+
+00:02:29.082 --> 00:02:33.732
+Chỉ cần ω² bằng k chia m, thì hai quy luật là một.
+
+00:02:34.082 --> 00:02:36.142
+Còn một điều kiện nữa: lúc bắt đầu.
+
+00:02:36.462 --> 00:02:39.852
+Vật được thả nhẹ ở li độ A, vận tốc bằng không.
+
+00:02:40.172 --> 00:02:42.402
+Cái bóng ở mép vòng tròn cũng thế.
+
+00:02:42.722 --> 00:02:46.742
+Cùng quy luật, cùng điểm xuất phát, nên chúng luôn đi cùng nhau.
+
+00:02:50.483 --> 00:02:52.223
+Bây giờ, trở lại câu đố.
+
+00:02:52.543 --> 00:02:57.353
+Kéo vật ra xa gấp đôi, nghĩa là vẽ một vòng tròn có bán kính gấp đôi.
+
+00:02:57.716 --> 00:03:00.616
+Nhưng ω chỉ phụ thuộc vào k và m.
+
+00:03:00.936 --> 00:03:04.966
+Vì thế hai điểm quay cùng nhau, như nằm trên cùng một chiếc kim đồng hồ.
+
+00:03:05.316 --> 00:03:09.106
+Điểm bên ngoài đi đường dài gấp đôi, nhưng cũng chạy nhanh gấp đôi.
+
+00:03:09.426 --> 00:03:12.476
+Nên một vòng của chúng, mất thời gian đúng bằng nhau.
+
+00:03:12.883 --> 00:03:18.423
+Nói theo lò xo: kéo xa gấp đôi thì lực mạnh gấp đôi, gia tốc cũng lớn gấp đôi.
+
+00:03:18.743 --> 00:03:21.253
+Vừa đủ để bù lại quãng đường dài gấp đôi.
+
+00:03:21.766 --> 00:03:24.246
+Thời gian đi hết một vòng là chu kì.
+
+00:03:24.566 --> 00:03:26.576
+Một vòng là 2π radian.
+
+00:03:26.896 --> 00:03:29.930
+Vì vậy, chu kì bằng 2π chia ω,
+
+00:03:29.930 --> 00:03:33.336
+tức là 2π nhân √(m/k).
+
+00:03:33.656 --> 00:03:36.226
+Thử tìm biên độ A trong công thức này xem.
+
+00:03:36.546 --> 00:03:37.686
+Nó không hề có mặt.
+
+00:03:38.300 --> 00:03:39.330
+Thử một ví dụ.
+
+00:03:39.650 --> 00:03:44.720
+Vật nặng 0,4 kg, lò xo có độ cứng 40 N/m.
+
+00:03:45.040 --> 00:03:49.990
+ω bằng 10 rad/s, và chu kì xấp xỉ 0,63 giây.
+
+00:03:50.310 --> 00:03:55.060
+Dù ta kéo ra 2 hay 4 cm, con số ấy vẫn không đổi.
+
+00:03:56.666 --> 00:04:01.636
+Cuối cùng, hãy xoay hình lại, và để cái bóng vẽ li độ của mình theo thời gian.
+
+00:04:01.956 --> 00:04:03.506
+Một đường hình sin hiện ra.
+
+00:04:03.716 --> 00:04:07.756
+Phương trình của nó là x bằng A nhân cos(ωt).
+
+00:04:08.076 --> 00:04:09.976
+Đó chính là dao động điều hoà.
+
+00:04:10.333 --> 00:04:14.029
+Nhớ rằng, đây là mô hình lí tưởng: ma sát không đáng kể,
+
+00:04:14.029 --> 00:04:18.653
+khối lượng lò xo rất nhỏ, và lò xo không bị kéo quá giới hạn đàn hồi.
+
+00:04:19.516 --> 00:04:22.303
+Từ nay, mỗi khi gặp một dao động điều hoà,
+
+00:04:22.303 --> 00:04:25.176
+hãy thử tìm vòng tròn đang ẩn phía sau nó.

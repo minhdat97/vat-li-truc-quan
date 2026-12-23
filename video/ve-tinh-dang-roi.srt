@@ -1,0 +1,264 @@
+1
+00:00:00,050 --> 00:00:04,357
+Ngay lúc này, Trạm Vũ trụ Quốc tế đang bay phía trên chúng ta,
+
+2
+00:00:04,357 --> 00:00:06,080
+ở độ cao khoảng 400 km.
+
+3
+00:00:06,400 --> 00:00:09,700
+Trên đó, mọi thứ lơ lửng, như thể không còn trọng lực.
+
+4
+00:00:10,067 --> 00:00:12,261
+Nhưng thật ra, ở độ cao ấy,
+
+5
+00:00:12,261 --> 00:00:16,487
+gia tốc trọng trường vẫn còn gần 90% so với mặt đất.
+
+6
+00:00:16,850 --> 00:00:20,390
+Nghĩa là Trái Đất vẫn đang kéo trạm vũ trụ xuống rất mạnh.
+
+7
+00:00:20,710 --> 00:00:22,480
+Vậy vì sao nó không rơi?
+
+8
+00:00:23,083 --> 00:00:25,692
+Câu trả lời nghe rất lạ: nó đang rơi.
+
+9
+00:00:26,013 --> 00:00:29,353
+Nó rơi suốt ngày đêm, chỉ là không bao giờ chạm đất.
+
+10
+00:00:34,066 --> 00:00:38,276
+Hơn ba trăm năm trước, Newton đã nghĩ ra một thí nghiệm tưởng tượng.
+
+11
+00:00:38,596 --> 00:00:43,246
+Đặt một khẩu pháo trên đỉnh ngọn núi rất cao, và bỏ qua sức cản không khí.
+
+12
+00:00:43,583 --> 00:00:45,553
+Bắn một viên đạn theo phương ngang.
+
+13
+00:00:45,873 --> 00:00:48,953
+Nó vừa bay tới, vừa rơi xuống, rồi chạm đất.
+
+14
+00:00:49,299 --> 00:00:51,509
+Bắn mạnh hơn, đạn rơi xa hơn.
+
+15
+00:00:51,829 --> 00:00:54,729
+Nhưng hãy để ý: mặt đất bên dưới không phẳng.
+
+16
+00:00:55,049 --> 00:00:57,869
+Nó cong đi, như đang lùi xa khỏi viên đạn.
+
+17
+00:00:58,366 --> 00:01:03,036
+Mạnh hơn nữa, viên đạn bay qua một phần lớn Trái Đất, rồi mới chạm đất.
+
+18
+00:01:03,383 --> 00:01:07,363
+Và ở một tốc độ vừa đúng, đạn cứ rơi, mặt đất cứ cong đi.
+
+19
+00:01:07,683 --> 00:01:09,823
+Viên đạn không bao giờ chạm đất nữa.
+
+20
+00:01:10,143 --> 00:01:12,283
+Nó đã trở thành một vệ tinh.
+
+21
+00:01:16,883 --> 00:01:18,703
+Vậy, vừa đúng là bao nhiêu?
+
+22
+00:01:19,023 --> 00:01:23,383
+Hãy xét một viên đạn bay sát mặt đất, và nhìn vào một giây đầu tiên.
+
+23
+00:01:23,733 --> 00:01:27,433
+Nếu không có trọng lực, viên đạn sẽ bay thẳng theo tiếp tuyến.
+
+24
+00:01:27,753 --> 00:01:30,003
+Trọng lực kéo nó lệch khỏi đường thẳng đó.
+
+25
+00:01:30,323 --> 00:01:35,863
+Trong một giây, nó rơi được ½gt², tức là 4,9 m.
+
+26
+00:01:36,200 --> 00:01:37,490
+Còn mặt đất thì sao?
+
+27
+00:01:37,810 --> 00:01:41,760
+Đi theo tiếp tuyến một đoạn d, mặt đất đã tụt xuống một đoạn s.
+
+28
+00:01:42,080 --> 00:01:44,180
+Ta tính s bằng định lí Pythagore.
+
+29
+00:01:44,516 --> 00:01:46,506
+Cạnh huyền là R + s.
+
+30
+00:01:46,826 --> 00:01:49,166
+Hai cạnh góc vuông là R và d.
+
+31
+00:01:49,486 --> 00:01:52,986
+Khai triển ra, R² ở hai vế triệt tiêu.
+
+32
+00:01:53,306 --> 00:01:57,016
+Vì s rất nhỏ so với R, ta bỏ qua s².
+
+33
+00:01:57,336 --> 00:02:00,956
+Còn lại, s ≈ d²/(2R).
+
+34
+00:02:01,450 --> 00:02:07,470
+Cho s bằng đúng 4,9 m, với bán kính Trái Đất là 6370 km.
+
+35
+00:02:07,790 --> 00:02:10,530
+Ta được d gần bằng 7,9 km.
+
+36
+00:02:10,866 --> 00:02:13,869
+Vậy nếu mỗi giây viên đạn đi được 7,9 km,
+
+37
+00:02:13,869 --> 00:02:18,096
+thì nó rơi xuống bao nhiêu, mặt đất cong xuống bấy nhiêu.
+
+38
+00:02:18,416 --> 00:02:20,126
+Độ cao của nó không đổi.
+
+39
+00:02:21,516 --> 00:02:25,586
+Giờ làm lại với một khoảng thời gian t bất kì, miễn là rất ngắn.
+
+40
+00:02:25,906 --> 00:02:28,636
+Viên đạn rơi ½gt².
+
+41
+00:02:28,956 --> 00:02:35,336
+Còn quãng đường d = vt, nên mặt đất tụt xuống v²t²/(2R).
+
+42
+00:02:35,683 --> 00:02:37,193
+Cho hai bên bằng nhau.
+
+43
+00:02:37,513 --> 00:02:40,103
+½ và t² triệt tiêu.
+
+44
+00:02:40,423 --> 00:02:43,483
+Chỉ còn lại g = v²/R.
+
+45
+00:02:43,983 --> 00:02:46,333
+Đây chính là công thức gia tốc hướng tâm!
+
+46
+00:02:46,653 --> 00:02:50,673
+Trọng lực đóng vai trò lực hướng tâm, giữ viên đạn trên đường tròn.
+
+47
+00:02:51,033 --> 00:02:54,253
+Trên đường tròn ấy, trọng lực luôn vuông góc với vận tốc.
+
+48
+00:02:54,573 --> 00:02:58,973
+Nó chỉ làm đổi hướng bay, chứ không làm viên đạn nhanh lên hay chậm lại.
+
+49
+00:03:00,582 --> 00:03:05,132
+Tốc độ 7,9 km/s được gọi là tốc độ vũ trụ cấp một.
+
+50
+00:03:05,532 --> 00:03:08,912
+Bắn nhanh hơn một chút, quỹ đạo phình ra thành hình elip.
+
+51
+00:03:09,232 --> 00:03:15,242
+Còn từ khoảng 11,2 km/s, viên đạn thoát khỏi Trái Đất, và không quay lại nữa.
+
+52
+00:03:16,132 --> 00:03:19,372
+Trong thực tế, gần mặt đất có không khí cản lại,
+
+53
+00:03:19,372 --> 00:03:21,572
+nên vệ tinh phải bay ở rất cao.
+
+54
+00:03:21,892 --> 00:03:27,032
+Ở độ cao 400 km, g còn khoảng 8,7 m/s².
+
+55
+00:03:27,352 --> 00:03:30,180
+Trạm vũ trụ bay với tốc độ 7,7 km/s,
+
+56
+00:03:30,180 --> 00:03:34,382
+và đi hết một vòng Trái Đất chỉ trong khoảng 92 phút.
+
+57
+00:03:36,199 --> 00:03:38,129
+Giờ trở lại với phi hành gia.
+
+58
+00:03:38,449 --> 00:03:41,167
+Họ lơ lửng, không phải vì hết trọng lực,
+
+59
+00:03:41,167 --> 00:03:45,229
+mà vì cả người và trạm đang cùng rơi, với cùng một gia tốc.
+
+60
+00:03:45,732 --> 00:03:48,232
+Giống như đứng trong một thang máy rơi tự do.
+
+61
+00:03:48,552 --> 00:03:52,302
+Người và sàn rơi như nhau, nên sàn không còn đẩy vào chân người nữa.
+
+62
+00:03:52,622 --> 00:03:55,102
+Ta gọi đó là trạng thái không trọng lượng.
+
+63
+00:03:56,416 --> 00:04:00,276
+Mặt Trăng cũng đang rơi về phía Trái Đất, theo đúng cách ấy.
+
+64
+00:04:02,282 --> 00:04:06,380
+Lần tới, khi thấy một chấm sáng lặng lẽ lướt qua bầu trời đêm,
+
+65
+00:04:06,380 --> 00:04:08,222
+hãy nhớ rằng: nó đang rơi.
+
+66
+00:04:08,542 --> 00:04:11,052
+Chỉ là, mặt đất luôn kịp cong đi.
+
