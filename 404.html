@@ -55,6 +55,11 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .hat:focus-visible { border-radius: 50%; outline-offset: -8px; }
 .day .phu { position: absolute; bottom: 22px; left: 0; right: 0; pointer-events: none; }
 
+.loc { display: inline-flex; margin-bottom: 14px; }
+.loc[hidden], .bai[hidden] { display: none !important; }
+.loc button { font: inherit; color: inherit; background: #fff; border: 1px solid var(--muc); margin-left: -1px; padding: 8px 18px; min-height: 44px; cursor: pointer; }
+.loc button:first-child { border-radius: 6px 0 0 6px; margin: 0; } .loc button:last-child { border-radius: 0 6px 6px 0; }
+.loc button[aria-pressed=true] { background: var(--muc); color: #fff; } .loc button:focus-visible { position: relative; z-index: 1; }
 .muc { padding-block: 24px 40px; } .muc + .muc { padding-top: 56px; }
 .muc > h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); letter-spacing: -.015em; margin-bottom: 26px; }
 .luoi { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 52px 40px; }

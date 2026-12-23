@@ -86,10 +86,10 @@ for (const v of VIDEO) {
 
 // — Trang chủ
 const anhBai = (href, ma, alt, cao, som, them = '') => `<a class="anh" href="${href}" tabindex="-1" aria-hidden="true"><img src="/anh/${ma}.jpg" width="1280" height="${cao}" alt="${h(alt)}"${som ? '' : ' loading="lazy"'}>${them}</a>`;
-const baiTN = (t, i) => `<li class="bai${i ? '' : ' rong'}">${anhBai(`/thi-nghiem/${t.ma}/`, t.ma, t.alt, 711, !i)}
+const baiTN = (t, i) => `<li class="bai${i ? '' : ' rong'}" data-cap="${t.cap}">${anhBai(`/thi-nghiem/${t.ma}/`, t.ma, t.alt, 711, !i)}
       <div><h3><a href="/thi-nghiem/${t.ma}/">${t.ten}</a></h3><p class="phu">${t.lop}</p><p class="hoi">${t.hoi}</p><p class="phu">${t.lam}</p>
       <p class="phu tai"><a href="/thi-nghiem/${t.ma}/" download="${h(t.ten)}.html">Tải về dùng không cần mạng (${MB(`thi-nghiem/${t.ma}/index.html`)})</a></p></div></li>`;
-const baiV = (v) => `<li class="bai video">${anhBai(`/video/${v.ma}/`, v.ma, v.alt, 720, false, `<span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="${MUC}"/></svg>${phut(v.giay)}</span>`)}
+const baiV = (v) => `<li class="bai video" data-cap="${v.cap}">${anhBai(`/video/${v.ma}/`, v.ma, v.alt, 720, false, `<span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="${MUC}"/></svg>${phut(v.giay)}</span>`)}
       <div><h3><a href="/video/${v.ma}/">${v.ten}</a></h3><p class="phu">${v.lop}</p><p class="hoi">${v.hoi}</p></div></li>`;
 ghi('index.html', khung({ ten: `${TRANG.ten}: thí nghiệm ảo và video cho cấp 2, cấp 3`, moTa: TRANG.moTa, duong: '/' }, `<div class="mo"><div class="khung">
   <h1><span>Đoán trước.</span> <span>Làm thử.</span> <span>Rồi xem vì sao.</span></h1>
@@ -97,13 +97,14 @@ ghi('index.html', khung({ ten: `${TRANG.ten}: thí nghiệm ảo và video cho c
 </div></div>
 <div class="day"><canvas aria-hidden="true"></canvas><button class="hat" aria-label="Gảy sợi dây"></button><p class="phu"><span class="khung" style="display:block">Kéo sợi dây rồi thả ra.</span></p></div>
 <main class="khung">
+  <div class="loc" role="group" aria-label="Chọn cấp học" hidden><button data-loc="" aria-pressed="true">Tất cả</button><button data-loc="2" aria-pressed="false">Cấp 2</button><button data-loc="3" aria-pressed="false">Cấp 3</button></div>
   <section class="muc" id="thi-nghiem"><h2>Thí nghiệm</h2><ul class="luoi">
     ${THI_NGHIEM.map(baiTN).join('\n    ')}
   </ul></section>
   <section class="muc" id="video"><h2>Video</h2><ul class="luoi">
     ${VIDEO.map(baiV).join('\n    ')}
   </ul></section>
-</main>`, doc('day.js')));
+</main>`, doc('day.js') + doc('loc.js')));
 ghi('404.html', khung({ ten: `Không có trang này: ${TRANG.ten}`, moTa: TRANG.moTa, duong: '/', }, `<main class="khung xem"><header><h1>Không có trang này</h1><p class="hoi">Có thể bài đã được thay bằng bài khác. Các thí nghiệm và video đang có đều nằm ở <a href="/">trang chủ</a>.</p></header></main>`).replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"'));
 
 const duong = ['/', ...THI_NGHIEM.map((t) => `/thi-nghiem/${t.ma}/`), ...VIDEO.map((v) => `/video/${v.ma}/`)];

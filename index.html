@@ -54,6 +54,11 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .hat:focus-visible { border-radius: 50%; outline-offset: -8px; }
 .day .phu { position: absolute; bottom: 22px; left: 0; right: 0; pointer-events: none; }
 
+.loc { display: inline-flex; margin-bottom: 14px; }
+.loc[hidden], .bai[hidden] { display: none !important; }
+.loc button { font: inherit; color: inherit; background: #fff; border: 1px solid var(--muc); margin-left: -1px; padding: 8px 18px; min-height: 44px; cursor: pointer; }
+.loc button:first-child { border-radius: 6px 0 0 6px; margin: 0; } .loc button:last-child { border-radius: 0 6px 6px 0; }
+.loc button[aria-pressed=true] { background: var(--muc); color: #fff; } .loc button:focus-visible { position: relative; z-index: 1; }
 .muc { padding-block: 24px 40px; } .muc + .muc { padding-top: 56px; }
 .muc > h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); letter-spacing: -.015em; margin-bottom: 26px; }
 .luoi { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 52px 40px; }
@@ -110,21 +115,35 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 </div></div>
 <div class="day"><canvas aria-hidden="true"></canvas><button class="hat" aria-label="Gảy sợi dây"></button><p class="phu"><span class="khung" style="display:block">Kéo sợi dây rồi thả ra.</span></p></div>
 <main class="khung">
+  <div class="loc" role="group" aria-label="Chọn cấp học" hidden><button data-loc="" aria-pressed="true">Tất cả</button><button data-loc="2" aria-pressed="false">Cấp 2</button><button data-loc="3" aria-pressed="false">Cấp 3</button></div>
   <section class="muc" id="thi-nghiem"><h2>Thí nghiệm</h2><ul class="luoi">
-    <li class="bai rong"><a class="anh" href="/thi-nghiem/con-lac-lo-xo/" tabindex="-1" aria-hidden="true"><img src="/anh/con-lac-lo-xo.jpg" width="1280" height="711" alt="Vật nặng treo dưới lò xo, bên cạnh là băng giấy ghi đường hình sin"></a>
+    <li class="bai rong" data-cap="2"><a class="anh" href="/thi-nghiem/noi-hay-chim/" tabindex="-1" aria-hidden="true"><img src="/anh/noi-hay-chim.jpg" width="1280" height="711" alt="Khối vật treo dưới lực kế, nhúng trong bình tràn; nước tràn chảy sang cốc đặt trên cân"></a>
+      <div><h3><a href="/thi-nghiem/noi-hay-chim/">Nổi hay chìm</a></h3><p class="phu">Lớp 8</p><p class="hoi">Vật nặng gấp đôi có được nước đẩy mạnh gấp đôi không?</p><p class="phu">Nhúng vật vào bình tràn, đọc lực kế và cân phần nước tràn để tìm ra lực đẩy Archimedes. Rồi thử xem vương miện có phải vàng ròng không.</p>
+      <p class="phu tai"><a href="/thi-nghiem/noi-hay-chim/" download="Nổi hay chìm.html">Tải về dùng không cần mạng (1,2 MB)</a></p></div></li>
+    <li class="bai" data-cap="2 3"><a class="anh" href="/thi-nghiem/mach-dien/" tabindex="-1" aria-hidden="true"><img src="/anh/mach-dien.jpg" width="1280" height="711" alt="Hai bóng đèn mắc song song đang sáng, hạt mang điện chạy trong dây, ba ampe kế và một vôn kế" loading="lazy"></a>
+      <div><h3><a href="/thi-nghiem/mach-dien/">Mạch điện</a></h3><p class="phu">Lớp 9, dùng lại được ở lớp 11</p><p class="hoi">Tháo một bóng đèn, vì sao bóng kia lúc thì tắt, lúc vẫn sáng?</p><p class="phu">Mắc hai đèn nối tiếp hoặc song song, tự đặt ampe kế và vôn kế. Đo điện trở một dây hợp kim để tìm ra định luật Ohm, rồi tìm điện trở giấu trong hộp kín.</p>
+      <p class="phu tai"><a href="/thi-nghiem/mach-dien/" download="Mạch điện.html">Tải về dùng không cần mạng (1,2 MB)</a></p></div></li>
+    <li class="bai" data-cap="2"><a class="anh" href="/thi-nghiem/thau-kinh-hoi-tu/" tabindex="-1" aria-hidden="true"><img src="/anh/thau-kinh-hoi-tu.jpg" width="1280" height="711" alt="Ngọn nến, thấu kính hội tụ và màn trên thước, ba tia sáng gặp nhau tại ảnh ngược chiều" loading="lazy"></a>
+      <div><h3><a href="/thi-nghiem/thau-kinh-hoi-tu/">Thấu kính hội tụ</a></h3><p class="phu">Lớp 9</p><p class="hoi">Che mất nửa thấu kính, ảnh có mất một nửa không?</p><p class="phu">Kéo ngọn nến, thấu kính và màn trên băng quang học rồi tự bắt nét. Đo xem ảnh nằm ở đâu, sau đó tìm tiêu cự của thấu kính mất nhãn.</p>
+      <p class="phu tai"><a href="/thi-nghiem/thau-kinh-hoi-tu/" download="Thấu kính hội tụ.html">Tải về dùng không cần mạng (1,2 MB)</a></p></div></li>
+    <li class="bai" data-cap="3"><a class="anh" href="/thi-nghiem/con-lac-lo-xo/" tabindex="-1" aria-hidden="true"><img src="/anh/con-lac-lo-xo.jpg" width="1280" height="711" alt="Vật nặng treo dưới lò xo, bên cạnh là băng giấy ghi đường hình sin" loading="lazy"></a>
       <div><h3><a href="/thi-nghiem/con-lac-lo-xo/">Con lắc lò xo</a></h3><p class="phu">Lớp 11</p><p class="hoi">Kéo vật ra xa gấp đôi, nó có về chậm hơn không?</p><p class="phu">Đo chu kì khi đổi biên độ, khối lượng, độ cứng và cả nơi làm thí nghiệm. Rồi dùng lò xo để cân một vật và tìm g của hành tinh lạ.</p>
       <p class="phu tai"><a href="/thi-nghiem/con-lac-lo-xo/" download="Con lắc lò xo.html">Tải về dùng không cần mạng (1,2 MB)</a></p></div></li>
-    <li class="bai"><a class="anh" href="/thi-nghiem/tu-truong-dong-dien/" tabindex="-1" aria-hidden="true"><img src="/anh/tu-truong-dong-dien.jpg" width="1280" height="711" alt="Dây dẫn thẳng xuyên qua bàn, các kim nam châm xếp thành vòng quanh dây" loading="lazy"></a>
+    <li class="bai" data-cap="2 3"><a class="anh" href="/thi-nghiem/tu-truong-dong-dien/" tabindex="-1" aria-hidden="true"><img src="/anh/tu-truong-dong-dien.jpg" width="1280" height="711" alt="Dây dẫn thẳng xuyên qua bàn, các kim nam châm xếp thành vòng quanh dây" loading="lazy"></a>
       <div><h3><a href="/thi-nghiem/tu-truong-dong-dien/">Từ trường của dòng điện</a></h3><p class="phu">Lớp 12, phần Khám phá dùng được cho lớp 7</p><p class="hoi">Đóng mạch điện, vì sao kim nam châm quay?</p><p class="phu">Không gian 3D xoay được. Xem đường sức quanh dây thẳng, vòng dây, ống dây, đo từ trường rồi tìm sợi dây giấu trong tường.</p>
       <p class="phu tai"><a href="/thi-nghiem/tu-truong-dong-dien/" download="Từ trường của dòng điện.html">Tải về dùng không cần mạng (0,8 MB)</a></p></div></li>
-    <li class="bai"><a class="anh" href="/thi-nghiem/giao-thoa-anh-sang/" tabindex="-1" aria-hidden="true"><img src="/anh/giao-thoa-anh-sang.jpg" width="1280" height="711" alt="Sóng từ hai khe chồng lên nhau, trên màn hiện các vân sáng tối" loading="lazy"></a>
+    <li class="bai" data-cap="3"><a class="anh" href="/thi-nghiem/giao-thoa-anh-sang/" tabindex="-1" aria-hidden="true"><img src="/anh/giao-thoa-anh-sang.jpg" width="1280" height="711" alt="Sóng từ hai khe chồng lên nhau, trên màn hiện các vân sáng tối" loading="lazy"></a>
       <div><h3><a href="/thi-nghiem/giao-thoa-anh-sang/">Giao thoa ánh sáng</a></h3><p class="phu">Lớp 11</p><p class="hoi">Bớt đi một nguồn sáng, vì sao chỗ tối lại sáng lên?</p><p class="phu">Hai khe, một màn, một thước kẹp. Đo khoảng vân, tìm bước sóng của đèn laser lạ và chiết suất của chất lỏng lạ.</p>
       <p class="phu tai"><a href="/thi-nghiem/giao-thoa-anh-sang/" download="Giao thoa ánh sáng.html">Tải về dùng không cần mạng (1,2 MB)</a></p></div></li>
   </ul></section>
   <section class="muc" id="video"><h2>Video</h2><ul class="luoi">
-    <li class="bai video"><a class="anh" href="/video/vong-tron-an-trong-lo-xo/" tabindex="-1" aria-hidden="true"><img src="/anh/vong-tron-an-trong-lo-xo.jpg" width="1280" height="720" alt="Hai điểm cùng quay trên hai vòng tròn, bóng của chúng trùng với hai con lắc lò xo" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>4:30</span></a>
+    <li class="bai video" data-cap="2"><a class="anh" href="/video/vi-sao-tau-thep-noi-duoc/" tabindex="-1" aria-hidden="true"><img src="/anh/vi-sao-tau-thep-noi-duoc.jpg" width="1280" height="720" alt="Con tàu chở hàng nổi trên mặt nước, bên cạnh là viên bi thép nằm dưới đáy bể" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:20</span></a>
+      <div><h3><a href="/video/vi-sao-tau-thep-noi-duoc/">Vì sao tàu thép nổi được</a></h3><p class="phu">Lớp 8</p><p class="hoi">Viên bi thép 10 gam chìm, con tàu thép 50 000 tấn lại nổi. Vì sao?</p></div></li>
+    <li class="bai video" data-cap="2"><a class="anh" href="/video/vi-sao-cau-vong-cong/" tabindex="-1" aria-hidden="true"><img src="/anh/vi-sao-cau-vong-cong.jpg" width="1280" height="720" alt="Tia sáng trắng đi vào giọt nước, phản xạ rồi tách thành các màu" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:26</span></a>
+      <div><h3><a href="/video/vi-sao-cau-vong-cong/">Vì sao cầu vồng cong</a></h3><p class="phu">Lớp 9</p><p class="hoi">Đi về phía cầu vồng bao xa cũng không tới gần được. Vì sao, và vì sao nó cong?</p></div></li>
+    <li class="bai video" data-cap="3"><a class="anh" href="/video/vong-tron-an-trong-lo-xo/" tabindex="-1" aria-hidden="true"><img src="/anh/vong-tron-an-trong-lo-xo.jpg" width="1280" height="720" alt="Hai điểm cùng quay trên hai vòng tròn, bóng của chúng trùng với hai con lắc lò xo" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>4:30</span></a>
       <div><h3><a href="/video/vong-tron-an-trong-lo-xo/">Vòng tròn ẩn trong lò xo</a></h3><p class="phu">Lớp 11</p><p class="hoi">Hai lò xo giống hệt nhau, một bên kéo xa gấp đôi. Thả cùng lúc, bên nào về trước?</p></div></li>
-    <li class="bai video"><a class="anh" href="/video/ve-tinh-dang-roi/" tabindex="-1" aria-hidden="true"><img src="/anh/ve-tinh-dang-roi.jpg" width="1280" height="720" alt="Khẩu pháo trên đỉnh núi bắn các viên đạn đi xa dần, viên cuối bay vòng quanh Trái Đất" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>4:16</span></a>
+    <li class="bai video" data-cap="3"><a class="anh" href="/video/ve-tinh-dang-roi/" tabindex="-1" aria-hidden="true"><img src="/anh/ve-tinh-dang-roi.jpg" width="1280" height="720" alt="Khẩu pháo trên đỉnh núi bắn các viên đạn đi xa dần, viên cuối bay vòng quanh Trái Đất" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>4:16</span></a>
       <div><h3><a href="/video/ve-tinh-dang-roi/">Vệ tinh đang rơi</a></h3><p class="phu">Lớp 10</p><p class="hoi">Ở độ cao 400 km, trọng lực vẫn còn gần 90% so với mặt đất. Vậy vì sao trạm vũ trụ không rơi xuống?</p></div></li>
   </ul></section>
 </main>
@@ -172,6 +191,14 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
   addEventListener('resize', co); co(); o.classList.add('san');
   if (!it) setTimeout(() => { if (!keo && !chay) { dat(0.22, 46); tha(); } }, 500);   // gảy một lần lúc mở trang
   window.__day = { nang: () => Math.max(...u.map(Math.abs)), dat, buoc, ve, lay: () => u };
+})();
+// Lọc theo cấp học; giữ lựa chọn trong địa chỉ (?cap=2) để gửi link đúng phần.
+(() => {
+  const o = document.querySelector('.loc'), nut = [...o.querySelectorAll('button')], bai = [...document.querySelectorAll('.bai')];
+  const loc = (c) => { nut.forEach((b) => b.setAttribute('aria-pressed', b.dataset.loc === c)); bai.forEach((b) => { b.hidden = !!c && !b.dataset.cap.split(' ').includes(c); });
+    document.querySelectorAll('.luoi').forEach((l) => { const h = [...l.children].filter((b) => !b.hidden); if (l.closest('#thi-nghiem')) h.forEach((b, i) => b.classList.toggle('rong', !i)); }); };
+  nut.forEach((b) => b.addEventListener('click', () => { loc(b.dataset.loc); history.replaceState(null, '', b.dataset.loc ? '?cap=' + b.dataset.loc : location.pathname); }));
+  const c = new URLSearchParams(location.search).get('cap'); o.hidden = false; loc(['2', '3'].includes(c) ? c : '');
 })();
 </script>
 </body>

@@ -1,6 +1,6 @@
 Trang này dùng các thư viện và phông chữ sau.
 
-===== p5.js 2.3.4 (con lắc lò xo, giao thoa ánh sáng): https://github.com/processing/p5.js
+===== p5.js 2.3.4 (con lắc lò xo, giao thoa ánh sáng, nổi hay chìm, mạch điện, thấu kính hội tụ): https://github.com/processing/p5.js
                     GNU LESSER GENERAL PUBLIC LICENSE
                        Version 2.1, February 1999
 
