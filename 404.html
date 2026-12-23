@@ -86,12 +86,17 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .xem header { padding-block: 36px 26px; }
 .rap { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 0 28px; align-items: stretch; }
 .rap video { aspect-ratio: 16 / 9; background: #0f1218; border-radius: 6px; }
-.loi { position: relative; min-height: 0; } .loi h2 { font-size: 1.05rem; margin-bottom: 10px; }
-.loi-cuon { position: absolute; inset: 34px 0 0; overflow-y: auto; border-top: 1px solid var(--ke); overscroll-behavior: contain; }
-.loi button { display: block; width: 100%; text-align: left; border: 0; background: none; color: var(--muc-nhat); font: inherit; font-size: 15px; line-height: 1.5; padding: 7px 12px; cursor: pointer; }
-.loi button:hover { color: var(--muc); text-decoration: underline; } .loi button[aria-current] { background: var(--vang); color: var(--muc); }
-.loi button:focus-visible { outline-offset: -3px; }
-.duoi { display: flex; flex-wrap: wrap; gap: 6px 28px; margin-top: 16px; }
+.rap.kin { display: block; } .rap.kin .loi { display: none; }
+.rap.kin video { max-width: max(640px, calc((100vh - 90px) * 16 / 9)); }
+.rap video.chuot { outline: none; }
+.loi { position: relative; min-height: 0; } .loi-dau { display: flex; align-items: center; justify-content: space-between; height: 34px; margin-top: -4px; } .loi h2 { font-size: 1.05rem; }
+.nut-loi { font: inherit; font-size: 15px; line-height: 1.2; color: var(--muc); background: #fff; border: 1px solid var(--muc); border-radius: 6px; padding: 5px 14px; cursor: pointer; }
+.nut-loi:hover { background: var(--vang); } .nut-loi[hidden] { display: none; } .duoi .nut-loi { padding-block: 8px; }
+.loi-cuon { position: absolute; inset: 40px 0 0; overflow-y: auto; border-top: 1px solid var(--ke); overscroll-behavior: contain; }
+.loi-cuon button { display: block; width: 100%; text-align: left; border: 0; background: none; color: var(--muc-nhat); font: inherit; font-size: 15px; line-height: 1.5; padding: 7px 12px; cursor: pointer; }
+.loi-cuon button:hover { color: var(--muc); text-decoration: underline; } .loi-cuon button[aria-current] { background: var(--vang); color: var(--muc); }
+.loi-cuon button:focus-visible { outline-offset: -3px; }
+.duoi { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 28px; margin-top: 16px; }
 .sau { margin-top: 48px; max-width: 46em; } .sau h2 { font-size: 1.5rem; margin-bottom: 10px; }
 .sau li { border-top: 1px solid var(--ke); padding-block: 16px; } .sau li:last-child { border-bottom: 1px solid var(--ke); }
 .sau summary { color: var(--xanh); cursor: pointer; margin-top: 6px; width: fit-content; } .sau details p { margin-top: 6px; }

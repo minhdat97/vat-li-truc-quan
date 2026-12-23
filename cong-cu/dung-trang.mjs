@@ -75,9 +75,9 @@ for (const v of VIDEO) {
       <source src="/${mp4}" type="video/mp4">
       <track kind="subtitles" srclang="vi" label="Tiếng Việt" src="/video/${v.ma}.vtt">
     </video>
-    <section class="loi" aria-label="Lời thoại"><h2>Lời thoại</h2><div class="loi-cuon">${dong.map((d) => `<button data-t="${giay(d.a)}">${h(d.chu)}</button>`).join('')}</div></section>
+    <section class="loi" aria-label="Lời thoại"><div class="loi-dau"><h2>Lời thoại</h2><button class="nut-loi" id="an-loi" aria-label="Ẩn lời thoại">Ẩn</button></div><div class="loi-cuon">${dong.map((d) => `<button data-t="${giay(d.a)}">${h(d.chu)}</button>`).join('')}</div></section>
   </div>
-  <div class="duoi"><a href="/${mp4}" download="${h(v.ten)}.mp4">Tải video (${MB(mp4)})</a>${tn ? `<a href="/thi-nghiem/${tn.ma}/">Làm thí nghiệm: ${tn.ten}</a>` : ''}</div>
+  <div class="duoi"><button class="nut-loi" id="hien-loi" hidden>Hiện lời thoại</button><a href="/${mp4}" download="${h(v.ten)}.mp4">Tải video (${MB(mp4)})</a>${tn ? `<a href="/thi-nghiem/${tn.ma}/">Làm thí nghiệm: ${tn.ten}</a>` : ''}</div>
   <section class="sau"><h2>Xem xong, thử trả lời</h2><ul>${v.cauHoi.map(([q, a]) => `
     <li><p>${q}</p><details><summary>Xem lời giải</summary><p>${a}</p></details></li>`).join('')}
   </ul></section>
