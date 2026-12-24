@@ -1,0 +1,264 @@
+1
+00:00:00,050 --> 00:00:02,400
+Trên đĩa cân này có một nam châm.
+
+2
+00:00:02,720 --> 00:00:05,460
+Một sợi dây đồng đi qua khe giữa hai cực.
+
+3
+00:00:05,780 --> 00:00:07,585
+Dây được giữ chặt ở bên ngoài,
+
+4
+00:00:07,585 --> 00:00:10,590
+không chạm vào nam châm, cũng không chạm vào cân.
+
+5
+00:00:11,933 --> 00:00:14,633
+Chỉnh cân về số 0, rồi bật dòng điện.
+
+6
+00:00:14,953 --> 00:00:16,452
+Số trên cân tăng lên.
+
+7
+00:00:16,850 --> 00:00:18,660
+Không ai đặt thêm gì lên đĩa.
+
+8
+00:00:18,980 --> 00:00:20,599
+Vậy cái gì vừa đè xuống?
+
+9
+00:00:20,900 --> 00:00:22,293
+Trả lời được câu này,
+
+10
+00:00:22,293 --> 00:00:26,180
+em sẽ đo được từ trường của nam châm, chỉ bằng một cái cân.
+
+11
+00:00:26,566 --> 00:00:28,096
+Nhìn dọc theo sợi dây.
+
+12
+00:00:28,416 --> 00:00:31,099
+Cực bắc ở bên trái, cực nam ở bên phải,
+
+13
+00:00:31,099 --> 00:00:34,266
+nên đường sức trong khe đi từ trái sang phải.
+
+14
+00:00:34,586 --> 00:00:36,336
+Dòng điện chạy về phía em.
+
+15
+00:00:36,633 --> 00:00:39,533
+Dòng điện nằm trong từ trường thì chịu lực từ.
+
+16
+00:00:39,853 --> 00:00:43,793
+Dùng quy tắc bàn tay trái, ta thấy lực này hướng thẳng lên trên.
+
+17
+00:00:44,083 --> 00:00:45,763
+Nam châm đẩy dây lên.
+
+18
+00:00:46,083 --> 00:00:49,198
+Theo định luật III Newton, dây cũng đẩy lại nam châm,
+
+19
+00:00:49,198 --> 00:00:51,943
+với lực đúng bằng như thế, nhưng hướng xuống.
+
+20
+00:00:52,233 --> 00:00:54,583
+Dây đã bị giữ chặt nên không nhúc nhích.
+
+21
+00:00:54,903 --> 00:00:58,833
+Còn nam châm thì đang nằm trên cân, nên cân thấy nặng thêm.
+
+22
+00:00:59,153 --> 00:01:01,593
+Phần nặng thêm ấy cho ta biết lực từ.
+
+23
+00:01:02,483 --> 00:01:04,733
+Lực từ này phụ thuộc vào những gì?
+
+24
+00:01:05,053 --> 00:01:07,743
+Tăng dòng điện gấp đôi, lực tăng gấp đôi.
+
+25
+00:01:08,063 --> 00:01:12,413
+Cho đoạn dây nằm trong từ trường dài gấp đôi, lực cũng gấp đôi.
+
+26
+00:01:13,616 --> 00:01:17,939
+Vậy lấy lực, chia cho cường độ dòng điện, rồi chia cho chiều dài dây,
+
+27
+00:01:17,939 --> 00:01:21,486
+ta được một con số không còn phụ thuộc vào sợi dây nữa.
+
+28
+00:01:21,806 --> 00:01:23,506
+Nó chỉ nói về từ trường.
+
+29
+00:01:23,900 --> 00:01:27,960
+Con số đó gọi là độ lớn cảm ứng từ, đơn vị là tesla.
+
+30
+00:01:28,250 --> 00:01:33,182
+Từ trường 1 T tác dụng lên 1 m dây, có dòng điện 1 A chạy qua,
+
+31
+00:01:33,182 --> 00:01:37,560
+và đặt vuông góc với đường sức, một lực đúng bằng 1 N.
+
+32
+00:01:38,649 --> 00:01:39,629
+Giờ ta đo.
+
+33
+00:01:39,949 --> 00:01:41,629
+Dòng điện là 2 A.
+
+34
+00:01:41,949 --> 00:01:44,859
+Đoạn dây nằm giữa hai cực dài 5 cm.
+
+35
+00:01:45,179 --> 00:01:47,329
+Cân chỉ thêm 0,82 g.
+
+36
+00:01:47,616 --> 00:01:50,266
+Cân đo bằng gam, còn ta cần niutơn.
+
+37
+00:01:50,586 --> 00:01:53,946
+Đổi ra kilôgam, rồi nhân với 9,8.
+
+38
+00:01:54,266 --> 00:01:56,366
+Lực từ khoảng 0,008 N.
+
+39
+00:01:56,649 --> 00:02:00,139
+Chia cho 2 A, rồi chia cho 0,05 m.
+
+40
+00:02:00,459 --> 00:02:03,649
+Cảm ứng từ trong khe khoảng 0,08 T.
+
+41
+00:02:04,049 --> 00:02:07,889
+Lực này rất nhỏ, chưa bằng trọng lượng của một vật nặng 1 g.
+
+42
+00:02:08,209 --> 00:02:11,169
+Tay ta không cảm thấy được, nhưng cân thì có.
+
+43
+00:02:12,166 --> 00:02:14,426
+Nhưng một lần đo thì chưa đủ tin.
+
+44
+00:02:14,746 --> 00:02:19,256
+Ta tăng dần dòng điện, từ 1 A đến 5 A, và ghi lại số trên cân.
+
+45
+00:02:19,649 --> 00:02:24,349
+Các điểm nằm gần như thẳng hàng, trên một đường thẳng đi qua gốc toạ độ.
+
+46
+00:02:24,669 --> 00:02:27,499
+Đúng như dự đoán, lực tỉ lệ với dòng điện.
+
+47
+00:02:27,783 --> 00:02:31,105
+Độ dốc của đường thẳng dùng cả 5 lần đo cùng lúc,
+
+48
+00:02:31,105 --> 00:02:33,713
+nên sai số của từng lần được san bớt.
+
+49
+00:02:34,033 --> 00:02:37,333
+Chia độ dốc cho chiều dài dây, ta có cảm ứng từ.
+
+50
+00:02:37,733 --> 00:02:39,823
+Còn nếu đảo chiều dòng điện thì sao?
+
+51
+00:02:40,143 --> 00:02:44,273
+Lực đổi chiều, nam châm được nâng lên, và cân chỉ số âm.
+
+52
+00:02:45,366 --> 00:02:46,626
+Có hai điều cần nhớ.
+
+53
+00:02:46,946 --> 00:02:48,736
+Dây phải vuông góc với đường sức.
+
+54
+00:02:49,056 --> 00:02:52,986
+Và chiều dài trong công thức chỉ là đoạn dây nằm trong từ trường,
+
+55
+00:02:52,986 --> 00:02:54,446
+không phải cả sợi dây.
+
+56
+00:02:54,833 --> 00:02:58,490
+Trong phòng thí nghiệm, em có thể gặp một kiểu cân khác,
+
+57
+00:02:58,490 --> 00:03:00,373
+treo khung dây vào đòn cân.
+
+58
+00:03:00,693 --> 00:03:03,779
+Cách làm khác nhau, nhưng ý tưởng chỉ có một:
+
+59
+00:03:03,779 --> 00:03:06,143
+cân lực từ, rồi suy ra từ trường.
+
+60
+00:03:06,533 --> 00:03:10,713
+Từ trường Trái Đất yếu hơn từ trường trong khe này hơn 1 000 lần.
+
+61
+00:03:11,033 --> 00:03:14,173
+Muốn đo nó theo cách này, cân phải nhạy hơn rất nhiều.
+
+62
+00:03:14,566 --> 00:03:16,496
+Các viện đo lường còn làm ngược lại.
+
+63
+00:03:16,816 --> 00:03:20,776
+Họ dùng lực từ, để xác định thật chính xác khối lượng 1 kg.
+
+64
+00:03:21,166 --> 00:03:23,336
+Cái cân không hề biết gì về từ trường.
+
+65
+00:03:23,656 --> 00:03:24,886
+Nó chỉ đo một lực.
+
+66
+00:03:25,206 --> 00:03:30,106
+Nhưng khi hiểu lực ấy từ đâu ra, ta đo được cả thứ mà mắt không nhìn thấy.
+
