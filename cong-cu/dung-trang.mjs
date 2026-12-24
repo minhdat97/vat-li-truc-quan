@@ -1,6 +1,6 @@
 // Dựng toàn bộ trang từ noi-dung.mjs: node cong-cu/dung-trang.mjs
 import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
-import { TRANG, THI_NGHIEM, VIDEO } from './noi-dung.mjs'; import { net, oVuong, MUC } from './logo.mjs';
+import { TRANG, THI_NGHIEM, VIDEO } from './noi-dung.mjs'; import { CAP, xepBai } from './chuong-trinh.mjs'; import { net, oVuong, MUC } from './logo.mjs';
 const CC = path.dirname(fileURLToPath(import.meta.url)), GOC = path.join(CC, '..');
 const NGUON = process.env.MO_PHONG || path.join(GOC, '../mo-phong');
 const doc = (f) => fs.readFileSync(path.join(CC, f), 'utf8');
@@ -9,6 +9,8 @@ const h = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&
 const MB = (f) => { const b = fs.statSync(path.join(GOC, f)).size / 1e6; return (b < 10 ? b.toFixed(1) : b.toFixed(0)).replace('.', ',') + ' MB'; };
 const phut = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 const nhan = (extra = '') => `<svg viewBox="0 14 64 36" aria-hidden="true"${extra}>${net({ day: 4 })}</svg>`;
+const LOP = xepBai(THI_NGHIEM, VIDEO), choCua = (b) => { const [l, d] = b.o[0].split('/'), lop = LOP.find((x) => x.lop === +l); return { lop, chuDe: lop.chuDe.find((x) => x.ma === d) }; };
+const dem = (bai) => { const t = bai.filter((b) => b.loai === 'thi-nghiem').length, v = bai.length - t; return [t && `${t} thí nghiệm`, v && `${v} video`].filter(Boolean).join(', ') || 'Chưa có bài'; };
 const dauTrang = ({ ten, moTa, duong, anh = '/anh/chia-se.png', them = '' }) => `<title>${h(ten)}</title>
 <meta name="description" content="${h(moTa)}">
 <link rel="canonical" href="${TRANG.goc}${duong}">
@@ -23,6 +25,7 @@ const dauTrang = ({ ten, moTa, duong, anh = '/anh/chia-se.png', them = '' }) => 
 <meta property="og:url" content="${TRANG.goc}${duong}">
 <meta property="og:image" content="${TRANG.goc}${anh}">
 <meta name="twitter:card" content="summary_large_image">${them}`;
+const chonLop = (dang) => `<nav class="cac-lop" aria-label="Chọn lớp">${CAP.map((c) => `<span role="group" aria-label="${c.ten}"><b aria-hidden="true">Lớp</b>${c.lop.map(({ lop }) => `<a href="/lop-${lop}/" aria-label="Lớp ${lop}"${lop === dang ? ' aria-current="true"' : ''}>${lop}</a>`).join('')}</span>`).join('')}</nav>`;
 const khung = (o, than, js = '') => `<!doctype html>
 <html lang="vi">
 <head>
@@ -35,7 +38,7 @@ ${dauTrang(o)}
 <body>
 <div class="dau"><div class="khung">
   <a class="hieu" href="/">${nhan()}${TRANG.ten}</a>
-  <nav aria-label="Các phần"><a href="/#thi-nghiem">Thí nghiệm</a><a href="/#video">Video</a></nav>
+  ${chonLop(o.lop)}
 </div></div>
 ${than}
 <footer class="cuoi"><div class="khung">
@@ -57,16 +60,18 @@ for (const t of THI_NGHIEM) {
   ghi(`thi-nghiem/${t.ma}/index.html`, s);
 }
 
+const loaiBai = (b) => (b.loai === 'video' ? `Video ${phut(b.giay)}` : 'Thí nghiệm');
+
 // — Video: phụ đề và lời thoại lấy từ .srt
 const giay = (s) => { const [a, b, c] = s.replace(',', '.').split(':'); return a * 3600 + b * 60 + +c; };
 for (const v of VIDEO) {
   const srt = fs.readFileSync(path.join(GOC, `video/${v.ma}.srt`), 'utf8').replace(/\r/g, '').trim();
   const dong = srt.split(/\n\n+/).map((k) => { const [, t, ...c] = k.split('\n'), [a, b] = t.split(' --> '); return { a, b, chu: c.join(' ') }; });
   ghi(`video/${v.ma}.vtt`, 'WEBVTT\n\n' + dong.map((d) => `${d.a.replace(',', '.')} --> ${d.b.replace(',', '.')}\n${d.chu}`).join('\n\n') + '\n');
-  const tn = THI_NGHIEM.find((t) => t.ma === v.lienQuan), mp4 = `video/${v.ma}.mp4`;
-  ghi(`video/${v.ma}/index.html`, khung({ ten: `${v.ten}: video vật lí`, moTa: `${v.hoi} ${v.moTa}`, duong: `/video/${v.ma}/`, anh: `/anh/${v.ma}.jpg` }, `<main class="khung xem">
+  const tn = THI_NGHIEM.find((t) => t.ma === v.lienQuan), mp4 = `video/${v.ma}.mp4`, { lop, chuDe } = choCua(v), cung = chuDe.bai.filter((b) => b.ma !== v.ma);
+  ghi(`video/${v.ma}/index.html`, khung({ ten: `${v.ten}: video vật lí`, moTa: `${v.hoi} ${v.moTa}`, duong: `/video/${v.ma}/`, anh: `/anh/${v.ma}.jpg`, lop: lop.lop }, `<main class="khung xem">
   <header>
-    <p class="phu">Video ${v.lop.toLowerCase()}</p>
+    <p class="duong"><a href="/lop-${lop.lop}/">Lớp ${lop.lop}</a> <span aria-hidden="true">/</span> <a href="/lop-${lop.lop}/#${chuDe.ma}">${chuDe.ten}</a></p>
     <h1>${v.ten}</h1>
     <p class="hoi">${v.hoi}</p>
   </header>
@@ -80,34 +85,52 @@ for (const v of VIDEO) {
   <div class="duoi"><button class="nut-loi" id="hien-loi" hidden>Hiện lời thoại</button><a href="/${mp4}" download="${h(v.ten)}.mp4">Tải video (${MB(mp4)})</a>${tn ? `<a href="/thi-nghiem/${tn.ma}/">Làm thí nghiệm: ${tn.ten}</a>` : ''}</div>
   <section class="sau"><h2>Xem xong, thử trả lời</h2><ul>${v.cauHoi.map(([q, a]) => `
     <li><p>${q}</p><details><summary>Xem lời giải</summary><p>${a}</p></details></li>`).join('')}
-  </ul></section>
+  </ul></section>${cung.length ? `
+  <section class="cung"><h2>Cùng chủ đề</h2><ul>${cung.map((b) => `<li><a href="/${b.loai}/${b.ma}/"><img src="/anh/${b.ma}.jpg" width="1280" height="720" alt="" loading="lazy"><span>${b.ten}</span></a><p class="phu">${loaiBai(b)}</p></li>`).join('')}</ul></section>` : ''}
 </main>`, doc('xem.js')));
 }
 
-// — Trang chủ
-const anhBai = (href, ma, alt, cao, som, them = '') => `<a class="anh" href="${href}" tabindex="-1" aria-hidden="true"><img src="/anh/${ma}.jpg" width="1280" height="${cao}" alt="${h(alt)}"${som ? '' : ' loading="lazy"'}>${them}</a>`;
-const baiTN = (t, i) => `<li class="bai${i ? '' : ' rong'}" data-cap="${t.cap}">${anhBai(`/thi-nghiem/${t.ma}/`, t.ma, t.alt, 711, !i)}
-      <div><h3><a href="/thi-nghiem/${t.ma}/">${t.ten}</a></h3><p class="phu">${t.lop}</p><p class="hoi">${t.hoi}</p><p class="phu">${t.lam}</p>
-      <p class="phu tai"><a href="/thi-nghiem/${t.ma}/" download="${h(t.ten)}.html">Tải về dùng không cần mạng (${MB(`thi-nghiem/${t.ma}/index.html`)})</a></p></div></li>`;
-const baiV = (v) => `<li class="bai video" data-cap="${v.cap}">${anhBai(`/video/${v.ma}/`, v.ma, v.alt, 720, false, `<span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="${MUC}"/></svg>${phut(v.giay)}</span>`)}
-      <div><h3><a href="/video/${v.ma}/">${v.ten}</a></h3><p class="phu">${v.lop}</p><p class="hoi">${v.hoi}</p></div></li>`;
+// — Thẻ bài, dùng ở trang lớp và mục Mới thêm
+const the = (b, lop, som) => { const v = b.loai === 'video', url = `/${b.loai}/${b.ma}/`, ghiChu = b.ghi?.[lop]; return `<li class="bai ${b.loai}">
+      <a class="anh" href="${url}" tabindex="-1" aria-hidden="true"><img src="/anh/${b.ma}.jpg" width="1280" height="${v ? 720 : 711}" alt="${h(b.alt)}"${som ? '' : ' loading="lazy"'}><span class="nhan">${v ? `<svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="${MUC}"/></svg>${phut(b.giay)}` : 'Làm thử'}</span></a>
+      <div><h3><a href="${url}">${b.ten}</a></h3><p class="phu">${v ? 'Video' : 'Thí nghiệm'}${ghiChu ? `, ${ghiChu}` : ''}</p><p class="hoi">${b.hoi}</p>${v ? '' : `<p class="phu">${b.lam}</p>
+      <p class="phu tai"><a href="${url}" download="${h(b.ten)}.html">Tải về dùng không cần mạng (${MB(`thi-nghiem/${b.ma}/index.html`)})</a></p>`}</div></li>`; };
+
+// — Trang từng lớp: mỗi chủ đề một mục, theo thứ tự chương trình
+for (const l of LOP) {
+  const co = l.chuDe.filter((d) => d.bai.length), ten = `Vật lí lớp ${l.lop}`;
+  ghi(`lop-${l.lop}/index.html`, khung({ ten: `${ten}: thí nghiệm ảo và video theo chủ đề`, moTa: `${ten} theo từng chủ đề: ${l.chuDe.map((d) => d.ten).join('; ')}.`, duong: `/lop-${l.lop}/`, lop: l.lop, them: l.bai.length ? '' : '\n<meta name="robots" content="noindex">' }, `<main class="khung lop">
+  <header><h1>Lớp ${l.lop}</h1><p class="hoi">${l.mon}. ${dem(l.bai)}.</p></header>
+  <nav class="muc-luc" aria-label="Chủ đề lớp ${l.lop}"><h2>Chủ đề</h2><ol>${l.chuDe.map((d) => `<li>${d.bai.length ? `<a href="#${d.ma}">${d.ten}</a> <span aria-label="${d.bai.length} bài">${d.bai.length}</span>` : `<span class="chua">${d.ten}</span>`}</li>`).join('')}</ol></nav>
+  <div class="cac-muc">${co.map((d, i) => `
+    <section class="muc" id="${d.ma}"><h2>${d.ten}</h2><ul class="luoi">${d.bai.map((b, k) => the(b, l.lop, !i && k < 2)).join('\n')}</ul></section>`).join('')}${co.length ? '' : `
+    <p class="chua-co">Lớp ${l.lop} chưa có bài nào. Các lớp khác chọn ở thanh trên cùng.</p>`}
+  </div>
+</main>`));
+}
+
+// — Trang chủ: mục lục Cấp → Lớp → Chủ đề, rồi các bài mới
+const moi = [...VIDEO.map((b) => ({ ...b, loai: 'video' })), ...THI_NGHIEM.map((b) => ({ ...b, loai: 'thi-nghiem' }))].sort((a, b) => (b.ngay || '').localeCompare(a.ngay || '')).slice(0, 3);
+const hang = (l) => { const b = l.bai.find((x) => x.o[0].startsWith(`${l.lop}/`)) || l.bai[0]; return `<li class="hang">
+      <a class="anh" href="/lop-${l.lop}/" tabindex="-1" aria-hidden="true">${b ? `<img src="/anh/${b.ma}.jpg" width="1280" height="720" alt="" loading="lazy">` : nhan()}</a>
+      <div><h3><a href="/lop-${l.lop}/">Lớp ${l.lop}</a></h3><p class="phu">${dem(l.bai)}</p></div>
+      <ul>${l.chuDe.map((d) => `<li>${d.bai.length ? `<a href="/lop-${l.lop}/#${d.ma}">${d.ten}</a> <span aria-label="${d.bai.length} bài">${d.bai.length}</span>` : `<span class="chua">${d.ten}</span>`}</li>`).join('')}</ul></li>`; };
 ghi('index.html', khung({ ten: `${TRANG.ten}: thí nghiệm ảo và video cho cấp 2, cấp 3`, moTa: TRANG.moTa, duong: '/' }, `<div class="mo"><div class="khung">
   <h1><span>Đoán trước.</span> <span>Làm thử.</span> <span>Rồi xem vì sao.</span></h1>
   <p>${TRANG.moTa.replace(/cấp (\d)/g, 'cấp&nbsp;$1')}</p>
 </div></div>
 <div class="day"><canvas aria-hidden="true"></canvas><button class="hat" aria-label="Gảy sợi dây"></button><p class="loi-day" aria-live="polite">Kéo thử đi</p></div>
-<main class="khung">
-  <div class="loc" role="group" aria-label="Chọn cấp học" hidden><button data-loc="" aria-pressed="true">Tất cả</button><button data-loc="2" aria-pressed="false">Cấp 2</button><button data-loc="3" aria-pressed="false">Cấp 3</button></div>
-  <section class="muc" id="thi-nghiem"><h2>Thí nghiệm</h2><ul class="luoi">
-    ${THI_NGHIEM.map(baiTN).join('\n    ')}
+<main class="khung">${CAP.map((c) => `
+  <section class="cap" id="cap-${c.cap}"><h2>${c.ten}</h2><ol>
+    ${LOP.filter((l) => l.cap === c.cap).map(hang).join('\n    ')}
+  </ol></section>`).join('')}
+  <section class="muc moi"><h2>Mới thêm</h2><ul class="luoi">
+    ${moi.map((b) => the(b, 0).replace(/<p class="phu">(Video|Thí nghiệm)/, `<p class="phu">$1 lớp ${b.o[0].split('/')[0]}`)).join('\n    ')}
   </ul></section>
-  <section class="muc" id="video"><h2>Video</h2><ul class="luoi">
-    ${VIDEO.map(baiV).join('\n    ')}
-  </ul></section>
-</main>`, doc('day.js') + doc('loc.js')));
+</main>`, doc('day.js')));
 ghi('404.html', khung({ ten: `Không có trang này: ${TRANG.ten}`, moTa: TRANG.moTa, duong: '/', }, `<main class="khung xem"><header><h1>Không có trang này</h1><p class="hoi">Có thể bài đã được thay bằng bài khác. Các thí nghiệm và video đang có đều nằm ở <a href="/">trang chủ</a>.</p></header></main>`).replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"'));
 
-const duong = ['/', ...THI_NGHIEM.map((t) => `/thi-nghiem/${t.ma}/`), ...VIDEO.map((v) => `/video/${v.ma}/`)];
+const duong = ['/', ...LOP.filter((l) => l.bai.length).map((l) => `/lop-${l.lop}/`), ...THI_NGHIEM.map((t) => `/thi-nghiem/${t.ma}/`), ...VIDEO.map((v) => `/video/${v.ma}/`)];
 ghi('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${duong.map((d) => `  <url><loc>${TRANG.goc}${d}</loc></url>`).join('\n')}\n</urlset>\n`);
 ghi('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${TRANG.goc}/sitemap.xml\n`);
 ghi('favicon.svg', oVuong({ bo: 13 }) + '\n');

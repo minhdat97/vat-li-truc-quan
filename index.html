@@ -39,8 +39,11 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .dau a { color: var(--muc); text-decoration: none; }
 .hieu { display: flex; align-items: center; gap: 11px; font-weight: 600; font-size: 19px; white-space: nowrap; }
 .hieu svg { width: 46px; height: 30px; }
-.dau nav { display: flex; gap: 6px 26px; }
-.dau nav a { padding-block: 8px; } .dau nav a:hover, .cuoi a:hover { text-decoration: underline; }
+.cac-lop { display: flex; gap: 4px 26px; }
+.cac-lop > span { display: flex; align-items: center; gap: 2px; } .cac-lop b { font-weight: 400; margin-right: 6px; }
+.cac-lop a { display: grid; place-items: center; min-width: 42px; height: 42px; border-radius: 6px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.cac-lop a:hover { box-shadow: inset 0 0 0 2px var(--muc); } .cac-lop a[aria-current] { background: var(--muc); color: var(--vang); }
+.cuoi a:hover { text-decoration: underline; }
 
 .mo { background: var(--vang); }
 .mo span { white-space: nowrap; }
@@ -54,31 +57,48 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .hat:focus-visible { border-radius: 50%; outline-offset: -8px; }
 .loi-day { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } /* chữ thấy được do day.js vẽ trên dây */
 
-.loc { display: inline-flex; margin-bottom: 14px; }
-.loc[hidden], .bai[hidden] { display: none !important; }
-.loc button { font: inherit; color: inherit; background: #fff; border: 1px solid var(--muc); margin-left: -1px; padding: 8px 18px; min-height: 44px; cursor: pointer; }
-.loc button:first-child { border-radius: 6px 0 0 6px; margin: 0; } .loc button:last-child { border-radius: 0 6px 6px 0; }
-.loc button[aria-pressed=true] { background: var(--muc); color: #fff; } .loc button:focus-visible { position: relative; z-index: 1; }
+.cap { padding-block: 26px 34px; }
+.cap > h2, .muc > h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); letter-spacing: -.015em; }
+.hang { display: grid; grid-template-columns: 232px 200px minmax(0, 1fr); gap: 0 32px; align-items: center; padding-block: 20px; border-top: 1px solid var(--ke); }
+.cap > h2 { margin-bottom: 16px; }
+.hang .anh { margin: 0; }
+.hang .anh > svg { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--vang); padding: 22px 60px; }
+.hang h3 { font-size: 1.9rem; letter-spacing: -.02em; } .hang h3 a { color: inherit; text-decoration: none; } .hang h3 a:hover, .hang .anh:hover + div h3 a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
+.hang > ul { columns: 2; column-gap: 28px; }
+.hang > ul li, .muc-luc li { padding-block: 6px; line-height: 1.4; break-inside: avoid; }
+.hang li > span:not(.chua), .muc-luc li > span:not(.chua) { color: var(--muc-nhat); font-size: 15px; margin-left: 4px; font-variant-numeric: tabular-nums; }
+.chua { color: var(--muc-nhat); }
+
 .muc { padding-block: 24px 40px; } .muc + .muc { padding-top: 56px; }
-.muc > h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); letter-spacing: -.015em; margin-bottom: 26px; }
+.muc > h2 { margin-bottom: 24px; }
 .luoi { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 52px 40px; }
 .bai { display: flex; flex-direction: column; gap: 6px; }
 .bai h3 a { color: inherit; text-decoration: none; }
 .anh { display: block; position: relative; overflow: hidden; border-radius: 6px; background: #0e1420; margin-bottom: 16px; }
-.anh img { aspect-ratio: 9 / 5; object-fit: cover; } .video .anh img { aspect-ratio: 16 / 9; }
+.anh img { aspect-ratio: 16 / 9; object-fit: cover; }
+.moi .luoi { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px 32px; } .moi .bai h3 { font-size: 1.25rem; } .moi .bai .hoi { font-size: 1rem; } .moi .bai .hoi ~ .phu { display: none; }
 .anh::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px rgb(23 38 58 / .16); }
 .anh:hover::after, .bai:has(h3 a:hover) .anh::after { box-shadow: inset 0 0 0 5px var(--vang); }
 .bai h3 { font-size: 1.45rem; } .bai .hoi { font-size: 1.1rem; margin: 8px 0 6px; }
 .bai .tai { margin-top: 8px; }
 .bai h3 a:hover, .anh:hover + div h3 a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
 .bai .phu { max-width: 40em; }
-.rong { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 0 40px; align-items: center; }
-.rong .anh { margin: 0; } .rong h3 { font-size: clamp(1.7rem, 3vw, 2.3rem); letter-spacing: -.015em; } .rong .hoi { font-size: 1.25rem; margin: 12px 0 10px; }
-.phat { position: absolute; left: 16px; bottom: 16px; display: flex; align-items: center; gap: 9px; background: var(--vang); color: var(--muc); font-weight: 600; font-size: 15px; line-height: 1; padding: 11px 15px 11px 13px; border-radius: 5px; font-variant-numeric: tabular-nums; }
-.phat svg { width: 13px; height: 15px; }
+.nhan { position: absolute; left: 16px; bottom: 16px; display: flex; align-items: center; gap: 9px; background: var(--vang); color: var(--muc); font-weight: 600; font-size: 15px; line-height: 1; padding: 11px 15px 11px 13px; border-radius: 5px; font-variant-numeric: tabular-nums; }
+.nhan svg { width: 13px; height: 15px; }
 
 .cuoi { border-top: 1px solid var(--ke); margin-top: 64px; padding-block: 28px 44px; font-size: 15px; color: var(--muc-nhat); }
 .cuoi .khung { display: grid; gap: 8px; } .cuoi p { max-width: 62em; } .cuoi a { color: inherit; }
+
+.lop { display: grid; grid-template-columns: 236px minmax(0, 1fr); gap: 0 56px; align-items: start; }
+.lop > header { grid-column: 1 / -1; padding-block: 36px 34px; } .lop h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); letter-spacing: -.025em; } .lop header .hoi { font-size: 1.15rem; margin-top: 10px; }
+.muc-luc { position: sticky; top: 24px; } .muc-luc h2 { font-size: 1.05rem; padding-bottom: 8px; margin-bottom: 7px; border-bottom: 1px solid var(--ke); }
+.cac-muc .muc { padding-block: 0 60px; } .cac-muc .muc + .muc { padding-top: 0; }
+.chua-co { font-size: 1.1rem; }
+.duong { font-size: 15px; } .duong span { color: var(--muc-nhat); margin-inline: 3px; }
+.cung { margin-top: 56px; } .cung h2 { font-size: 1.5rem; margin-bottom: 18px; }
+.cung ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 26px 28px; }
+.cung a { color: inherit; font-weight: 600; line-height: 1.35; text-decoration: none; } .cung a:hover span { text-decoration: underline; text-underline-offset: .2em; }
+.cung img { aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; margin-bottom: 10px; } .cung a:hover img { outline: 4px solid var(--vang); outline-offset: -4px; }
 
 .xem h1 { font-size: clamp(1.9rem, 4vw, 3rem); letter-spacing: -.02em; margin-top: 6px; }
 .xem .hoi { font-size: 1.2rem; max-width: 40em; margin-top: 12px; }
@@ -101,18 +121,23 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .sau summary { color: var(--xanh); cursor: pointer; margin-top: 6px; width: fit-content; } .sau details p { margin-top: 6px; }
 
 @media (max-width: 1000px) { .rap { grid-template-columns: minmax(0, 1fr); } .loi { height: 300px; margin-top: 24px; } }
-@media (max-width: 760px) {
-  .luoi { grid-template-columns: minmax(0, 1fr); gap: 44px; }
-  .rong { display: flex; align-items: stretch; } .rong .anh { margin-bottom: 10px; } .rong h3 { font-size: 1.45rem; } .rong .hoi { font-size: 1.1rem; margin: 6px 0; }
-  .dau nav { gap: 18px; font-size: 16px; } .hieu { font-size: 17px; gap: 8px; } .hieu svg { width: 38px; height: 25px; }
+@media (max-width: 1000px) {
+  .hang { grid-template-columns: 180px minmax(0, 1fr); gap: 12px 24px; } .hang > ul { grid-column: 1 / -1; }
+  .lop { grid-template-columns: minmax(0, 1fr); } .lop > header { padding-bottom: 22px; } .muc-luc { position: static; margin-bottom: 44px; } .muc-luc ol { columns: 2; column-gap: 28px; }
 }
-@media (max-width: 430px) { .dau .khung { flex-wrap: wrap; } }
+@media (max-width: 760px) {
+  .luoi, .moi .luoi { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .hang { grid-template-columns: 116px minmax(0, 1fr); gap: 12px 18px; } .hang .anh > svg { padding: 12px 24px; } .hang h3 { font-size: 1.6rem; } .hang > ul { column-gap: 18px; }
+  .dau .khung { flex-wrap: wrap; padding-block: 12px; gap: 6px 24px; } .hieu { font-size: 17px; gap: 8px; } .hieu svg { width: 38px; height: 25px; }
+  .cac-lop { width: 100%; justify-content: space-between; gap: 0; } .cac-lop span + span b { display: none; } .cac-lop a { min-width: 0; width: clamp(34px, 11vw, 48px); height: 44px; }
+  .cung ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 18px; }
+}
 </style>
 </head>
 <body>
 <div class="dau"><div class="khung">
   <a class="hieu" href="/"><svg viewBox="0 14 64 36" aria-hidden="true"><g fill="none" stroke="#17263a" stroke-width="4"><path d="M-6 47.38C-3.89 46.03 -1.78 44.2 0.33 42.04C2.44 39.89 4.56 37.42 6.67 34.86C8.78 32.29 10.89 29.64 13 27.14C15.11 24.64 17.22 22.3 19.33 20.33C21.44 18.35 23.56 16.75 25.67 15.66C27.78 14.57 29.89 14 32 14C34.11 14 36.22 14.57 38.33 15.66C40.44 16.75 42.56 18.35 44.67 20.33C46.78 22.3 48.89 24.64 51 27.14C53.11 29.64 55.22 32.29 57.33 34.86C59.44 37.42 61.56 39.89 63.67 42.04C65.78 44.2 67.89 46.03 70 47.38"/><path d="M-6 16.62C-3.89 17.97 -1.78 19.8 0.33 21.96C2.44 24.11 4.56 26.58 6.67 29.14C8.78 31.71 10.89 34.36 13 36.86C15.11 39.36 17.22 41.7 19.33 43.67C21.44 45.65 23.56 47.25 25.67 48.34C27.78 49.43 29.89 50 32 50C34.11 50 36.22 49.43 38.33 48.34C40.44 47.25 42.56 45.65 44.67 43.67C46.78 41.7 48.89 39.36 51 36.86C53.11 34.36 55.22 31.71 57.33 29.14C59.44 26.58 61.56 24.11 63.67 21.96C65.78 19.8 67.89 17.97 70 16.62"/></g><circle cx="32" cy="32" r="8" fill="#17263a"/></svg>Vật lí trực quan</a>
-  <nav aria-label="Các phần"><a href="/#thi-nghiem">Thí nghiệm</a><a href="/#video">Video</a></nav>
+  <nav class="cac-lop" aria-label="Chọn lớp"><span role="group" aria-label="Cấp 2"><b aria-hidden="true">Lớp</b><a href="/lop-6/" aria-label="Lớp 6">6</a><a href="/lop-7/" aria-label="Lớp 7">7</a><a href="/lop-8/" aria-label="Lớp 8">8</a><a href="/lop-9/" aria-label="Lớp 9">9</a></span><span role="group" aria-label="Cấp 3"><b aria-hidden="true">Lớp</b><a href="/lop-10/" aria-label="Lớp 10">10</a><a href="/lop-11/" aria-label="Lớp 11">11</a><a href="/lop-12/" aria-label="Lớp 12">12</a></span></nav>
 </div></div>
 <div class="mo"><div class="khung">
   <h1><span>Đoán trước.</span> <span>Làm thử.</span> <span>Rồi xem vì sao.</span></h1>
@@ -120,50 +145,48 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 </div></div>
 <div class="day"><canvas aria-hidden="true"></canvas><button class="hat" aria-label="Gảy sợi dây"></button><p class="loi-day" aria-live="polite">Kéo thử đi</p></div>
 <main class="khung">
-  <div class="loc" role="group" aria-label="Chọn cấp học" hidden><button data-loc="" aria-pressed="true">Tất cả</button><button data-loc="2" aria-pressed="false">Cấp 2</button><button data-loc="3" aria-pressed="false">Cấp 3</button></div>
-  <section class="muc" id="thi-nghiem"><h2>Thí nghiệm</h2><ul class="luoi">
-    <li class="bai rong" data-cap="3"><a class="anh" href="/thi-nghiem/luc-tu-len-day-dan/" tabindex="-1" aria-hidden="true"><img src="/anh/luc-tu-len-day-dan.jpg" width="1280" height="711" alt="Thanh dẫn treo giữa hai cực nam châm bị lực từ đẩy lệch sang một bên"></a>
-      <div><h3><a href="/thi-nghiem/luc-tu-len-day-dan/">Lực từ lên dây dẫn</a></h3><p class="phu">Lớp 12</p><p class="hoi">Dây dẫn không phải nam châm, vì sao nam châm đẩy được nó?</p><p class="phu">Đóng mạch cho thanh dẫn văng khỏi nam châm. Dùng cân dòng điện đo lực khi đổi dòng điện, chiều dài và góc, rồi tìm cảm ứng từ của nam châm lạ.</p>
-      <p class="phu tai"><a href="/thi-nghiem/luc-tu-len-day-dan/" download="Lực từ lên dây dẫn.html">Tải về dùng không cần mạng (1,3 MB)</a></p></div></li>
-    <li class="bai" data-cap="3"><a class="anh" href="/thi-nghiem/hat-dien-trong-tu-truong/" tabindex="-1" aria-hidden="true"><img src="/anh/hat-dien-trong-tu-truong.jpg" width="1280" height="711" alt="Hạt mang điện để lại vệt xoắn ốc quanh các đường sức từ" loading="lazy"></a>
-      <div><h3><a href="/thi-nghiem/hat-dien-trong-tu-truong/">Hạt điện trong từ trường</a></h3><p class="phu">Lớp 12, phần mở rộng về lực Lorentz</p><p class="hoi">Hạt bay nhanh gấp đôi, nó đi hết một vòng có nhanh hơn không?</p><p class="phu">Bắn electron, proton, hạt alpha vào từ trường để thấy đường tròn và đường xoắn ốc. Đo bán kính, chu kì, rồi dùng khối phổ kế nhận ra đồng vị.</p>
-      <p class="phu tai"><a href="/thi-nghiem/hat-dien-trong-tu-truong/" download="Hạt điện trong từ trường.html">Tải về dùng không cần mạng (1,3 MB)</a></p></div></li>
-    <li class="bai" data-cap="2"><a class="anh" href="/thi-nghiem/noi-hay-chim/" tabindex="-1" aria-hidden="true"><img src="/anh/noi-hay-chim.jpg" width="1280" height="711" alt="Khối vật treo dưới lực kế, nhúng trong bình tràn; nước tràn chảy sang cốc đặt trên cân" loading="lazy"></a>
-      <div><h3><a href="/thi-nghiem/noi-hay-chim/">Nổi hay chìm</a></h3><p class="phu">Lớp 8</p><p class="hoi">Vật nặng gấp đôi có được nước đẩy mạnh gấp đôi không?</p><p class="phu">Nhúng vật vào bình tràn, đọc lực kế và cân phần nước tràn để tìm ra lực đẩy Archimedes. Rồi thử xem vương miện có phải vàng ròng không.</p>
-      <p class="phu tai"><a href="/thi-nghiem/noi-hay-chim/" download="Nổi hay chìm.html">Tải về dùng không cần mạng (1,2 MB)</a></p></div></li>
-    <li class="bai" data-cap="2 3"><a class="anh" href="/thi-nghiem/mach-dien/" tabindex="-1" aria-hidden="true"><img src="/anh/mach-dien.jpg" width="1280" height="711" alt="Hai bóng đèn mắc song song đang sáng, hạt mang điện chạy trong dây, ba ampe kế và một vôn kế" loading="lazy"></a>
-      <div><h3><a href="/thi-nghiem/mach-dien/">Mạch điện</a></h3><p class="phu">Lớp 9, dùng lại được ở lớp 11</p><p class="hoi">Tháo một bóng đèn, vì sao bóng kia lúc thì tắt, lúc vẫn sáng?</p><p class="phu">Mắc hai đèn nối tiếp hoặc song song, tự đặt ampe kế và vôn kế. Đo điện trở một dây hợp kim để tìm ra định luật Ohm, rồi tìm điện trở giấu trong hộp kín.</p>
-      <p class="phu tai"><a href="/thi-nghiem/mach-dien/" download="Mạch điện.html">Tải về dùng không cần mạng (1,2 MB)</a></p></div></li>
-    <li class="bai" data-cap="2"><a class="anh" href="/thi-nghiem/thau-kinh-hoi-tu/" tabindex="-1" aria-hidden="true"><img src="/anh/thau-kinh-hoi-tu.jpg" width="1280" height="711" alt="Ngọn nến, thấu kính hội tụ và màn trên thước, ba tia sáng gặp nhau tại ảnh ngược chiều" loading="lazy"></a>
-      <div><h3><a href="/thi-nghiem/thau-kinh-hoi-tu/">Thấu kính hội tụ</a></h3><p class="phu">Lớp 9</p><p class="hoi">Che mất nửa thấu kính, ảnh có mất một nửa không?</p><p class="phu">Kéo ngọn nến, thấu kính và màn trên băng quang học rồi tự bắt nét. Đo xem ảnh nằm ở đâu, sau đó tìm tiêu cự của thấu kính mất nhãn.</p>
-      <p class="phu tai"><a href="/thi-nghiem/thau-kinh-hoi-tu/" download="Thấu kính hội tụ.html">Tải về dùng không cần mạng (1,2 MB)</a></p></div></li>
-    <li class="bai" data-cap="3"><a class="anh" href="/thi-nghiem/con-lac-lo-xo/" tabindex="-1" aria-hidden="true"><img src="/anh/con-lac-lo-xo.jpg" width="1280" height="711" alt="Vật nặng treo dưới lò xo, bên cạnh là băng giấy ghi đường hình sin" loading="lazy"></a>
-      <div><h3><a href="/thi-nghiem/con-lac-lo-xo/">Con lắc lò xo</a></h3><p class="phu">Lớp 11</p><p class="hoi">Kéo vật ra xa gấp đôi, nó có về chậm hơn không?</p><p class="phu">Đo chu kì khi đổi biên độ, khối lượng, độ cứng và cả nơi làm thí nghiệm. Rồi dùng lò xo để cân một vật và tìm g của hành tinh lạ.</p>
-      <p class="phu tai"><a href="/thi-nghiem/con-lac-lo-xo/" download="Con lắc lò xo.html">Tải về dùng không cần mạng (1,2 MB)</a></p></div></li>
-    <li class="bai" data-cap="2 3"><a class="anh" href="/thi-nghiem/tu-truong-dong-dien/" tabindex="-1" aria-hidden="true"><img src="/anh/tu-truong-dong-dien.jpg" width="1280" height="711" alt="Dây dẫn thẳng xuyên qua bàn, các kim nam châm xếp thành vòng quanh dây" loading="lazy"></a>
-      <div><h3><a href="/thi-nghiem/tu-truong-dong-dien/">Từ trường của dòng điện</a></h3><p class="phu">Lớp 12, phần Khám phá dùng được cho lớp 7</p><p class="hoi">Đóng mạch điện, vì sao kim nam châm quay?</p><p class="phu">Không gian 3D xoay được. Xem đường sức quanh dây thẳng, vòng dây, ống dây, đo từ trường rồi tìm sợi dây giấu trong tường.</p>
-      <p class="phu tai"><a href="/thi-nghiem/tu-truong-dong-dien/" download="Từ trường của dòng điện.html">Tải về dùng không cần mạng (1,3 MB)</a></p></div></li>
-    <li class="bai" data-cap="3"><a class="anh" href="/thi-nghiem/giao-thoa-anh-sang/" tabindex="-1" aria-hidden="true"><img src="/anh/giao-thoa-anh-sang.jpg" width="1280" height="711" alt="Sóng từ hai khe chồng lên nhau, trên màn hiện các vân sáng tối" loading="lazy"></a>
-      <div><h3><a href="/thi-nghiem/giao-thoa-anh-sang/">Giao thoa ánh sáng</a></h3><p class="phu">Lớp 11</p><p class="hoi">Bớt đi một nguồn sáng, vì sao chỗ tối lại sáng lên?</p><p class="phu">Hai khe, một màn, một thước kẹp. Đo khoảng vân, tìm bước sóng của đèn laser lạ và chiết suất của chất lỏng lạ.</p>
-      <p class="phu tai"><a href="/thi-nghiem/giao-thoa-anh-sang/" download="Giao thoa ánh sáng.html">Tải về dùng không cần mạng (1,2 MB)</a></p></div></li>
-  </ul></section>
-  <section class="muc" id="video"><h2>Video</h2><ul class="luoi">
-    <li class="bai video" data-cap="3"><a class="anh" href="/video/electron-cham-dong-co-quay/" tabindex="-1" aria-hidden="true"><img src="/anh/electron-cham-dong-co-quay.jpg" width="1280" height="720" alt="Cuộn dây đồng quay giữa hai cực nam châm, một cạnh bị đẩy lên, cạnh kia bị đẩy xuống" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:45</span></a>
-      <div><h3><a href="/video/electron-cham-dong-co-quay/">Electron bò chậm, sao động cơ quay được?</a></h3><p class="phu">Lớp 12</p><p class="hoi">Electron trong dây dẫn bò chậm hơn cả ốc sên. Lấy gì làm quay động cơ?</p></div></li>
-    <li class="bai video" data-cap="3"><a class="anh" href="/video/do-tu-truong-bang-can/" tabindex="-1" aria-hidden="true"><img src="/anh/do-tu-truong-bang-can.jpg" width="1280" height="720" alt="Nam châm chữ U đặt trên đĩa cân điện tử, sợi dây đồng nối nguồn điện 2 A đi qua giữa hai cực N và S, màn hình cân chỉ 0,82 g" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:36</span></a>
-      <div><h3><a href="/video/do-tu-truong-bang-can/">Đo từ trường bằng một cái cân</a></h3><p class="phu">Lớp 12</p><p class="hoi">Không ai đặt thêm gì lên đĩa, chỉ bật dòng điện, mà số trên cân tăng lên. Cái gì vừa đè xuống?</p></div></li>
-    <li class="bai video" data-cap="3"><a class="anh" href="/video/nam-cham-roi-trong-ong-dong/" tabindex="-1" aria-hidden="true"><img src="/anh/nam-cham-roi-trong-ong-dong.jpg" width="1280" height="720" alt="Ống đồng dựng đứng trên giá thí nghiệm, bên cạnh là mặt cắt phóng to thấy viên nam châm đang rơi chậm bên trong, đồng hồ chỉ 5,88 s" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:34</span></a>
-      <div><h3><a href="/video/nam-cham-roi-trong-ong-dong/">Vì sao nam châm rơi chậm trong ống đồng?</a></h3><p class="phu">Lớp 12</p><p class="hoi">Đồng không hút nam châm. Vậy sao viên nam châm rơi qua ống đồng lại lâu gấp khoảng 27 lần viên thép?</p></div></li>
-    <li class="bai video" data-cap="3"><a class="anh" href="/video/vi-sao-cuc-quang-gan-hai-cuc/" tabindex="-1" aria-hidden="true"><img src="/anh/vi-sao-cuc-quang-gan-hai-cuc.jpg" width="1280" height="720" alt="Cực quang xanh lục trên vịnh hẹp phủ tuyết ở Na Uy, soi bóng xuống mặt nước" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:38</span></a>
-      <div><h3><a href="/video/vi-sao-cuc-quang-gan-hai-cuc/">Vì sao cực quang ở gần hai cực?</a></h3><p class="phu">Lớp 12, phần mở rộng về lực Lorentz</p><p class="hoi">Na Uy thấy cực quang rất nhiều đêm trong năm, Việt Nam gần như không bao giờ. Vì sao?</p></div></li>
-    <li class="bai video" data-cap="2"><a class="anh" href="/video/vi-sao-tau-thep-noi-duoc/" tabindex="-1" aria-hidden="true"><img src="/anh/vi-sao-tau-thep-noi-duoc.jpg" width="1280" height="720" alt="Viên bi thép chìm dưới đáy bể kính, bên cạnh là tàu chở container đang nổi trên biển, thấy cả phần vỏ đỏ chìm dưới nước" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:20</span></a>
-      <div><h3><a href="/video/vi-sao-tau-thep-noi-duoc/">Vì sao tàu thép nổi được</a></h3><p class="phu">Lớp 8</p><p class="hoi">Viên bi thép 10 gam chìm, con tàu thép 50 000 tấn lại nổi. Vì sao?</p></div></li>
-    <li class="bai video" data-cap="2"><a class="anh" href="/video/vi-sao-cau-vong-cong/" tabindex="-1" aria-hidden="true"><img src="/anh/vi-sao-cau-vong-cong.jpg" width="1280" height="720" alt="Cầu vồng trên đồng cỏ sau mưa, một người mặc áo mưa vàng đứng quay lưng về phía Mặt Trời, bóng đổ về phía trước" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:26</span></a>
-      <div><h3><a href="/video/vi-sao-cau-vong-cong/">Vì sao cầu vồng cong</a></h3><p class="phu">Lớp 9</p><p class="hoi">Đi về phía cầu vồng bao xa cũng không tới gần được. Vì sao, và vì sao nó cong?</p></div></li>
-    <li class="bai video" data-cap="3"><a class="anh" href="/video/vong-tron-an-trong-lo-xo/" tabindex="-1" aria-hidden="true"><img src="/anh/vong-tron-an-trong-lo-xo.jpg" width="1280" height="720" alt="Viên bi xanh ở đầu tay quay được đèn chiếu từ trên xuống, bóng của nó thẳng hàng với khối kim loại màu cam gắn lò xo" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>4:30</span></a>
-      <div><h3><a href="/video/vong-tron-an-trong-lo-xo/">Vòng tròn ẩn trong lò xo</a></h3><p class="phu">Lớp 11</p><p class="hoi">Hai lò xo giống hệt nhau, một bên kéo xa gấp đôi. Thả cùng lúc, bên nào về trước?</p></div></li>
-    <li class="bai video" data-cap="3"><a class="anh" href="/video/ve-tinh-dang-roi/" tabindex="-1" aria-hidden="true"><img src="/anh/ve-tinh-dang-roi.jpg" width="1280" height="720" alt="Trạm Vũ trụ Quốc tế với tám cánh pin mặt trời bay phía trên đường chân trời cong của Trái Đất" loading="lazy"><span class="phat"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>4:16</span></a>
-      <div><h3><a href="/video/ve-tinh-dang-roi/">Vệ tinh đang rơi</a></h3><p class="phu">Lớp 10</p><p class="hoi">Ở độ cao 400 km, trọng lực vẫn còn gần 90% so với mặt đất. Vậy vì sao trạm vũ trụ không rơi xuống?</p></div></li>
+  <section class="cap" id="cap-2"><h2>Cấp 2</h2><ol>
+    <li class="hang">
+      <a class="anh" href="/lop-6/" tabindex="-1" aria-hidden="true"><svg viewBox="0 14 64 36" aria-hidden="true"><g fill="none" stroke="#17263a" stroke-width="4"><path d="M-6 47.38C-3.89 46.03 -1.78 44.2 0.33 42.04C2.44 39.89 4.56 37.42 6.67 34.86C8.78 32.29 10.89 29.64 13 27.14C15.11 24.64 17.22 22.3 19.33 20.33C21.44 18.35 23.56 16.75 25.67 15.66C27.78 14.57 29.89 14 32 14C34.11 14 36.22 14.57 38.33 15.66C40.44 16.75 42.56 18.35 44.67 20.33C46.78 22.3 48.89 24.64 51 27.14C53.11 29.64 55.22 32.29 57.33 34.86C59.44 37.42 61.56 39.89 63.67 42.04C65.78 44.2 67.89 46.03 70 47.38"/><path d="M-6 16.62C-3.89 17.97 -1.78 19.8 0.33 21.96C2.44 24.11 4.56 26.58 6.67 29.14C8.78 31.71 10.89 34.36 13 36.86C15.11 39.36 17.22 41.7 19.33 43.67C21.44 45.65 23.56 47.25 25.67 48.34C27.78 49.43 29.89 50 32 50C34.11 50 36.22 49.43 38.33 48.34C40.44 47.25 42.56 45.65 44.67 43.67C46.78 41.7 48.89 39.36 51 36.86C53.11 34.36 55.22 31.71 57.33 29.14C59.44 26.58 61.56 24.11 63.67 21.96C65.78 19.8 67.89 17.97 70 16.62"/></g><circle cx="32" cy="32" r="8" fill="#17263a"/></svg></a>
+      <div><h3><a href="/lop-6/">Lớp 6</a></h3><p class="phu">Chưa có bài</p></div>
+      <ul><li><span class="chua">Các phép đo</span></li><li><span class="chua">Lực</span></li><li><span class="chua">Năng lượng</span></li><li><span class="chua">Trái Đất và bầu trời</span></li></ul></li>
+    <li class="hang">
+      <a class="anh" href="/lop-7/" tabindex="-1" aria-hidden="true"><img src="/anh/tu-truong-dong-dien.jpg" width="1280" height="720" alt="" loading="lazy"></a>
+      <div><h3><a href="/lop-7/">Lớp 7</a></h3><p class="phu">1 thí nghiệm</p></div>
+      <ul><li><span class="chua">Tốc độ</span></li><li><span class="chua">Âm thanh</span></li><li><span class="chua">Ánh sáng</span></li><li><a href="/lop-7/#tu">Từ</a> <span aria-label="1 bài">1</span></li></ul></li>
+    <li class="hang">
+      <a class="anh" href="/lop-8/" tabindex="-1" aria-hidden="true"><img src="/anh/noi-hay-chim.jpg" width="1280" height="720" alt="" loading="lazy"></a>
+      <div><h3><a href="/lop-8/">Lớp 8</a></h3><p class="phu">1 thí nghiệm, 1 video</p></div>
+      <ul><li><a href="/lop-8/#ap-suat">Khối lượng riêng và áp suất</a> <span aria-label="2 bài">2</span></li><li><span class="chua">Tác dụng làm quay của lực</span></li><li><span class="chua">Điện</span></li><li><span class="chua">Nhiệt</span></li></ul></li>
+    <li class="hang">
+      <a class="anh" href="/lop-9/" tabindex="-1" aria-hidden="true"><img src="/anh/thau-kinh-hoi-tu.jpg" width="1280" height="720" alt="" loading="lazy"></a>
+      <div><h3><a href="/lop-9/">Lớp 9</a></h3><p class="phu">2 thí nghiệm, 1 video</p></div>
+      <ul><li><span class="chua">Năng lượng cơ học</span></li><li><a href="/lop-9/#anh-sang">Ánh sáng</a> <span aria-label="2 bài">2</span></li><li><a href="/lop-9/#dien">Điện</a> <span aria-label="1 bài">1</span></li><li><span class="chua">Điện từ</span></li><li><span class="chua">Năng lượng với cuộc sống</span></li></ul></li>
+  </ol></section>
+  <section class="cap" id="cap-3"><h2>Cấp 3</h2><ol>
+    <li class="hang">
+      <a class="anh" href="/lop-10/" tabindex="-1" aria-hidden="true"><img src="/anh/ve-tinh-dang-roi.jpg" width="1280" height="720" alt="" loading="lazy"></a>
+      <div><h3><a href="/lop-10/">Lớp 10</a></h3><p class="phu">1 video</p></div>
+      <ul><li><span class="chua">Động học</span></li><li><span class="chua">Động lực học</span></li><li><span class="chua">Công, năng lượng, công suất</span></li><li><span class="chua">Động lượng</span></li><li><a href="/lop-10/#chuyen-dong-tron">Chuyển động tròn</a> <span aria-label="1 bài">1</span></li><li><span class="chua">Biến dạng của vật rắn</span></li></ul></li>
+    <li class="hang">
+      <a class="anh" href="/lop-11/" tabindex="-1" aria-hidden="true"><img src="/anh/con-lac-lo-xo.jpg" width="1280" height="720" alt="" loading="lazy"></a>
+      <div><h3><a href="/lop-11/">Lớp 11</a></h3><p class="phu">3 thí nghiệm, 2 video</p></div>
+      <ul><li><a href="/lop-11/#dao-dong">Dao động</a> <span aria-label="2 bài">2</span></li><li><a href="/lop-11/#song">Sóng</a> <span aria-label="1 bài">1</span></li><li><span class="chua">Điện trường</span></li><li><a href="/lop-11/#mach-dien">Dòng điện, mạch điện</a> <span aria-label="1 bài">1</span></li><li><a href="/lop-11/#truong-hap-dan">Chuyên đề: Trường hấp dẫn</a> <span aria-label="1 bài">1</span></li></ul></li>
+    <li class="hang">
+      <a class="anh" href="/lop-12/" tabindex="-1" aria-hidden="true"><img src="/anh/luc-tu-len-day-dan.jpg" width="1280" height="720" alt="" loading="lazy"></a>
+      <div><h3><a href="/lop-12/">Lớp 12</a></h3><p class="phu">3 thí nghiệm, 4 video</p></div>
+      <ul><li><span class="chua">Vật lí nhiệt</span></li><li><span class="chua">Khí lí tưởng</span></li><li><a href="/lop-12/#tu-truong">Từ trường</a> <span aria-label="7 bài">7</span></li><li><span class="chua">Vật lí hạt nhân</span></li></ul></li>
+  </ol></section>
+  <section class="muc moi"><h2>Mới thêm</h2><ul class="luoi">
+    <li class="bai video">
+      <a class="anh" href="/video/do-tu-truong-bang-can/" tabindex="-1" aria-hidden="true"><img src="/anh/do-tu-truong-bang-can.jpg" width="1280" height="720" alt="Nam châm chữ U đặt trên đĩa cân điện tử, sợi dây đồng nối nguồn điện 2 A đi qua giữa hai cực N và S, màn hình cân chỉ 0,82 g" loading="lazy"><span class="nhan"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:36</span></a>
+      <div><h3><a href="/video/do-tu-truong-bang-can/">Đo từ trường bằng một cái cân</a></h3><p class="phu">Video lớp 12</p><p class="hoi">Không ai đặt thêm gì lên đĩa, chỉ bật dòng điện, mà số trên cân tăng lên. Cái gì vừa đè xuống?</p></div></li>
+    <li class="bai video">
+      <a class="anh" href="/video/nam-cham-roi-trong-ong-dong/" tabindex="-1" aria-hidden="true"><img src="/anh/nam-cham-roi-trong-ong-dong.jpg" width="1280" height="720" alt="Ống đồng dựng đứng trên giá thí nghiệm, bên cạnh là mặt cắt phóng to thấy viên nam châm đang rơi chậm bên trong, đồng hồ chỉ 5,88 s" loading="lazy"><span class="nhan"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:34</span></a>
+      <div><h3><a href="/video/nam-cham-roi-trong-ong-dong/">Vì sao nam châm rơi chậm trong ống đồng?</a></h3><p class="phu">Video lớp 12</p><p class="hoi">Đồng không hút nam châm. Vậy sao viên nam châm rơi qua ống đồng lại lâu gấp khoảng 27 lần viên thép?</p></div></li>
+    <li class="bai video">
+      <a class="anh" href="/video/electron-cham-dong-co-quay/" tabindex="-1" aria-hidden="true"><img src="/anh/electron-cham-dong-co-quay.jpg" width="1280" height="720" alt="Cuộn dây đồng quay giữa hai cực nam châm, một cạnh bị đẩy lên, cạnh kia bị đẩy xuống" loading="lazy"><span class="nhan"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:45</span></a>
+      <div><h3><a href="/video/electron-cham-dong-co-quay/">Electron bò chậm, sao động cơ quay được?</a></h3><p class="phu">Video lớp 12</p><p class="hoi">Electron trong dây dẫn bò chậm hơn cả ốc sên. Lấy gì làm quay động cơ?</p></div></li>
   </ul></section>
 </main>
 <footer class="cuoi"><div class="khung">
@@ -228,14 +251,6 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
   addEventListener('resize', co); co(); document.fonts.load('600 20px BVP', Object.values(CAU).join('')).catch(() => {}).then(() => { phong = true; co(); }); o.classList.add('san');
   if (!it) setTimeout(() => { if (!keo && !chay) { dat(0.22, 46); tha(); } }, 500);   // gảy một lần lúc mở trang
   window.__day = { nang: () => Math.max(...u.map(Math.abs)), dat, buoc, ve, lay: () => u };
-})();
-// Lọc theo cấp học; giữ lựa chọn trong địa chỉ (?cap=2) để gửi link đúng phần.
-(() => {
-  const o = document.querySelector('.loc'), nut = [...o.querySelectorAll('button')], bai = [...document.querySelectorAll('.bai')];
-  const loc = (c) => { nut.forEach((b) => b.setAttribute('aria-pressed', b.dataset.loc === c)); bai.forEach((b) => { b.hidden = !!c && !b.dataset.cap.split(' ').includes(c); });
-    document.querySelectorAll('.luoi').forEach((l) => { const h = [...l.children].filter((b) => !b.hidden); if (l.closest('#thi-nghiem')) h.forEach((b, i) => b.classList.toggle('rong', !i)); }); };
-  nut.forEach((b) => b.addEventListener('click', () => { loc(b.dataset.loc); history.replaceState(null, '', b.dataset.loc ? '?cap=' + b.dataset.loc : location.pathname); }));
-  const c = new URLSearchParams(location.search).get('cap'); o.hidden = false; loc(['2', '3'].includes(c) ? c : '');
 })();
 </script>
 </body>

@@ -19,8 +19,11 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .dau a { color: var(--muc); text-decoration: none; }
 .hieu { display: flex; align-items: center; gap: 11px; font-weight: 600; font-size: 19px; white-space: nowrap; }
 .hieu svg { width: 46px; height: 30px; }
-.dau nav { display: flex; gap: 6px 26px; }
-.dau nav a { padding-block: 8px; } .dau nav a:hover, .cuoi a:hover { text-decoration: underline; }
+.cac-lop { display: flex; gap: 4px 26px; }
+.cac-lop > span { display: flex; align-items: center; gap: 2px; } .cac-lop b { font-weight: 400; margin-right: 6px; }
+.cac-lop a { display: grid; place-items: center; min-width: 42px; height: 42px; border-radius: 6px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.cac-lop a:hover { box-shadow: inset 0 0 0 2px var(--muc); } .cac-lop a[aria-current] { background: var(--muc); color: var(--vang); }
+.cuoi a:hover { text-decoration: underline; }
 
 .mo { background: var(--vang); }
 .mo span { white-space: nowrap; }
@@ -34,31 +37,48 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .hat:focus-visible { border-radius: 50%; outline-offset: -8px; }
 .loi-day { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } /* chữ thấy được do day.js vẽ trên dây */
 
-.loc { display: inline-flex; margin-bottom: 14px; }
-.loc[hidden], .bai[hidden] { display: none !important; }
-.loc button { font: inherit; color: inherit; background: #fff; border: 1px solid var(--muc); margin-left: -1px; padding: 8px 18px; min-height: 44px; cursor: pointer; }
-.loc button:first-child { border-radius: 6px 0 0 6px; margin: 0; } .loc button:last-child { border-radius: 0 6px 6px 0; }
-.loc button[aria-pressed=true] { background: var(--muc); color: #fff; } .loc button:focus-visible { position: relative; z-index: 1; }
+.cap { padding-block: 26px 34px; }
+.cap > h2, .muc > h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); letter-spacing: -.015em; }
+.hang { display: grid; grid-template-columns: 232px 200px minmax(0, 1fr); gap: 0 32px; align-items: center; padding-block: 20px; border-top: 1px solid var(--ke); }
+.cap > h2 { margin-bottom: 16px; }
+.hang .anh { margin: 0; }
+.hang .anh > svg { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--vang); padding: 22px 60px; }
+.hang h3 { font-size: 1.9rem; letter-spacing: -.02em; } .hang h3 a { color: inherit; text-decoration: none; } .hang h3 a:hover, .hang .anh:hover + div h3 a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
+.hang > ul { columns: 2; column-gap: 28px; }
+.hang > ul li, .muc-luc li { padding-block: 6px; line-height: 1.4; break-inside: avoid; }
+.hang li > span:not(.chua), .muc-luc li > span:not(.chua) { color: var(--muc-nhat); font-size: 15px; margin-left: 4px; font-variant-numeric: tabular-nums; }
+.chua { color: var(--muc-nhat); }
+
 .muc { padding-block: 24px 40px; } .muc + .muc { padding-top: 56px; }
-.muc > h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); letter-spacing: -.015em; margin-bottom: 26px; }
+.muc > h2 { margin-bottom: 24px; }
 .luoi { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 52px 40px; }
 .bai { display: flex; flex-direction: column; gap: 6px; }
 .bai h3 a { color: inherit; text-decoration: none; }
 .anh { display: block; position: relative; overflow: hidden; border-radius: 6px; background: #0e1420; margin-bottom: 16px; }
-.anh img { aspect-ratio: 9 / 5; object-fit: cover; } .video .anh img { aspect-ratio: 16 / 9; }
+.anh img { aspect-ratio: 16 / 9; object-fit: cover; }
+.moi .luoi { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px 32px; } .moi .bai h3 { font-size: 1.25rem; } .moi .bai .hoi { font-size: 1rem; } .moi .bai .hoi ~ .phu { display: none; }
 .anh::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px rgb(23 38 58 / .16); }
 .anh:hover::after, .bai:has(h3 a:hover) .anh::after { box-shadow: inset 0 0 0 5px var(--vang); }
 .bai h3 { font-size: 1.45rem; } .bai .hoi { font-size: 1.1rem; margin: 8px 0 6px; }
 .bai .tai { margin-top: 8px; }
 .bai h3 a:hover, .anh:hover + div h3 a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
 .bai .phu { max-width: 40em; }
-.rong { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 0 40px; align-items: center; }
-.rong .anh { margin: 0; } .rong h3 { font-size: clamp(1.7rem, 3vw, 2.3rem); letter-spacing: -.015em; } .rong .hoi { font-size: 1.25rem; margin: 12px 0 10px; }
-.phat { position: absolute; left: 16px; bottom: 16px; display: flex; align-items: center; gap: 9px; background: var(--vang); color: var(--muc); font-weight: 600; font-size: 15px; line-height: 1; padding: 11px 15px 11px 13px; border-radius: 5px; font-variant-numeric: tabular-nums; }
-.phat svg { width: 13px; height: 15px; }
+.nhan { position: absolute; left: 16px; bottom: 16px; display: flex; align-items: center; gap: 9px; background: var(--vang); color: var(--muc); font-weight: 600; font-size: 15px; line-height: 1; padding: 11px 15px 11px 13px; border-radius: 5px; font-variant-numeric: tabular-nums; }
+.nhan svg { width: 13px; height: 15px; }
 
 .cuoi { border-top: 1px solid var(--ke); margin-top: 64px; padding-block: 28px 44px; font-size: 15px; color: var(--muc-nhat); }
 .cuoi .khung { display: grid; gap: 8px; } .cuoi p { max-width: 62em; } .cuoi a { color: inherit; }
+
+.lop { display: grid; grid-template-columns: 236px minmax(0, 1fr); gap: 0 56px; align-items: start; }
+.lop > header { grid-column: 1 / -1; padding-block: 36px 34px; } .lop h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); letter-spacing: -.025em; } .lop header .hoi { font-size: 1.15rem; margin-top: 10px; }
+.muc-luc { position: sticky; top: 24px; } .muc-luc h2 { font-size: 1.05rem; padding-bottom: 8px; margin-bottom: 7px; border-bottom: 1px solid var(--ke); }
+.cac-muc .muc { padding-block: 0 60px; } .cac-muc .muc + .muc { padding-top: 0; }
+.chua-co { font-size: 1.1rem; }
+.duong { font-size: 15px; } .duong span { color: var(--muc-nhat); margin-inline: 3px; }
+.cung { margin-top: 56px; } .cung h2 { font-size: 1.5rem; margin-bottom: 18px; }
+.cung ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 26px 28px; }
+.cung a { color: inherit; font-weight: 600; line-height: 1.35; text-decoration: none; } .cung a:hover span { text-decoration: underline; text-underline-offset: .2em; }
+.cung img { aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; margin-bottom: 10px; } .cung a:hover img { outline: 4px solid var(--vang); outline-offset: -4px; }
 
 .xem h1 { font-size: clamp(1.9rem, 4vw, 3rem); letter-spacing: -.02em; margin-top: 6px; }
 .xem .hoi { font-size: 1.2rem; max-width: 40em; margin-top: 12px; }
@@ -81,9 +101,14 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .sau summary { color: var(--xanh); cursor: pointer; margin-top: 6px; width: fit-content; } .sau details p { margin-top: 6px; }
 
 @media (max-width: 1000px) { .rap { grid-template-columns: minmax(0, 1fr); } .loi { height: 300px; margin-top: 24px; } }
-@media (max-width: 760px) {
-  .luoi { grid-template-columns: minmax(0, 1fr); gap: 44px; }
-  .rong { display: flex; align-items: stretch; } .rong .anh { margin-bottom: 10px; } .rong h3 { font-size: 1.45rem; } .rong .hoi { font-size: 1.1rem; margin: 6px 0; }
-  .dau nav { gap: 18px; font-size: 16px; } .hieu { font-size: 17px; gap: 8px; } .hieu svg { width: 38px; height: 25px; }
+@media (max-width: 1000px) {
+  .hang { grid-template-columns: 180px minmax(0, 1fr); gap: 12px 24px; } .hang > ul { grid-column: 1 / -1; }
+  .lop { grid-template-columns: minmax(0, 1fr); } .lop > header { padding-bottom: 22px; } .muc-luc { position: static; margin-bottom: 44px; } .muc-luc ol { columns: 2; column-gap: 28px; }
 }
-@media (max-width: 430px) { .dau .khung { flex-wrap: wrap; } }
+@media (max-width: 760px) {
+  .luoi, .moi .luoi { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .hang { grid-template-columns: 116px minmax(0, 1fr); gap: 12px 18px; } .hang .anh > svg { padding: 12px 24px; } .hang h3 { font-size: 1.6rem; } .hang > ul { column-gap: 18px; }
+  .dau .khung { flex-wrap: wrap; padding-block: 12px; gap: 6px 24px; } .hieu { font-size: 17px; gap: 8px; } .hieu svg { width: 38px; height: 25px; }
+  .cac-lop { width: 100%; justify-content: space-between; gap: 0; } .cac-lop span + span b { display: none; } .cac-lop a { min-width: 0; width: clamp(34px, 11vw, 48px); height: 44px; }
+  .cung ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 18px; }
+}
