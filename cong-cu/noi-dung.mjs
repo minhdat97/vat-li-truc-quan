@@ -67,6 +67,15 @@ export const THI_NGHIEM = [
     alt: 'Sóng từ hai khe chồng lên nhau, trên màn hiện các vân sáng tối' },
 ];
 export const VIDEO = [
+  { ma: 'vi-sao-sat-lanh-hon-go', ten: 'Vì sao sờ sắt thấy lạnh hơn gỗ?', o: ['8/nhiet'], ngay: '2026-12-24 23h', giay: 183, anh: 12.3,
+    hoi: 'Thanh sắt và khúc gỗ để cùng phòng suốt đêm, nhiệt kế chỉ cùng 20 °C. Vậy tay ta đã cảm thấy điều gì?',
+    moTa: 'Da cảm nhận nhiệt độ của chính nó. Sắt dẫn nhiệt tốt hơn gỗ hàng trăm lần nên lấy nhiệt của tay nhanh hơn, và làm da nguội hơn.',
+    alt: 'Bàn tay chạm vào thanh sắt trên bàn gỗ, chỗ chạm ánh xanh kèm chữ lạnh hẳn, bên cạnh là khúc gỗ ghi bình thường.',
+    cauHoi: [
+      ['Để một thanh sắt trong phòng có nhiệt độ đúng bằng nhiệt độ da tay, 33 °C. Chạm vào có thấy lạnh không?', 'Không. Hai bên cùng nhiệt độ thì không có nhiệt truyền qua lại, nên da không nguội đi, dù sắt dẫn nhiệt tốt tới đâu.'],
+      ['Quấn áo len quanh que kem thì kem tan nhanh hơn hay chậm hơn?', 'Chậm hơn. Len giữ một lớp không khí dẫn nhiệt kém, nên nhiệt từ ngoài vào que kem chậm hơn. Áo len không tự làm ra nhiệt.'],
+      ['Vì sao gạch lát nền thấy lạnh chân hơn tấm thảm trong cùng một phòng?', 'Gạch dẫn nhiệt tốt hơn thảm, nên lấy nhiệt của bàn chân nhanh hơn. Thảm có nhiều không khí giữa các sợi nên dẫn nhiệt rất kém.'],
+    ] },
   { ma: 'mat-troi-chay-bang-gi', ten: 'Mặt Trời cháy bằng gì mà mãi chưa hết?', o: ['12/hat-nhan'], ngay: '2026-12-24 23h', giay: 204, anh: 33.5,
     hoi: 'Nếu là một khối than, Mặt Trời chỉ cháy được khoảng 5 000 năm. Vậy nó lấy năng lượng ở đâu suốt 4,6 tỉ năm?',
     moTa: 'Phản ứng tổng hợp hạt nhân, độ hụt khối lượng và hệ thức Einstein, rồi vì sao Mặt Trời cháy chậm và cháy lâu đến thế.',
