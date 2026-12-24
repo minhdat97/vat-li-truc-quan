@@ -67,6 +67,15 @@ export const THI_NGHIEM = [
     alt: 'Sóng từ hai khe chồng lên nhau, trên màn hiện các vân sáng tối' },
 ];
 export const VIDEO = [
+  { ma: 'mat-troi-chay-bang-gi', ten: 'Mặt Trời cháy bằng gì mà mãi chưa hết?', o: ['12/hat-nhan'], ngay: '2026-12-24 23h', giay: 204, anh: 33.5,
+    hoi: 'Nếu là một khối than, Mặt Trời chỉ cháy được khoảng 5 000 năm. Vậy nó lấy năng lượng ở đâu suốt 4,6 tỉ năm?',
+    moTa: 'Phản ứng tổng hợp hạt nhân, độ hụt khối lượng và hệ thức Einstein, rồi vì sao Mặt Trời cháy chậm và cháy lâu đến thế.',
+    alt: 'Mặt Trời mọc trên sa mạc sau các kim tự tháp, với câu hỏi: Mặt Trời cháy bằng gì mà mãi chưa hết?',
+    cauHoi: [
+      ['Bốn hạt nhân hydrogen có khối lượng 4,0291 u, sản phẩm có khối lượng 4,0026 u. Phản ứng toả bao nhiêu năng lượng? Lấy 1 u ứng với 931,5 MeV.', 'Khối lượng hụt là 0,0265 u, ứng với 0,0265 × 931,5 ≈ 24,7 MeV. Hai positron sau đó gặp electron và huỷ, cho thêm khoảng 2 MeV, nên cả quá trình toả khoảng 26,7 MeV.'],
+      ['Mặt Trời phát ra 3,83·10²⁶ J mỗi giây. Mỗi giây nó mất bao nhiêu khối lượng?', 'm = E/c² = 3,83·10²⁶ / (3·10⁸)² ≈ 4,3·10⁹ kg, tức khoảng 4,3 triệu tấn.'],
+      ['Vì sao hạt nhân nhẹ kết hợp lại thì toả năng lượng, còn hạt nhân rất nặng thì vỡ ra mới toả năng lượng?', 'Hạt nhân cỡ trung bình, quanh sắt, có năng lượng liên kết riêng lớn nhất nên bền nhất. Từ hai phía đi về phía đó, mỗi nucleon liên kết chặt hơn, phần chênh lệch được toả ra.'],
+    ] },
   { ma: 'electron-cham-dong-co-quay', ten: 'Electron bò chậm, sao động cơ quay được?', o: ['12/tu-truong'], giay: 225, anh: 214,
     hoi: 'Electron trong dây dẫn bò chậm hơn cả ốc sên. Lấy gì làm quay động cơ?',
     moTa: 'Từ lực Lorentz lên một electron, cộng lại thành lực Ampere F = BIL, rồi tới khung dây và cổ góp của động cơ điện.',

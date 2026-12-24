@@ -1,0 +1,216 @@
+1
+00:00:00,050 --> 00:00:03,199
+Mỗi giây, Mặt Trời toả ra một năng lượng khổng lồ.
+
+2
+00:00:03,520 --> 00:00:08,470
+Chỉ một phần rất nhỏ tới được Trái Đất, mà đủ nuôi gần như toàn bộ sự sống.
+
+3
+00:00:08,833 --> 00:00:11,903
+Nó đã sáng như vậy khoảng 4,6 tỉ năm.
+
+4
+00:00:12,222 --> 00:00:14,603
+Nó cháy bằng gì, mà mãi chưa hết?
+
+5
+00:00:14,967 --> 00:00:15,917
+Thử tính xem.
+
+6
+00:00:16,236 --> 00:00:20,421
+Nếu cả Mặt Trời là một khối than, và có đủ oxygen để cháy,
+
+7
+00:00:20,421 --> 00:00:24,827
+thì với mức toả sáng này, nó chỉ cháy được khoảng 5 000 năm.
+
+8
+00:00:25,633 --> 00:00:29,812
+Nhưng 5 000 năm trước, người Ai Cập cổ đã thấy nó mọc mỗi sáng.
+
+9
+00:00:30,133 --> 00:00:31,992
+Vậy Mặt Trời không cháy như than.
+
+10
+00:00:35,099 --> 00:00:37,109
+Than cháy là phản ứng hoá học.
+
+11
+00:00:37,429 --> 00:00:42,439
+Chỉ các electron ở lớp vỏ nguyên tử sắp xếp lại, còn hạt nhân vẫn nguyên.
+
+12
+00:00:43,249 --> 00:00:46,069
+Ở lõi Mặt Trời, chính hạt nhân thay đổi.
+
+13
+00:00:46,389 --> 00:00:48,996
+Qua nhiều bước, bốn hạt nhân hydrogen,
+
+14
+00:00:48,996 --> 00:00:52,689
+tức là bốn proton, kết hợp thành một hạt nhân helium.
+
+15
+00:00:53,009 --> 00:00:54,969
+Đó là phản ứng tổng hợp hạt nhân.
+
+16
+00:00:55,782 --> 00:00:57,562
+Điện tích phải được bảo toàn.
+
+17
+00:00:57,882 --> 00:01:02,102
+Bốn proton có bốn điện tích dương, còn helium chỉ có hai.
+
+18
+00:01:02,422 --> 00:01:06,522
+Nên có thêm hai positron bay ra, cùng với hai hạt neutrino.
+
+19
+00:01:07,333 --> 00:01:08,543
+Giờ đem cân thử.
+
+20
+00:01:08,863 --> 00:01:12,473
+Trước phản ứng, bốn proton nặng 4,029 u.
+
+21
+00:01:12,793 --> 00:01:16,973
+Sau phản ứng, tất cả các hạt cộng lại chỉ nặng 4,003 u.
+
+22
+00:01:17,333 --> 00:01:20,093
+Khối lượng hụt đi khoảng 0,7%.
+
+23
+00:01:20,413 --> 00:01:24,639
+Phần hụt ấy ứng với năng lượng toả ra, tính bằng hệ thức của Einstein:
+
+24
+00:01:24,639 --> 00:01:28,183
+lấy khối lượng hụt, nhân với bình phương tốc độ ánh sáng.
+
+25
+00:01:28,533 --> 00:01:31,893
+Tốc độ ánh sáng rất lớn, bình phương lên lại càng lớn.
+
+26
+00:01:32,213 --> 00:01:38,403
+1 kg hydrogen, chỉ hụt 7 g, đã cho năng lượng bằng đốt hơn 20 000 tấn than.
+
+27
+00:01:40,216 --> 00:01:43,996
+Nhiều năng lượng như thế, sao Mặt Trời không nổ tung ngay một lúc?
+
+28
+00:01:44,316 --> 00:01:46,686
+Vì phản ứng này rất khó xảy ra.
+
+29
+00:01:47,049 --> 00:01:49,779
+Các proton cùng mang điện dương, nên đẩy nhau.
+
+30
+00:01:50,099 --> 00:01:53,399
+Muốn tới sát nhau, chúng phải lao vào nhau cực nhanh.
+
+31
+00:01:53,719 --> 00:01:56,193
+Lõi Mặt Trời nóng khoảng 15 triệu độ,
+
+32
+00:01:56,193 --> 00:01:59,339
+mà hầu hết các lần gặp nhau, chúng vẫn bật ra.
+
+33
+00:02:04,249 --> 00:02:06,589
+Vì thế lõi Mặt Trời toả nhiệt rất chậm.
+
+34
+00:02:06,909 --> 00:02:12,139
+1 m³ ở đó chỉ toả chừng 300 W, còn kém cả một người đang đạp xe.
+
+35
+00:02:12,499 --> 00:02:17,329
+Mặt Trời sáng đến thế, không phải vì nó cháy dữ dội, mà vì nó quá lớn.
+
+36
+00:02:18,932 --> 00:02:22,642
+Để sáng như vậy, mỗi giây Mặt Trời hụt đi hơn 4 triệu tấn.
+
+37
+00:02:22,962 --> 00:02:23,902
+Nghe thật nhiều.
+
+38
+00:02:24,222 --> 00:02:29,442
+Nhưng suốt 4,6 tỉ năm qua, phần hụt ấy chưa tới 1/1000 khối lượng của nó.
+
+39
+00:02:30,249 --> 00:02:34,089
+Chỉ hydrogen ở vùng lõi mới đủ nóng để phản ứng.
+
+40
+00:02:34,409 --> 00:02:38,579
+Cả đời mình, Mặt Trời chỉ dùng được chừng 1/10 khối lượng của nó.
+
+41
+00:02:38,899 --> 00:02:40,989
+Chừng ấy đủ cho khoảng 10 tỉ năm.
+
+42
+00:02:41,309 --> 00:02:43,849
+Tức là Mặt Trời đã đi được gần nửa đường.
+
+43
+00:02:45,465 --> 00:02:47,485
+Con người cũng đang học theo Mặt Trời.
+
+44
+00:02:47,805 --> 00:02:49,116
+Trong lò thí nghiệm,
+
+45
+00:02:49,116 --> 00:02:52,738
+người ta nung hai loại hydrogen nặng lên hơn 100 triệu độ,
+
+46
+00:02:52,738 --> 00:02:54,615
+và giữ chúng bằng từ trường.
+
+47
+00:02:54,965 --> 00:02:57,705
+Vì sao phải nóng hơn cả lõi Mặt Trời?
+
+48
+00:02:58,025 --> 00:03:01,775
+Vì lò thì nhỏ, không thể chờ hàng tỉ năm như Mặt Trời được.
+
+49
+00:03:02,582 --> 00:03:05,492
+Hạt nhân nhẹ thì kết hợp lại mới toả năng lượng.
+
+50
+00:03:05,812 --> 00:03:10,492
+Hạt nhân rất nặng, như uranium, thì phải vỡ ra mới toả năng lượng.
+
+51
+00:03:10,812 --> 00:03:12,332
+Em có biết vì sao không?
+
+52
+00:03:13,148 --> 00:03:14,448
+Mặt Trời không cháy.
+
+53
+00:03:14,768 --> 00:03:18,005
+Nó đang ghép những hạt nhân nhỏ thành hạt nhân lớn hơn,
+
+54
+00:03:18,005 --> 00:03:20,468
+và đổi một chút khối lượng lấy ánh sáng.
+
