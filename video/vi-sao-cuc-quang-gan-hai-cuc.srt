@@ -1,244 +1,248 @@
 1
-00:00:00,050 --> 00:00:01,190
+00:00:00,000 --> 00:00:01,220
 Đêm ở Na Uy.
 
 2
-00:00:01,510 --> 00:00:04,340
+00:00:01,504 --> 00:00:04,124
 Một dải sáng xanh lục uốn lượn trên bầu trời.
 
 3
-00:00:04,660 --> 00:00:05,720
+00:00:04,454 --> 00:00:05,594
 Đó là cực quang.
 
 4
-00:00:06,133 --> 00:00:08,963
-Vùng này thấy cực quang rất nhiều đêm trong năm.
+00:00:06,450 --> 00:00:09,280
+Người ở đây thấy cực quang rất nhiều đêm trong năm.
 
 5
-00:00:09,283 --> 00:00:11,783
+00:00:09,796 --> 00:00:12,166
 Còn ở Việt Nam thì gần như không bao giờ.
 
 6
-00:00:12,583 --> 00:00:16,203
+00:00:13,417 --> 00:00:17,006
 Nhìn từ vũ trụ, cực quang là một vòng sáng bao quanh cực.
 
 7
-00:00:16,523 --> 00:00:19,423
+00:00:17,435 --> 00:00:20,384
 Ở giữa vòng, ngay gần cực, lại tối hơn.
 
 8
-00:00:19,833 --> 00:00:23,613
-Vì sao cực quang ở gần hai cực, mà lại thành một vòng?
+00:00:21,250 --> 00:00:24,990
+Vì sao cực quang chỉ ở gần hai cực, mà lại thành một vòng?
 
 9
-00:00:23,933 --> 00:00:27,923
-Muốn hiểu, hãy xem từ trường làm gì với một hạt điện đang bay.
+00:00:26,130 --> 00:00:30,500
+Muốn hiểu, ta hãy xem từ trường làm gì với một hạt mang điện đang bay.
 
 10
-00:00:28,033 --> 00:00:30,043
+00:00:31,066 --> 00:00:32,856
 Đây là một electron đang bay.
 
 11
-00:00:30,363 --> 00:00:33,383
+00:00:33,172 --> 00:00:36,372
 Các dấu chấm là từ trường, hướng thẳng ra phía em.
 
 12
-00:00:33,683 --> 00:00:37,883
+00:00:37,116 --> 00:00:41,266
 Khi đó, electron chịu một lực, gọi là lực Lorentz.
 
 13
-00:00:38,203 --> 00:00:40,463
-Lực này luôn vuông góc với vận tốc.
+00:00:41,646 --> 00:00:43,616
+Lực này luôn vuông góc với hướng bay.
 
 14
-00:00:40,850 --> 00:00:45,110
+00:00:44,449 --> 00:00:48,879
 Vì vuông góc, lực không đẩy hạt nhanh lên, cũng không hãm nó chậm lại.
 
 15
-00:00:45,430 --> 00:00:46,740
+00:00:49,749 --> 00:00:51,119
 Hạt chỉ bị bẻ hướng.
 
 16
-00:00:47,060 --> 00:00:48,130
+00:00:51,419 --> 00:00:52,479
 Tốc độ giữ nguyên.
 
 17
-00:00:48,533 --> 00:00:51,953
+00:00:53,333 --> 00:00:56,863
 Bị bẻ hướng đều đặn như thế, hạt đi thành một vòng tròn.
 
 18
-00:00:52,766 --> 00:00:55,826
+00:00:58,116 --> 00:01:01,026
 Lực Lorentz lúc này đóng vai trò lực hướng tâm.
 
 19
-00:00:56,146 --> 00:00:57,596
-Từ đó tính được bán kính.
+00:01:01,526 --> 00:01:03,726
+Từ đó, ta tính được bán kính.
 
 20
-00:00:57,916 --> 00:01:00,176
+00:01:04,558 --> 00:01:06,978
 Từ trường càng mạnh, vòng tròn càng nhỏ.
 
 21
-00:01:02,282 --> 00:01:04,852
+00:01:09,533 --> 00:01:12,053
 Vừa rồi, hạt bay vuông góc với từ trường.
 
 22
-00:01:05,172 --> 00:01:06,632
-Còn nếu nó bay xiên?
+00:01:12,537 --> 00:01:14,237
+Còn nếu nó bay xiên thì sao?
 
 23
-00:01:06,952 --> 00:01:08,752
-Hãy tách vận tốc thành hai phần.
+00:01:15,377 --> 00:01:17,367
+Ta hãy tách vận tốc thành hai phần.
 
 24
-00:01:09,065 --> 00:01:11,895
+00:01:18,133 --> 00:01:20,783
 Phần vuông góc với đường sức làm hạt quay tròn.
 
 25
-00:01:12,215 --> 00:01:16,635
+00:01:21,163 --> 00:01:25,103
 Phần dọc theo đường sức thì không chịu lực từ, nên hạt cứ trôi đều.
 
 26
-00:01:17,049 --> 00:01:21,539
+00:01:25,966 --> 00:01:30,176
 Vừa quay, vừa trôi, hạt đi theo đường xoắn ốc, quấn quanh đường sức.
 
 27
-00:01:24,049 --> 00:01:27,262
+00:01:33,133 --> 00:01:36,370
 Với electron của cực quang, khi tới gần Trái Đất,
 
 28
-00:01:27,262 --> 00:01:29,339
+00:01:36,370 --> 00:01:38,463
 vòng quấn ấy chỉ rộng vài mét.
 
 29
-00:01:29,659 --> 00:01:32,679
+00:01:39,535 --> 00:01:42,245
 Còn đường sức thì dài cỡ 100 000 km.
 
 30
-00:01:33,882 --> 00:01:38,432
+00:01:43,900 --> 00:01:47,960
 Nên nhìn từ xa, electron giống như hạt gỗ xâu trên sợi dây.
 
 31
-00:01:38,752 --> 00:01:41,402
+00:01:48,388 --> 00:01:50,868
 Dây cong thế nào, hạt đi theo thế ấy.
 
 32
-00:01:42,816 --> 00:01:45,096
-Bây giờ, nhìn từ trường của Trái Đất.
+00:01:52,733 --> 00:01:55,323
+Bây giờ, ta nhìn từ trường của Trái Đất.
 
 33
-00:01:45,416 --> 00:01:48,956
+00:01:56,147 --> 00:01:59,417
 Ở xích đạo, đường sức nằm ngang, song song với mặt đất.
 
 34
-00:01:49,276 --> 00:01:54,036
+00:01:59,779 --> 00:02:04,029
 Hạt điện muốn đi xuống thì phải cắt ngang đường sức, và bị bẻ ngược trở ra.
 
 35
-00:01:54,449 --> 00:01:55,749
+00:02:04,883 --> 00:02:06,163
 Gần hai cực thì khác.
 
 36
-00:01:56,069 --> 00:01:58,319
+00:02:06,463 --> 00:02:08,233
 Đường sức cắm gần như thẳng xuống đất.
 
 37
-00:01:58,639 --> 00:02:01,069
+00:02:08,531 --> 00:02:10,691
 Hạt trượt theo nó, đi vào khí quyển.
 
 38
-00:02:02,283 --> 00:02:05,183
+00:02:12,350 --> 00:02:15,060
 Nhưng hạt từ Mặt Trời không bay thẳng vào hai cực.
 
 39
-00:02:05,503 --> 00:02:09,523
-Phần lớn gió Mặt Trời bị từ trường gạt đi, chảy vòng qua Trái Đất.
+00:02:15,456 --> 00:02:19,446
+Phần lớn gió Mặt Trời, tức là dòng hạt điện từ Mặt Trời thổi tới,
 
 40
-00:02:09,933 --> 00:02:13,682
-Dòng gió ấy kéo từ trường ở phía đêm thành một cái đuôi dài,
+00:02:19,446 --> 00:02:22,256
+bị từ trường gạt đi, chảy vòng qua Trái Đất.
 
 41
-00:02:13,682 --> 00:02:15,553
-và năng lượng tích lại ở đó.
+00:02:23,126 --> 00:02:26,889
+Dòng gió ấy kéo từ trường ở phía đêm thành một cái đuôi dài,
 
 42
-00:02:15,873 --> 00:02:20,173
-Khi năng lượng bung ra, electron được tăng tốc rồi lao về Trái Đất.
+00:02:26,889 --> 00:02:28,766
+và năng lượng tích lại ở đó.
 
 43
-00:02:20,483 --> 00:02:22,303
-Thứ tăng tốc chúng là điện trường.
+00:02:29,766 --> 00:02:33,976
+Khi năng lượng bung ra, electron được tăng tốc rồi lao về Trái Đất.
 
 44
-00:02:22,623 --> 00:02:25,083
-Từ trường chỉ biết bẻ hướng, và dẫn đường.
+00:02:34,733 --> 00:02:36,483
+Thứ tăng tốc chúng là điện trường.
 
 45
-00:02:25,499 --> 00:02:30,475
-Những đường sức nối với cái đuôi không chạm khí quyển ở ngay cực,
+00:02:36,815 --> 00:02:39,485
+Từ trường chỉ biết bẻ hướng, và dẫn đường.
 
 46
-00:02:30,475 --> 00:02:33,039
-mà ở quanh vĩ độ từ 65° tới 70°.
+00:02:40,350 --> 00:02:44,801
+Những đường sức nối với cái đuôi không chạm khí quyển ở ngay cực,
 
 47
-00:02:33,359 --> 00:02:36,719
-Nối các chỗ chạm ấy lại, ta được một vòng quanh cực.
+00:02:44,801 --> 00:02:47,110
+mà ở quanh vĩ độ từ 65° tới 70°.
 
 48
-00:02:38,332 --> 00:02:42,692
-Xuống tới độ cao vài trăm km, electron bắt đầu va vào khí.
+00:02:48,110 --> 00:02:51,260
+Nối các chỗ chạm ấy lại, ta được một vòng quanh cực.
 
 49
-00:02:43,012 --> 00:02:46,212
-Nguyên tử nhận thêm năng lượng, rồi phát ra ánh sáng.
+00:02:53,316 --> 00:02:57,426
+Xuống tới độ cao vài trăm km, electron bắt đầu va vào khí.
 
 50
-00:02:46,532 --> 00:02:48,882
-Đèn neon cũng sáng theo cách đó.
+00:02:57,886 --> 00:03:00,846
+Nguyên tử nhận thêm năng lượng, rồi phát ra ánh sáng.
 
 51
-00:02:49,882 --> 00:02:54,552
-Oxy ở độ cao từ 100 tới 200 km cho màu xanh lục.
+00:03:01,702 --> 00:03:03,922
+Đèn neon cũng sáng theo cách đó.
 
 52
-00:02:54,872 --> 00:02:56,962
-Ở cao hơn, oxy cho màu đỏ.
+00:03:05,383 --> 00:03:09,593
+Oxy ở độ cao từ 100 tới 200 km cho màu xanh lục.
 
 53
-00:02:57,282 --> 00:02:59,822
-Còn nitơ cho màu lam và màu tím.
+00:03:10,545 --> 00:03:12,775
+Ở cao hơn, oxy cho màu đỏ.
 
 54
-00:03:01,832 --> 00:03:05,702
-Ngày thường, vòng sáng nằm ở vùng gần cực, rất xa Việt Nam.
+00:03:13,227 --> 00:03:15,627
+Còn nitơ cho màu lam và màu tím.
 
 55
-00:03:06,022 --> 00:03:10,642
-Khi có một trận bão từ mạnh, vòng này nở rộng, tiến về phía xích đạo.
+00:03:18,083 --> 00:03:21,973
+Ngày thường, vòng sáng nằm ở vùng gần cực, rất xa Việt Nam.
 
 56
-00:03:11,149 --> 00:03:16,609
-Trong trận bão từ năm 1859, người ở Cuba cũng nhìn thấy cực quang.
+00:03:22,861 --> 00:03:27,311
+Khi có một trận bão từ mạnh, vòng này nở rộng, tiến về phía xích đạo.
 
 57
-00:03:18,615 --> 00:03:22,865
-Vậy từ trường không tạo ra ánh sáng, cũng không làm hạt bay nhanh hơn.
+00:03:28,266 --> 00:03:33,636
+Trong trận bão từ năm 1859, người ở Cuba cũng nhìn thấy cực quang.
 
 58
-00:03:23,185 --> 00:03:24,375
-Nó chỉ bẻ hướng.
+00:03:36,100 --> 00:03:39,930
+Vậy từ trường không tạo ra ánh sáng, cũng không làm hạt bay nhanh hơn.
 
 59
-00:03:24,782 --> 00:03:27,394
-Nhưng nhờ bẻ hướng, nó trở thành đường ray,
+00:03:40,340 --> 00:03:41,480
+Nó chỉ bẻ hướng.
 
 60
-00:03:27,394 --> 00:03:30,452
-đưa các electron tới đúng một vòng quanh mỗi cực.
+00:03:42,333 --> 00:03:44,968
+Nhưng nhờ bẻ hướng, nó trở thành đường ray,
 
 61
-00:03:30,772 --> 00:03:32,802
+00:03:44,968 --> 00:03:48,053
+đưa các electron tới đúng một vòng quanh mỗi cực.
+
+62
+00:03:49,037 --> 00:03:51,317
 Và ở đó, bầu trời sáng lên.
 

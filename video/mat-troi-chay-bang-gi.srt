@@ -1,216 +1,220 @@
 1
-00:00:00,050 --> 00:00:03,199
+00:00:00,000 --> 00:00:03,100
 Mỗi giây, Mặt Trời toả ra một năng lượng khổng lồ.
 
 2
-00:00:03,520 --> 00:00:08,470
+00:00:03,496 --> 00:00:08,016
 Chỉ một phần rất nhỏ tới được Trái Đất, mà đủ nuôi gần như toàn bộ sự sống.
 
 3
-00:00:08,833 --> 00:00:11,903
-Nó đã sáng như vậy khoảng 4,6 tỉ năm.
+00:00:08,817 --> 00:00:11,867
+Nó đã sáng như vậy khoảng 4,6 tỉ năm rồi.
 
 4
-00:00:12,222 --> 00:00:14,603
+00:00:12,689 --> 00:00:15,209
 Nó cháy bằng gì, mà mãi chưa hết?
 
 5
-00:00:14,967 --> 00:00:15,917
-Thử tính xem.
+00:00:16,267 --> 00:00:17,447
+Ta thử tính xem.
 
 6
-00:00:16,236 --> 00:00:20,421
+00:00:17,730 --> 00:00:21,533
 Nếu cả Mặt Trời là một khối than, và có đủ oxygen để cháy,
 
 7
-00:00:20,421 --> 00:00:24,827
+00:00:21,533 --> 00:00:25,551
 thì với mức toả sáng này, nó chỉ cháy được khoảng 5 000 năm.
 
 8
-00:00:25,633 --> 00:00:29,812
+00:00:26,817 --> 00:00:30,817
 Nhưng 5 000 năm trước, người Ai Cập cổ đã thấy nó mọc mỗi sáng.
 
 9
-00:00:30,133 --> 00:00:31,992
+00:00:31,857 --> 00:00:33,696
 Vậy Mặt Trời không cháy như than.
 
 10
-00:00:35,099 --> 00:00:37,109
+00:00:37,250 --> 00:00:38,820
 Than cháy là phản ứng hoá học.
 
 11
-00:00:37,429 --> 00:00:42,439
+00:00:39,152 --> 00:00:44,042
 Chỉ các electron ở lớp vỏ nguyên tử sắp xếp lại, còn hạt nhân vẫn nguyên.
 
 12
-00:00:43,249 --> 00:00:46,069
+00:00:45,300 --> 00:00:48,089
 Ở lõi Mặt Trời, chính hạt nhân thay đổi.
 
 13
-00:00:46,389 --> 00:00:48,996
+00:00:48,913 --> 00:00:51,482
 Qua nhiều bước, bốn hạt nhân hydrogen,
 
 14
-00:00:48,996 --> 00:00:52,689
+00:00:51,482 --> 00:00:55,123
 tức là bốn proton, kết hợp thành một hạt nhân helium.
 
 15
-00:00:53,009 --> 00:00:54,969
+00:00:55,581 --> 00:00:57,442
 Đó là phản ứng tổng hợp hạt nhân.
 
 16
-00:00:55,782 --> 00:00:57,562
+00:00:58,700 --> 00:01:00,180
 Điện tích phải được bảo toàn.
 
 17
-00:00:57,882 --> 00:01:02,102
+00:01:00,496 --> 00:01:04,676
 Bốn proton có bốn điện tích dương, còn helium chỉ có hai.
 
 18
-00:01:02,422 --> 00:01:06,522
-Nên có thêm hai positron bay ra, cùng với hai hạt neutrino.
+00:01:05,668 --> 00:01:10,669
+Nên có thêm hai positron, là những hạt giống electron nhưng mang điện dương,
 
 19
-00:01:07,333 --> 00:01:08,543
-Giờ đem cân thử.
+00:01:10,669 --> 00:01:13,028
+bay ra, cùng với hai hạt neutrino.
 
 20
-00:01:08,863 --> 00:01:12,473
-Trước phản ứng, bốn proton nặng 4,029 u.
+00:01:14,283 --> 00:01:17,493
+Giờ ta đem cân thử, bằng đơn vị khối lượng nguyên tử.
 
 21
-00:01:12,793 --> 00:01:16,973
-Sau phản ứng, tất cả các hạt cộng lại chỉ nặng 4,003 u.
+00:01:18,365 --> 00:01:21,725
+Trước phản ứng, bốn proton nặng 4,029 u.
 
 22
-00:01:17,333 --> 00:01:20,093
-Khối lượng hụt đi khoảng 0,7%.
+00:01:22,137 --> 00:01:26,307
+Sau phản ứng, tất cả các hạt cộng lại chỉ nặng 4,003 u.
 
 23
-00:01:20,413 --> 00:01:24,639
-Phần hụt ấy ứng với năng lượng toả ra, tính bằng hệ thức của Einstein:
+00:01:27,116 --> 00:01:29,826
+Khối lượng hụt đi khoảng 0,7%.
 
 24
-00:01:24,639 --> 00:01:28,183
-lấy khối lượng hụt, nhân với bình phương tốc độ ánh sáng.
+00:01:30,666 --> 00:01:34,782
+Phần hụt ấy ứng với năng lượng toả ra, tính bằng hệ thức của Einstein:
 
 25
-00:01:28,533 --> 00:01:31,893
-Tốc độ ánh sáng rất lớn, bình phương lên lại càng lớn.
+00:01:34,782 --> 00:01:38,236
+lấy khối lượng hụt, nhân với bình phương tốc độ ánh sáng.
 
 26
-00:01:32,213 --> 00:01:38,403
-1 kg hydrogen, chỉ hụt 7 g, đã cho năng lượng bằng đốt hơn 20 000 tấn than.
+00:01:39,050 --> 00:01:42,630
+Tốc độ ánh sáng rất lớn, bình phương lên lại càng lớn.
 
 27
-00:01:40,216 --> 00:01:43,996
-Nhiều năng lượng như thế, sao Mặt Trời không nổ tung ngay một lúc?
+00:01:43,502 --> 00:01:49,312
+1 kg hydrogen, chỉ hụt 7 g, đã cho năng lượng bằng đốt hơn 20 000 tấn than.
 
 28
-00:01:44,316 --> 00:01:46,686
-Vì phản ứng này rất khó xảy ra.
+00:01:51,566 --> 00:01:55,366
+Nhiều năng lượng như thế, sao Mặt Trời không nổ tung ngay một lúc?
 
 29
-00:01:47,049 --> 00:01:49,779
-Các proton cùng mang điện dương, nên đẩy nhau.
+00:01:56,506 --> 00:01:58,686
+Vì phản ứng này rất khó xảy ra.
 
 30
-00:01:50,099 --> 00:01:53,399
-Muốn tới sát nhau, chúng phải lao vào nhau cực nhanh.
+00:01:59,499 --> 00:02:02,659
+Các proton cùng mang điện dương, nên đẩy nhau.
 
 31
-00:01:53,719 --> 00:01:56,193
-Lõi Mặt Trời nóng khoảng 15 triệu độ,
+00:02:03,023 --> 00:02:06,143
+Muốn tới sát nhau, chúng phải lao vào nhau cực nhanh.
 
 32
-00:01:56,193 --> 00:01:59,339
-mà hầu hết các lần gặp nhau, chúng vẫn bật ra.
+00:02:06,999 --> 00:02:09,352
+Lõi Mặt Trời nóng khoảng 15 triệu độ,
 
 33
-00:02:04,249 --> 00:02:06,589
-Vì thế lõi Mặt Trời toả nhiệt rất chậm.
+00:02:09,352 --> 00:02:12,349
+mà hầu hết các lần gặp nhau, chúng vẫn bật ra.
 
 34
-00:02:06,909 --> 00:02:12,139
-1 m³ ở đó chỉ toả chừng 300 W, còn kém cả một người đang đạp xe.
+00:02:17,699 --> 00:02:19,939
+Vì thế lõi Mặt Trời toả nhiệt rất chậm.
 
 35
-00:02:12,499 --> 00:02:17,329
-Mặt Trời sáng đến thế, không phải vì nó cháy dữ dội, mà vì nó quá lớn.
+00:02:20,303 --> 00:02:25,453
+1 m³ ở đó chỉ toả chừng 300 W, còn kém cả một người đang đạp xe.
 
 36
-00:02:18,932 --> 00:02:22,642
-Để sáng như vậy, mỗi giây Mặt Trời hụt đi hơn 4 triệu tấn.
+00:02:26,266 --> 00:02:31,256
+Mặt Trời sáng đến thế, không phải vì nó cháy dữ dội, mà vì nó quá lớn.
 
 37
-00:02:22,962 --> 00:02:23,902
-Nghe thật nhiều.
+00:02:33,316 --> 00:02:37,116
+Để sáng như vậy, mỗi giây Mặt Trời hụt đi hơn 4 triệu tấn.
 
 38
-00:02:24,222 --> 00:02:29,442
-Nhưng suốt 4,6 tỉ năm qua, phần hụt ấy chưa tới 1/1000 khối lượng của nó.
+00:02:37,560 --> 00:02:38,520
+Nghe thật nhiều.
 
 39
-00:02:30,249 --> 00:02:34,089
-Chỉ hydrogen ở vùng lõi mới đủ nóng để phản ứng.
+00:02:39,600 --> 00:02:44,860
+Nhưng suốt 4,6 tỉ năm qua, phần hụt ấy chưa tới 1/1000 khối lượng của nó.
 
 40
-00:02:34,409 --> 00:02:38,579
-Cả đời mình, Mặt Trời chỉ dùng được chừng 1/10 khối lượng của nó.
+00:02:46,116 --> 00:02:49,596
+Chỉ hydrogen ở vùng lõi mới đủ nóng để phản ứng.
 
 41
-00:02:38,899 --> 00:02:40,989
-Chừng ấy đủ cho khoảng 10 tỉ năm.
+00:02:49,992 --> 00:02:53,882
+Cả đời mình, Mặt Trời chỉ dùng được chừng 1/10 khối lượng của nó.
 
 42
-00:02:41,309 --> 00:02:43,849
-Tức là Mặt Trời đã đi được gần nửa đường.
+00:02:54,818 --> 00:02:56,898
+Chừng ấy đủ cho khoảng 10 tỉ năm.
 
 43
-00:02:45,465 --> 00:02:47,485
-Con người cũng đang học theo Mặt Trời.
+00:02:57,366 --> 00:02:59,546
+Tức là Mặt Trời đã đi được gần nửa đường.
 
 44
-00:02:47,805 --> 00:02:49,116
-Trong lò thí nghiệm,
+00:03:01,600 --> 00:03:03,760
+Con người cũng đang học theo Mặt Trời.
 
 45
-00:02:49,116 --> 00:02:52,738
-người ta nung hai loại hydrogen nặng lên hơn 100 triệu độ,
+00:03:04,567 --> 00:03:05,845
+Trong lò thí nghiệm,
 
 46
-00:02:52,738 --> 00:02:54,615
-và giữ chúng bằng từ trường.
+00:03:05,845 --> 00:03:09,375
+người ta nung hai loại hydrogen nặng lên hơn 100 triệu độ,
 
 47
-00:02:54,965 --> 00:02:57,705
-Vì sao phải nóng hơn cả lõi Mặt Trời?
+00:03:09,375 --> 00:03:11,208
+và giữ chúng bằng từ trường.
 
 48
-00:02:58,025 --> 00:03:01,775
-Vì lò thì nhỏ, không thể chờ hàng tỉ năm như Mặt Trời được.
+00:03:12,017 --> 00:03:14,667
+Vì sao phải nóng hơn cả lõi Mặt Trời?
 
 49
-00:03:02,582 --> 00:03:05,492
-Hạt nhân nhẹ thì kết hợp lại mới toả năng lượng.
+00:03:15,807 --> 00:03:19,597
+Vì lò thì nhỏ, không thể chờ hàng tỉ năm như Mặt Trời được.
 
 50
-00:03:05,812 --> 00:03:10,492
-Hạt nhân rất nặng, như uranium, thì phải vỡ ra mới toả năng lượng.
+00:03:20,850 --> 00:03:23,580
+Hạt nhân nhẹ thì kết hợp lại mới toả năng lượng.
 
 51
-00:03:10,812 --> 00:03:12,332
-Em có biết vì sao không?
+00:03:23,926 --> 00:03:28,626
+Hạt nhân rất nặng, như uranium, thì phải vỡ ra mới toả năng lượng.
 
 52
-00:03:13,148 --> 00:03:14,448
-Mặt Trời không cháy.
+00:03:29,530 --> 00:03:31,350
+Em có biết vì sao không?
 
 53
-00:03:14,768 --> 00:03:18,005
-Nó đang ghép những hạt nhân nhỏ thành hạt nhân lớn hơn,
+00:03:32,867 --> 00:03:34,627
+Vậy là Mặt Trời không cháy.
 
 54
-00:03:18,005 --> 00:03:20,468
+00:03:35,352 --> 00:03:38,456
+Nó đang ghép những hạt nhân nhỏ thành hạt nhân lớn hơn,
+
+55
+00:03:38,456 --> 00:03:40,823
 và đổi một chút khối lượng lấy ánh sáng.
 
