@@ -110,7 +110,7 @@ for (const l of LOP) {
 }
 
 // — Trang chủ: mục lục Cấp → Lớp → Chủ đề, rồi các bài mới
-const moi = [...VIDEO.map((b) => ({ ...b, loai: 'video' })), ...THI_NGHIEM.map((b) => ({ ...b, loai: 'thi-nghiem' }))].sort((a, b) => (b.ngay || '').localeCompare(a.ngay || '')).slice(0, 3);
+const moi = [...VIDEO.map((b) => ({ ...b, loai: 'video' })), ...THI_NGHIEM.map((b) => ({ ...b, loai: 'thi-nghiem' }))].sort((a, b) => (b.ngay || '').localeCompare(a.ngay || '')).slice(0, 6);
 const hang = (l) => { const b = l.bai.find((x) => x.o[0].startsWith(`${l.lop}/`)) || l.bai[0]; return `<li class="hang">
       <a class="anh" href="/lop-${l.lop}/" tabindex="-1" aria-hidden="true">${b ? `<img src="/anh/${b.ma}.jpg" width="1280" height="720" alt="" loading="lazy">` : nhan()}</a>
       <div><h3><a href="/lop-${l.lop}/">Lớp ${l.lop}</a></h3><p class="phu">${dem(l.bai)}</p></div>

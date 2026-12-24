@@ -1,10 +1,38 @@
 // Toàn bộ nội dung của trang. Thêm bài: thêm một mục ở đây rồi chạy node cong-cu/dung-trang.mjs
-// o: bài thuộc lớp/chủ đề nào (mã ở chuong-trinh.mjs, chỗ chính ghi trước); ghi: chú thích riêng cho một lớp; ngay: ngày đăng, để hiện ở mục Mới thêm
+// o: bài thuộc lớp/chủ đề nào (mã ở chuong-trinh.mjs, chỗ chính ghi trước); ghi: chú thích riêng cho một lớp; ngay: ngày (giờ) đăng, để xếp mục Mới thêm
 export const TRANG = {
   goc: 'https://vatly.trolygiaovien.id.vn', ten: 'Vật lí trực quan',
   moTa: 'Thí nghiệm ảo và video về vật lí, khoa học cho học sinh cấp 2 và cấp 3. Mở là dùng, không cần tài khoản.',
 };
 export const THI_NGHIEM = [
+  { ma: 'cac-pha-mat-trang', nguon: 'Các pha của Mặt Trăng.html', ten: 'Các pha của Mặt Trăng', o: ['6/bau-troi'], ngay: '2026-12-24 22h',
+    hoi: 'Có phải bóng Trái Đất che làm Mặt Trăng bị khuyết?',
+    lam: 'Kéo Mặt Trăng quanh Trái Đất, xem cùng lúc từ không gian và từ mặt đất. Xếp Mặt Trăng cho đúng hình trăng, rồi tự tạo một lần nguyệt thực.',
+    alt: 'Trái Đất và Mặt Trăng nhìn từ không gian, nửa hướng về Mặt Trời được chiếu sáng; ô bên cạnh là hình trăng nhìn từ mặt đất' },
+  { ma: 'nhin-thay-am-thanh', nguon: 'Nhìn thấy âm thanh.html', ten: 'Nhìn thấy âm thanh', o: ['7/am-thanh'], ngay: '2026-12-24 22h',
+    hoi: 'Âm to và âm cao khác nhau ở đâu?',
+    lam: 'Gõ âm thoa, gảy dây đàn, bật loa rồi nhìn không khí dao động và đường sóng trên màn. Đọc lưới để tìm tần số âm lạ, lên lại dây đàn bị lệch.',
+    alt: 'Nguồn âm làm các hạt không khí dày thưa xen kẽ, bên dưới là đường sóng trên màn dao động kí' },
+  { ma: 'don-bay', nguon: 'Đòn bẩy.html', ten: 'Đòn bẩy', o: ['8/lam-quay'], ngay: '2026-12-24 22h',
+    hoi: 'Tay chỉ đè được 200 N, làm sao nâng tảng đá 600 N?',
+    lam: 'Treo quả nặng lên thanh có vạch cho tới khi thăng bằng, tìm ra quy tắc moment. Rồi dùng nó để cân vật lạ và đặt điểm tựa nâng tảng đá.',
+    alt: 'Thanh đòn bẩy có vạch chia, hai bên treo các quả nặng kim loại, đang thăng bằng trên trục' },
+  { ma: 'nam-cham-va-cuon-day', nguon: 'Nam châm và cuộn dây.html', ten: 'Nam châm và cuộn dây', o: ['9/dien-tu', '12/tu-truong'], ngay: '2026-12-24 22h',
+    hoi: 'Không có pin, làm sao đèn sáng?',
+    lam: 'Đưa nam châm vào, rút ra khỏi cuộn dây rồi nhìn kim điện kế. Đo xem nhanh hơn, nhiều vòng dây hơn thì khác gì, sau đó quay thử máy phát điện.',
+    alt: 'Nam châm thanh đang đưa vào cuộn dây đồng nối với điện kế và hai đèn LED' },
+  { ma: 'nem-xien', nguon: 'Ném xiên.html', ten: 'Ném xiên', o: ['10/dong-hoc'], ngay: '2026-12-24 22h',
+    hoi: 'Ném góc nào thì xa nhất? Vật nặng có rơi gần hơn không?',
+    lam: 'Bắn bi với góc, tốc độ, độ cao tuỳ chọn, để lại dấu cách đều thời gian. Đo tầm xa, rồi tính góc cho bi rơi trúng rổ.',
+    alt: 'Súng bắn bi trên bàn, đường bay của bi là các chấm cách đều thời gian, kèm vectơ vận tốc' },
+  { ma: 'dien-tich-va-duong-suc', nguon: 'Điện tích và đường sức điện.html', ten: 'Điện tích và đường sức điện', o: ['11/dien-truong'], ngay: '2026-12-24 22h',
+    hoi: 'Chỗ chưa có gì, làm sao biết ở đó có lực điện?',
+    lam: 'Đặt điện tích, xem đường sức và đường đẳng thế hiện ra. Dò cường độ điện trường theo khoảng cách, rồi lần theo đầu dò tìm điện tích bị giấu.',
+    alt: 'Một điện tích dương và một điện tích âm, đường sức đi từ dương sang âm' },
+  { ma: 'hop-khi', nguon: 'Hộp khí.html', ten: 'Hộp khí', o: ['12/khi-li-tuong'], ngay: '2026-12-24 22h',
+    hoi: 'Áp suất của khí ở đâu ra?',
+    lam: 'Nén, nung nóng, bơm thêm khí và nhìn các phân tử va vào thành bình. Tự đo để tìm ra định luật Boyle, Charles và độ không tuyệt đối.',
+    alt: 'Xi lanh trong suốt có pit-tông kim loại, bên trong là các phân tử khí đang chuyển động, cạnh đó là áp kế và nhiệt kế' },
   { ma: 'luc-tu-len-day-dan', nguon: 'Lực từ lên dây dẫn.html', ten: 'Lực từ lên dây dẫn', o: ['12/tu-truong'],
     hoi: 'Dây dẫn không phải nam châm, vì sao nam châm đẩy được nó?',
     lam: 'Đóng mạch cho thanh dẫn văng khỏi nam châm. Dùng cân dòng điện đo lực khi đổi dòng điện, chiều dài và góc, rồi tìm cảm ứng từ của nam châm lạ.',
@@ -63,7 +91,7 @@ export const VIDEO = [
     hoi: 'Đồng không hút nam châm. Vậy sao viên nam châm rơi qua ống đồng lại lâu gấp khoảng 27 lần viên thép?',
     moTa: 'Từ thông thay đổi, dòng điện cảm ứng và định luật Lenz, rồi thấy lực cản ấy chính là lực từ lên dòng điện.',
     alt: 'Ống đồng dựng đứng trên giá thí nghiệm, bên cạnh là mặt cắt phóng to thấy viên nam châm đang rơi chậm bên trong, đồng hồ chỉ 5,88 s',
-    lienQuan: 'tu-truong-dong-dien',
+    lienQuan: 'nam-cham-va-cuon-day',
     cauHoi: [
       ['Đặt ống đồng 350 g thẳng đứng trên cân, thả viên nam châm 10 g vào trong. Lúc nam châm đang rơi đều, cân chỉ bao nhiêu?', '360 g. Nam châm rơi đều nên lực ống đồng đẩy nó lên đúng bằng trọng lượng của nó. Nam châm đẩy lại ống đồng xuống với lực bằng như thế, nên cân chỉ như khi nam châm nằm yên trên đĩa.'],
       ['Vì sao phanh từ không giữ được xe đứng yên trên dốc?', 'Xe đứng yên thì từ thông qua tấm đồng không đổi, không có dòng điện cảm ứng nên không có lực cản. Vì vậy vẫn cần một phanh ma sát để giữ xe.'],
