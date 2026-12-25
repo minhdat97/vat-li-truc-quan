@@ -1,0 +1,200 @@
+1
+00:00:00,000 --> 00:00:01,400
+Tên lửa rời mặt đất.
+
+2
+00:00:01,700 --> 00:00:05,710
+Khí nóng phụt xuống dưới, và cả con tàu nặng hàng nghìn tấn bay lên.
+
+3
+00:00:06,630 --> 00:00:11,080
+Nhiều người nghĩ rằng, luồng khí ấy đạp vào mặt đất, hoặc đạp vào không khí.
+
+4
+00:00:12,683 --> 00:00:16,662
+Nhưng ra tới vũ trụ thì không còn mặt đất, cũng không còn không khí.
+
+5
+00:00:17,703 --> 00:00:20,003
+Vậy mà tên lửa vẫn tăng tốc được.
+
+6
+00:00:20,301 --> 00:00:21,461
+Nó đẩy vào đâu?
+
+7
+00:00:23,166 --> 00:00:25,626
+Ta bắt đầu bằng một chuyện dễ hình dung hơn.
+
+8
+00:00:26,466 --> 00:00:29,576
+Em đứng yên trên ván trượt, tay ôm một quả bóng nặng.
+
+9
+00:00:30,068 --> 00:00:32,428
+Ma sát rất nhỏ, coi như không có.
+
+10
+00:00:33,216 --> 00:00:35,386
+Em ném mạnh quả bóng về phía sau.
+
+11
+00:00:36,194 --> 00:00:38,924
+Ngay lúc ấy, em bị đẩy trôi về phía trước.
+
+12
+00:00:39,304 --> 00:00:41,164
+Em không hề đạp chân vào đâu cả.
+
+13
+00:00:41,949 --> 00:00:46,569
+Theo định luật III Newton, em đẩy quả bóng, thì quả bóng cũng đẩy lại em.
+
+14
+00:00:47,011 --> 00:00:49,071
+Hai lực bằng nhau, và ngược chiều.
+
+15
+00:00:49,863 --> 00:00:52,503
+Em đẩy vào chính quả bóng mà mình ném đi.
+
+16
+00:00:53,300 --> 00:00:56,480
+Dùng động lượng, ta tính được em trôi nhanh bao nhiêu.
+
+17
+00:00:57,336 --> 00:00:59,946
+Động lượng bằng khối lượng nhân với vận tốc.
+
+18
+00:01:00,733 --> 00:01:04,173
+Lúc đầu, mọi thứ đứng yên, tổng động lượng bằng 0.
+
+19
+00:01:05,029 --> 00:01:09,339
+Không có ngoại lực nào theo phương ngang, nên tổng ấy phải giữ nguyên bằng 0.
+
+20
+00:01:10,133 --> 00:01:14,163
+Quả bóng nặng 5 kg, bay về phía sau 4 m/s.
+
+21
+00:01:15,083 --> 00:01:18,683
+Em và ván trượt nặng 50 kg, gấp 10 lần quả bóng.
+
+22
+00:01:19,262 --> 00:01:23,713
+Vậy em trôi về phía trước, chậm hơn 10 lần, 0,4 m/s.
+
+23
+00:01:24,949 --> 00:01:26,660
+Tên lửa cũng làm đúng như vậy.
+
+24
+00:01:26,991 --> 00:01:29,592
+Chỉ khác là, thứ nó ném đi là khí.
+
+25
+00:01:30,415 --> 00:01:34,916
+Nhiên liệu cháy trong buồng đốt, tạo ra khí rất nóng, áp suất rất cao.
+
+26
+00:01:35,716 --> 00:01:37,836
+Khí ép lên mọi phía của buồng đốt.
+
+27
+00:01:38,644 --> 00:01:41,174
+Phía sau có lỗ thoát, khí phụt ra ngoài.
+
+28
+00:01:41,538 --> 00:01:43,798
+Phía trước thì khí vẫn ép vào thành buồng.
+
+29
+00:01:44,162 --> 00:01:46,023
+Lực ấy đẩy tên lửa tiến lên.
+
+30
+00:01:46,832 --> 00:01:51,805
+Mỗi giây, tên lửa từng đưa người lên Mặt Trăng phụt ra 13 tấn khí,
+
+31
+00:01:51,805 --> 00:01:54,032
+với tốc độ khoảng 2 600 m/s.
+
+32
+00:01:55,032 --> 00:01:59,472
+Nhân hai số ấy lại, ta được lực đẩy, gần 34 triệu N.
+
+33
+00:02:01,833 --> 00:02:05,253
+Trong cả quá trình này, không khí bên ngoài chẳng giúp gì.
+
+34
+00:02:06,125 --> 00:02:08,595
+Trái lại, nó còn cản đường tên lửa.
+
+35
+00:02:08,943 --> 00:02:11,716
+Áp suất khí quyển cũng ép ngược vào miệng loa phụt,
+
+36
+00:02:11,716 --> 00:02:13,413
+nên lực đẩy giảm đi một chút.
+
+37
+00:02:14,381 --> 00:02:17,053
+Ra tới chân không, sức ép ấy không còn nữa,
+
+38
+00:02:17,053 --> 00:02:19,511
+nên cùng một động cơ lại đẩy mạnh hơn.
+
+39
+00:02:20,916 --> 00:02:23,116
+Nhưng muốn cháy thì phải có oxygen.
+
+40
+00:02:23,924 --> 00:02:25,866
+Ngoài vũ trụ không có oxygen,
+
+41
+00:02:25,866 --> 00:02:29,964
+nên tên lửa phải mang theo cả nhiên liệu lẫn oxygen hoá lỏng.
+
+42
+00:02:30,766 --> 00:02:34,116
+Càng bay, nhiên liệu càng vơi, tên lửa càng nhẹ đi.
+
+43
+00:02:34,972 --> 00:02:37,639
+Lực đẩy vẫn như cũ, mà khối lượng nhỏ dần,
+
+44
+00:02:37,639 --> 00:02:40,022
+nên nó tăng tốc càng lúc càng nhanh.
+
+45
+00:02:41,183 --> 00:02:42,383
+Em thử nghĩ xem.
+
+46
+00:02:43,127 --> 00:02:47,187
+Một nhà du hành lơ lửng cách con tàu vài mét, không có dây nối.
+
+47
+00:02:47,647 --> 00:02:49,797
+Trong tay chỉ có một chiếc hộp dụng cụ.
+
+48
+00:02:50,161 --> 00:02:51,801
+Làm sao để trở về tàu?
+
+49
+00:02:54,016 --> 00:02:56,566
+Tên lửa không cần chỗ nào để tì vào.
+
+50
+00:02:57,340 --> 00:03:01,960
+Nó đẩy khí về phía sau, và chính luồng khí ấy đẩy nó về phía trước.
+

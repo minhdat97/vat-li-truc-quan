@@ -21,10 +21,10 @@
   function ve() {
     g.clearRect(0, 0, w, h); g.beginPath(); g.moveTo(-9, Y0);
     for (let i = 0; i <= N; i++) g.lineTo(i / N * w, Y0 + u[i]);
-    g.lineTo(w + 9, Y0); g.lineTo(w + 9, -9); g.lineTo(-9, -9); g.closePath(); g.fillStyle = '#ffc42e'; g.fill();
-    g.beginPath(); for (let i = 0; i <= N; i++) g.lineTo(i / N * w, Y0 + u[i]); g.lineWidth = 4; g.lineJoin = 'round'; g.strokeStyle = '#17263a'; g.stroke();
+    g.lineTo(w + 9, Y0); g.lineTo(w + 9, -9); g.lineTo(-9, -9); g.closePath(); g.fillStyle = '#1f3b7d'; g.fill();
+    g.beginPath(); for (let i = 0; i <= N; i++) g.lineTo(i / N * w, Y0 + u[i]); g.lineWidth = 4; g.lineJoin = 'round'; g.strokeStyle = '#ffc42e'; g.stroke();
     if (phong) {
-      kieuChu(); g.fillStyle = '#17263a'; const dau = HAT * w - 34 - dai;
+      kieuChu(); g.fillStyle = '#ffffff'; const dau = HAT * w - 34 - dai;
       for (const { z, x, r } of chu) {
         const m = dau + x + r / 2, gan = Math.max(0, 1 - Math.abs(m - hx * w) / 44), len = 11 + 16 * gan * gan * (3 - 2 * gan);   // gần hạt thì nhảy lên né hạt
         g.save(); g.translate(m, Y0 + cao(m)); g.rotate(Math.atan((cao(m + 13) - cao(m - 13)) / 26)); g.fillText(z, -r / 2, -len); g.restore();

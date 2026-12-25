@@ -6,9 +6,9 @@
 <title>Hướng dẫn giáo viên: Nhìn thấy âm thanh</title>
 <meta name="description" content="Gợi ý tiến trình, số liệu và đáp án của thí nghiệm ảo Nhìn thấy âm thanh.">
 <link rel="canonical" href="https://vatly.trolygiaovien.id.vn/giao-vien/nhin-thay-am-thanh/">
-<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
-<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <meta name="theme-color" content="#ffa552">
 <meta property="og:site_name" content="Vật lí trực quan">
 <meta property="og:locale" content="vi_VN">
@@ -16,6 +16,7 @@
 <meta property="og:description" content="Gợi ý tiến trình, số liệu và đáp án của thí nghiệm ảo Nhìn thấy âm thanh.">
 <meta property="og:url" content="https://vatly.trolygiaovien.id.vn/giao-vien/nhin-thay-am-thanh/">
 <meta property="og:image" content="https://vatly.trolygiaovien.id.vn/anh/nhin-thay-am-thanh.jpg">
+<meta name="author" content="Vật lí trực quan, https://vatly.trolygiaovien.id.vn">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="noindex">
 <link rel="preload" href="/phong/be-vietnam-pro-vietnamese-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -23,7 +24,7 @@
 @font-face { font-family: BVP; font-weight: 400; font-display: swap; src: url(/phong/be-vietnam-pro-vietnamese-400-normal.woff2) format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
 @font-face { font-family: BVP; font-weight: 600; font-display: swap; src: url(/phong/be-vietnam-pro-latin-600-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215; }
 @font-face { font-family: BVP; font-weight: 600; font-display: swap; src: url(/phong/be-vietnam-pro-vietnamese-600-normal.woff2) format("woff2"); unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
-:root { --muc: #17263a; --muc-nhat: #55657a; --vang: #ffc42e; --xanh: #1f5fbf; --ke: #d3dbe1; --mau: var(--vang); --le: clamp(20px, 5vw, 72px); }
+:root { --muc: #17263a; --muc-nhat: #55657a; --vang: #ffc42e; --dam: #1f3b7d; --xanh: #1f5fbf; --ke: #d3dbe1; --mau: var(--vang); --le: clamp(20px, 5vw, 72px); }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 92px; scroll-behavior: smooth; }
 body { margin: 0; background: #fff; color: var(--muc); font: 17px/1.6 BVP, system-ui, sans-serif; }
@@ -46,15 +47,16 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .cac-lop a:hover { box-shadow: inset 0 0 0 2px var(--muc); } .cac-lop a[aria-current] { background: var(--muc); color: var(--mau); }
 .cuoi a:hover { text-decoration: underline; }
 
-.mo { background: var(--vang); }
+.chung .dau { background: var(--dam); } .chung .dau .hieu, .chung .cac-lop b, .chung .nut-tim, .chung .gv-dau { color: #fff; } .chung .cac-lop a { background: var(--mau); } .chung .nut-tim:hover, .chung .gv-dau:hover { box-shadow: inset 0 0 0 2px #fff; } .chung .gv-dau[aria-current] { background: #fff; color: var(--dam) !important; } .chung .cac-lop a:hover { box-shadow: 0 0 0 3px #fff; } .chung .dau :focus-visible, .mo :focus-visible { outline-color: #fff; }
+.mo { background: var(--dam); color: #fff; }
 .mo span { white-space: nowrap; }
 .mo h1 { font-size: clamp(2.35rem, 5.6vw, 4.4rem); line-height: 1.08; letter-spacing: -.028em; max-width: 13em; padding-top: clamp(24px, 3.4vw, 44px); }
 .mo p { font-size: clamp(1.05rem, 1.6vw, 1.25rem); max-width: 34em; margin-top: 16px; }
-.day { position: relative; height: 212px; margin-top: -1px; background: linear-gradient(var(--vang) 111px, #fff 111px); }
+.day { position: relative; height: 212px; margin-top: -1px; background: linear-gradient(var(--dam) 111px, #fff 111px); }
 .day.san { background: none; }
 .day canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .hat { position: absolute; left: 0; top: 0; width: 60px; height: 60px; margin: -30px 0 0 -30px; border: 0; padding: 0; background: none; border-radius: 50%; cursor: grab; touch-action: none; }
-.hat:active { cursor: grabbing; } .hat::before { content: ""; position: absolute; inset: 15px; border-radius: 50%; background: var(--muc); }
+.hat:active { cursor: grabbing; } .hat::before { content: ""; position: absolute; inset: 15px; border-radius: 50%; background: var(--vang); }
 .hat:focus-visible { border-radius: 50%; outline-offset: -8px; }
 .loi-day { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } /* chữ thấy được do day.js vẽ trên dây */
 
@@ -126,19 +128,43 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .sau li { border-top: 1px solid var(--ke); padding-block: 16px; } .sau li:last-child { border-bottom: 1px solid var(--ke); }
 .sau summary { color: var(--xanh); cursor: pointer; margin-top: 6px; width: fit-content; } .sau details p { margin-top: 6px; }
 
+.nut-tim { display: flex; align-items: center; gap: 8px; margin-left: auto; font: inherit; font-weight: 600; color: var(--muc); background: none; border: 0; border-radius: 99px; padding: 8px 12px; cursor: pointer; } .nut-tim svg { width: 20px; height: 20px; } .nut-tim:hover, .gv-dau:hover { box-shadow: inset 0 0 0 2px var(--muc); }
+.nut-tim i { font-style: normal; white-space: nowrap; } .gv-dau { font-weight: 600; white-space: nowrap; border-radius: 99px; padding: 8px 12px; margin-left: -16px; } .gv-dau[aria-current] { background: var(--muc); color: var(--mau) !important; }
+.o-tim { display: flex; align-items: center; gap: 12px; width: min(100%, 25em); margin-top: 24px; font: inherit; text-align: left; color: var(--muc-nhat); background: #fff; border: 2px solid var(--muc); border-radius: 99px; padding: 12px 20px; cursor: text; } .o-tim svg { width: 21px; height: 21px; color: var(--muc); flex: none; } .o-tim:hover { box-shadow: 0 0 0 2px var(--muc); }
+.tim { width: min(660px, calc(100vw - 32px)); max-height: min(80vh, 760px); margin-top: 9vh; border: 0; border-radius: 20px; padding: 18px 20px 20px; color: inherit; overflow: hidden; } .tim[open] { display: flex; flex-direction: column; } .tim::backdrop, .hop-qr::backdrop { background: rgb(15 25 40 / .55); }
+.tim form { display: flex; align-items: center; gap: 12px; } .tim-o { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; border: 2px solid var(--muc); border-radius: 99px; padding: 0 16px; } .tim-o:focus-within { box-shadow: 0 0 0 3px var(--vang); } .tim-o svg { width: 20px; height: 20px; flex: none; } .tim-o input { flex: 1; min-width: 0; font: inherit; color: inherit; border: 0; outline: 0; background: none; padding: 11px 0; }
+.tim .dong, .tim-goi button { font: inherit; color: var(--xanh); background: none; border: 0; padding: 8px 4px; cursor: pointer; } .tim .dong:hover, .tim-goi button:hover { text-decoration: underline; }
+.tim-loc { display: flex; gap: 6px; margin-top: 12px; } .tim-loc button { font: inherit; font-size: 15px; font-weight: 600; line-height: 1; color: inherit; background: none; border: 0; border-radius: 99px; padding: 11px 16px 12px; cursor: pointer; } .tim-loc button:hover { box-shadow: inset 0 0 0 2px var(--muc); } .tim-loc [aria-pressed=true] { background: var(--vang); }
+.tim-bao { font-size: 15px; color: var(--muc-nhat); margin: 12px 0 4px; } .tim-bao:empty { display: none; } .tim-goi { margin-top: 14px; color: var(--muc-nhat); } .tim-goi button { margin-inline: 4px; } .tim-goi[hidden] { display: none; }
+.tim-kq { overflow-y: auto; overscroll-behavior: contain; margin-inline: -8px; } .tim-kq a { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 14px; align-items: center; padding: 8px; border-radius: 14px; color: inherit; text-decoration: none; line-height: 1.35; } .tim-kq a:hover, .tim-kq a:focus-visible { background: #eef2f5; outline-offset: -3px; } .tim-kq img { aspect-ratio: 16 / 9; object-fit: cover; border-radius: 9px; } .tim-kq b { display: block; font-weight: 600; } .tim-kq small { font-size: 15px; color: var(--muc-nhat); }
+.chep { font: inherit; font-size: 14px; line-height: 1.2; color: var(--muc); background: #fff; border: 1px solid var(--muc-nhat); border-radius: 6px; padding: 3px 10px; margin-left: 6px; cursor: pointer; } .chep:hover { border-color: var(--muc); background: #eef2f5; }
+.thu { padding-block: 0 28px; }
+.cach { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 40px; margin-top: 22px; max-width: 60em; }
+.gvs header { padding-bottom: 20px; } .gvs .muc { padding-block: 24px 28px; } .gvs .muc > h2 { margin-bottom: 8px; }
+.ds-gv > li { display: grid; grid-template-columns: 128px minmax(0, 1fr) auto; gap: 6px 20px; align-items: center; padding-block: 12px; border-top: 1px solid var(--ke); } .ds-gv > li:first-child { border-top: 3px solid var(--mau); } .ds-gv img { aspect-ratio: 16 / 9; object-fit: cover; border-radius: 9px; } .ds-gv h3 { font-size: 1.08rem; } .ds-gv h3 a { color: inherit; text-decoration: none; } .ds-gv h3 a:hover { text-decoration: underline; } .ds-gv .viec { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; }
+.hop-qr { border: 0; border-radius: 20px; padding: 24px 28px; text-align: center; color: inherit; width: min(94vw, 78vh, 720px); } .hop-qr h2 { font-size: clamp(1.3rem, 3vw, 2rem); } .hop-qr img { width: min(100%, 62vh); margin: 6px auto 0; } .hop-qr p { overflow-wrap: anywhere; font-size: 17px; margin-bottom: 14px; }
+.gv .qr { float: right; width: 132px; margin: 0 0 8px 24px; }
+
 .gv article { max-width: 52em; margin-top: 32px; } .gv article > * + * { margin-top: 14px; } .gv h2 { font-size: 1.5rem; margin-top: 40px !important; } .gv h3 { font-size: 1.15rem; margin-top: 24px !important; }
 .gv article ul, .gv article ol { padding-left: 1.2em; list-style: disc; } .gv article ol { list-style: decimal; } .gv li + li { margin-top: 6px; }
 .gv .cuon-bang { overflow-x: auto; } .gv table { border-collapse: collapse; width: 100%; font-size: 16px; line-height: 1.45; } .gv th, .gv td { text-align: left; vertical-align: top; padding: 9px 16px 9px 0; border-bottom: 1px solid var(--ke); min-width: 4.5em; } .gv th { font-weight: 600; border-bottom: 2px solid var(--muc); }
-@media print { .dau, .cuoi, .duoi, .duong { display: none; } .gv article { max-width: none; } .gv { font-size: 11pt; } .gv tr, .gv li { break-inside: avoid; } .gv h2 { break-after: avoid; } .gv .cuon-bang { overflow: visible; } }
+@media print { .tim, .dau, .cuoi, .duoi, .duong { display: none; } .gv article { max-width: none; } .gv { font-size: 11pt; } .gv tr, .gv li { break-inside: avoid; } .gv h2 { break-after: avoid; } .gv .cuon-bang { overflow: visible; } }
 @media (max-width: 1000px) { .rap { grid-template-columns: minmax(0, 1fr); } .loi { height: 300px; margin-top: 24px; } }
 @media (max-width: 1000px) {
   .cap > ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } .c3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+@media (min-width: 761px) and (max-width: 900px) { .dau .khung { gap: 8px; } .nut-tim i, .cac-lop b { display: none; } .gv-dau { margin-left: -12px; } .cac-lop, .cac-lop > span { gap: 5px; } .cac-lop { gap: 10px; } .cac-lop a { width: 36px; height: 36px; } }
 @media (max-width: 760px) {
   .cap > ol, #cap-3 > ol, .c2, .c3, .c1 .bai { grid-template-columns: minmax(0, 1fr); } .c1 .bai { gap: 16px; }
   .cap > ol { gap: 12px; } .hang { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; padding: 18px 20px 16px; } .hang h3 { margin: 0; grid-column: 1; grid-row: 1; } .hang h3 + p { grid-column: 1; }
   .hang .hoa { grid-column: 2; grid-row: 1 / 3; width: 190px; max-width: 100%; margin: -10px -12px -8px auto; } .hang > ul { grid-column: 1 / -1; }
-  .dau .khung { flex-wrap: wrap; padding-block: 12px; gap: 6px 24px; } .hieu { font-size: 17px; gap: 8px; } .hieu svg { width: 38px; height: 25px; }
+  .hang > ul { display: none; } #cap-2 > ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } #cap-3 > ol { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hang { display: flex; padding: 0 14px 14px; border-radius: 16px; } .hang .hoa { width: calc(100% + 28px); max-width: none; margin: 0 -14px; } .hang h3 { font-size: 2.6rem; } .hang h3 span { font-size: 1.05rem; } #cap-3 .hang h3 span { display: block; line-height: 1.2; margin-bottom: 2px; }
+  .thu ul { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: calc(var(--le) * -1); padding-inline: var(--le); scroll-padding-inline: var(--le); scrollbar-width: none; } .thu li { flex: 0 0 84%; scroll-snap-align: start; }
+  .moi ul { gap: 20px; } .moi .bai { display: grid; grid-template-columns: 38% minmax(0, 1fr); gap: 14px; align-items: start; } .moi .bai .hoi { display: none; } .moi .bai h3 { font-size: 1.05rem; } .moi .nhan { left: 7px; bottom: 7px; font-size: 13px; padding: 7px 10px 8px; gap: 6px; } .moi .nhan svg { width: 9px; height: 11px; } .moi .anh { border-radius: 12px; } .moi .thi-nghiem .nhan { display: none; }
+  .nut-tim { padding: 8px 9px; font-size: 15px; } .nut-tim i { display: none; } .gv-dau { padding: 8px 9px; margin-left: 0; margin-right: -9px; font-size: 15px; }
+  .cach { grid-template-columns: minmax(0, 1fr); } .ds-gv > li { grid-template-columns: 96px minmax(0, 1fr); gap: 6px 14px; } .ds-gv .viec { grid-column: 1 / -1; } .gv .qr { width: 104px; } .tim { margin-top: 12px; max-height: calc(100dvh - 24px); padding: 14px; }
+  .dau .khung { flex-wrap: wrap; padding-block: 12px; gap: 6px 0; } .hieu { font-size: 17px; gap: 8px; } .hieu svg { width: 38px; height: 25px; }
   .cac-lop { width: 100%; gap: clamp(9px, 3vw, 18px); } .cac-lop > span { gap: clamp(3px, 1.2vw, 8px); } .cac-lop b { margin-right: -3px; }
   .cac-lop a { width: clamp(28px, 9.4vw, 44px); height: auto; aspect-ratio: 1; } .cac-lop a::after { content: ""; position: absolute; inset: -5px -1px; }
   .bang .khung { gap: 0 8px; } .bang p { font-size: 1rem; margin-block: 16px 22px; } .bang .khung > div { flex: 1; } .bang .hoa { width: 48%; margin-block: 0 26px; align-self: center; }
@@ -150,11 +176,17 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 <body style="--mau:#ffa552">
 <div class="dau"><div class="khung">
   <a class="hieu" href="/"><svg viewBox="0 14 64 36" aria-hidden="true"><g fill="none" stroke="#17263a" stroke-width="4"><path d="M-6 47.38C-3.89 46.03 -1.78 44.2 0.33 42.04C2.44 39.89 4.56 37.42 6.67 34.86C8.78 32.29 10.89 29.64 13 27.14C15.11 24.64 17.22 22.3 19.33 20.33C21.44 18.35 23.56 16.75 25.67 15.66C27.78 14.57 29.89 14 32 14C34.11 14 36.22 14.57 38.33 15.66C40.44 16.75 42.56 18.35 44.67 20.33C46.78 22.3 48.89 24.64 51 27.14C53.11 29.64 55.22 32.29 57.33 34.86C59.44 37.42 61.56 39.89 63.67 42.04C65.78 44.2 67.89 46.03 70 47.38"/><path d="M-6 16.62C-3.89 17.97 -1.78 19.8 0.33 21.96C2.44 24.11 4.56 26.58 6.67 29.14C8.78 31.71 10.89 34.36 13 36.86C15.11 39.36 17.22 41.7 19.33 43.67C21.44 45.65 23.56 47.25 25.67 48.34C27.78 49.43 29.89 50 32 50C34.11 50 36.22 49.43 38.33 48.34C40.44 47.25 42.56 45.65 44.67 43.67C46.78 41.7 48.89 39.36 51 36.86C53.11 34.36 55.22 31.71 57.33 29.14C59.44 26.58 61.56 24.11 63.67 21.96C65.78 19.8 67.89 17.97 70 16.62"/></g><circle cx="32" cy="32" r="8" fill="#17263a"/></svg>Vật lí trực quan</a>
+  <button type="button" class="nut-tim" data-tim><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.8" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12.9 12.9L18 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span>Tìm<i> bài</i></span></button>
+  <a class="gv-dau" href="/giao-vien/">Giáo viên</a>
   <nav class="cac-lop" aria-label="Chọn lớp"><b aria-hidden="true">Lớp</b><span role="group" aria-label="Cấp 2"><a href="/lop-6/" aria-label="Lớp 6" style="--mau:#ff8370">6</a><a href="/lop-7/" aria-label="Lớp 7" style="--mau:#ffa552" aria-current="true">7</a><a href="/lop-8/" aria-label="Lớp 8" style="--mau:#ffc42e">8</a><a href="/lop-9/" aria-label="Lớp 9" style="--mau:#74d69f">9</a></span><span role="group" aria-label="Cấp 3"><a href="/lop-10/" aria-label="Lớp 10" style="--mau:#6cc8f3">10</a><a href="/lop-11/" aria-label="Lớp 11" style="--mau:#9db0ff">11</a><a href="/lop-12/" aria-label="Lớp 12" style="--mau:#cba4fb">12</a></span></nav>
 </div></div>
+<dialog class="tim" aria-label="Tìm bài"><form role="search"><label class="tim-o"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.8" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12.9 12.9L18 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><input type="search" placeholder="Ví dụ: ma sát" aria-label="Tìm thí nghiệm, video" autocomplete="off" enterkeyhint="search"></label><button type="button" class="dong">Đóng</button></form>
+  <div class="tim-loc" role="group" aria-label="Loại bài"><button type="button" data-loai="" aria-pressed="true">Tất cả</button><button type="button" data-loai="thi-nghiem" aria-pressed="false">Thí nghiệm</button><button type="button" data-loai="video" aria-pressed="false">Video</button></div>
+  <p class="tim-bao" role="status"></p><ul class="tim-kq"></ul><p class="tim-goi">Hay tìm: <button type="button">ma sát</button> <button type="button">áp suất</button> <button type="button">thấu kính</button> <button type="button">mạch điện</button> <button type="button">dao động</button> <button type="button">từ trường</button></p></dialog>
 <main class="khung xem gv">
   <header>
-    <p class="duong"><a href="/lop-7/">Lớp 7</a> <span aria-hidden="true">/</span> <a href="/lop-7/#am-thanh">Âm thanh</a></p>
+    <img class="qr" src="/qr/nhin-thay-am-thanh.svg" width="132" height="132" alt="Mã QR mở thí nghiệm Nhìn thấy âm thanh">
+    <p class="duong"><a href="/giao-vien/">Giáo viên</a> <span aria-hidden="true">/</span> <a href="/giao-vien/#lop-7">Lớp 7</a></p>
     <h1>Nhìn thấy âm thanh</h1>
     <p class="hoi">Hướng dẫn cho giáo viên, có đáp án.</p>
   </header>
@@ -174,9 +206,41 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 <ul><li>Tốc độ truyền âm lấy tròn 340 m/s (không khí khoảng 15 °C). Bước sóng vẽ đúng tỉ lệ theo thước; <b>độ dịch của hạt và độ rung của nguồn được phóng đại rất nhiều</b>, hình chiếu chậm 500 lần.</li><li>Hạt chấm là hình ảnh cho "lớp không khí nhỏ", không phải phân tử. Phân tử thật còn chuyển động nhiệt hỗn loạn.</li><li>Ống giữ biên độ không đổi theo khoảng cách và không có phản xạ. Âm thật lan ra mọi phía nên càng xa càng nhỏ.</li><li>Màn dao động kí vẽ li độ của nguồn (micro đặt sát nguồn), nên có ngay cả khi sóng chưa tới tai.</li><li>Âm thoa thật cũng tắt dần, chậm; ở đây coi như giữ nguyên trong lúc xem. Dây đàn gảy tắt dần (sau 4 s còn khoảng 37 %); hoạ âm lấy theo dây lí tưởng gảy tại 1/5 chiều dài và tắt cùng nhịp. Cột "Biên độ" trong bảng là biên độ ngay khi gảy. Ở bài lên dây, hai sóng giữ nguyên biên độ để dễ so.</li><li>Dây đàn trong bài lên dây: f = (1/2L)·√(T/μ), L = 0,65 m, μ = 1 g/m. Căng hơn thì cao hơn, ngắn hơn thì cao hơn.</li><li>Tai người nghe được khoảng 20–20 000 Hz. Tai nhạy khác nhau theo tần số, nên <b>hai âm cùng biên độ nhưng khác tần số có thể nghe to nhỏ khác nhau</b>. Loa điện thoại, loa máy tính thường phát rất yếu dưới khoảng 200 Hz.</li><li>"Nói vào micro" chỉ ước lượng tần số cơ bản (khoảng 70–1200 Hz), ồn thì có thể sai. Không ghi âm, không gửi đi đâu. Một số trình duyệt không cho dùng micro khi mở tệp trực tiếp; phần còn lại của bài không cần micro.</li></ul></article>
 </main>
 <footer class="cuoi"><div class="khung">
+  <p class="gop-y">Báo lỗi, góp ý: <a href="mailto:trolygiaovien.hotro@gmail.com?subject=G%C3%B3p%20%C3%BD%3A%20h%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20gi%C3%A1o%20vi%C3%AAn%20Nh%C3%ACn%20th%E1%BA%A5y%20%C3%A2m%20thanh">trolygiaovien.hotro@gmail.com</a> <button type="button" class="chep" data-chep="trolygiaovien.hotro@gmail.com">Chép địa chỉ</button></p>
+  <p>© Vật lí trực quan. Dùng tự do trong dạy học, xin ghi nguồn. Không bán lại, không đăng lại lên trang hay kênh khác.</p>
   <p>Mỗi thí nghiệm là một tệp duy nhất. Tải về máy là dùng được trong lớp không có mạng.</p>
   <p>Giọng đọc trong video do máy tạo bằng <a href="https://github.com/pnnbao97/VieNeu-TTS">VieNeu-TTS</a>. Hình ảnh dựng bằng Manim, p5.js và three.js. <a href="/giay-phep.txt">Giấy phép các thư viện</a></p>
 </div></footer>
-
+<script>// Ô tìm bài, dùng ở mọi trang. Gõ có dấu hay không dấu đều được; gõ có dấu mà khớp thì chỉ lấy bài khớp dấu ("tụ" không ra "từ").
+(() => {
+  const hop = document.querySelector('.tim'), o = hop.querySelector('input'), ds = hop.querySelector('.tim-kq'), bao = hop.querySelector('.tim-bao'), goiY = hop.querySelector('.tim-goi'), loc = [...hop.querySelectorAll('[data-loai]')];
+  const thuong = (s) => s.normalize('NFC').toLowerCase(), khong = (s) => thuong(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd'), an = (s) => s.replace(/[&<"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '"': '&quot;' })[c]);
+  let bai, loai = '';
+  const tu = (s) => s.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const nap = async () => { if (bai) return; const r = await fetch('/tim.json'); if (!r.ok) throw r.status; bai = (await r.json()).map((b) => ({ ...b, co: [b.ten, `${b.chuDe} ${b.tu} ${b.lop.map((l) => 'lớp ' + l).join(' ')}`, `${b.hoi} ${b.ta}`].map((x) => [tu(thuong(x)), tu(khong(x))]) })); };
+  // điểm: từ nằm ở tên bài đáng giá nhất, rồi tới chủ đề và từ khoá, cuối cùng là câu mô tả
+  const cham = (b, q, dau) => { let t = 0; for (const x of q) { const i = b.co.findIndex((c) => c[dau ? 0 : 1].some((w) => w === x || (x.length > 1 && w.startsWith(x)))); if (i < 0) return 0; t += [9, 4, 1][i]; } const lien = q.join(' '); b.co.forEach((c, i) => { if (q.length > 1 && (' ' + c[dau ? 0 : 1].join(' ') + ' ').includes(' ' + lien)) t += [20, 10, 3][i]; }); if (t && b.co[0][dau ? 0 : 1].join(' ').startsWith(lien)) t += 8; return t; };
+  const tim = (s) => { const xep = (q, dau) => bai.map((b) => [cham(b, q, dau), b]).filter(([d]) => d).sort((a, c) => c[0] - a[0]).map(([, b]) => b); const coDau = khong(s) !== thuong(s), kq = coDau ? xep(tu(thuong(s)), 1) : []; return kq.length ? kq : xep(tu(khong(s)), 0); };
+  const ve = () => {
+    const s = o.value.trim(), co = !!s || !!loai; goiY.hidden = co; ds.innerHTML = ''; bao.textContent = ''; if (!co || !bai) return;
+    const het = s ? tim(s) : bai, kq = het.filter((b) => !loai || b.loai === loai);
+    ds.innerHTML = kq.map((b) => `<li><a href="/${b.loai}/${b.ma}/"><img src="/anh/${b.ma}.jpg" width="1280" height="720" alt="" loading="lazy"><span><b>${an(b.ten)}</b><small>${b.loai === 'video' ? 'Video' : 'Thí nghiệm'}, lớp ${b.lop.join(', ')}</small></span></a></li>`).join('');
+    const ten = loai === 'video' ? 'video' : loai ? 'thí nghiệm' : 'bài';
+    bao.textContent = kq.length ? `${kq.length} ${ten}` : het.length ? `Không có ${ten} nào khớp. Bấm “Tất cả” để xem ${het.length} bài khớp.` : `Không có bài nào khớp “${s}”. Em thử một từ ngắn hơn, ví dụ “lực” hay “điện”.`;
+  };
+  const mo = async () => { hop.showModal(); o.focus(); o.select(); try { await nap(); ve(); } catch { bao.textContent = 'Chưa tải được danh sách bài. Kiểm tra mạng rồi mở lại ô này.'; } };
+  document.querySelectorAll('[data-tim]').forEach((n) => n.addEventListener('click', mo));
+  addEventListener('keydown', (e) => { if (e.key === '/' && !hop.open && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) { e.preventDefault(); mo(); } });
+  o.addEventListener('input', ve); hop.querySelector('form').addEventListener('submit', (e) => { e.preventDefault(); ds.querySelector('a')?.click(); });
+  loc.forEach((n) => n.addEventListener('click', () => { loai = n.dataset.loai; loc.forEach((x) => x.setAttribute('aria-pressed', x === n)); ve(); }));
+  goiY.addEventListener('click', (e) => { const n = e.target.closest('button'); if (n) { o.value = n.textContent; ve(); o.focus(); } });
+  hop.addEventListener('click', (e) => { if (e.target === hop || e.target.closest('.dong')) hop.close(); });
+})();
+// Chép địa chỉ góp ý: máy ở trường thường không có ứng dụng thư.
+document.querySelectorAll('[data-chep]').forEach((n) => n.addEventListener('click', async () => {
+  let duoc = false; try { await navigator.clipboard.writeText(n.dataset.chep); duoc = true; } catch { const t = document.createElement('textarea'); t.value = n.dataset.chep; t.style.cssText = 'position:fixed;opacity:0'; document.body.append(t); t.select(); try { duoc = document.execCommand('copy'); } catch { /* máy chặn thì thôi */ } t.remove(); }
+  const cu = n.dataset.cu ??= n.textContent; n.textContent = duoc ? 'Đã chép' : 'Không chép được'; clearTimeout(n.hen); n.hen = setTimeout(() => { n.textContent = cu; }, 2500);
+}));
+</script>
 </body>
 </html>

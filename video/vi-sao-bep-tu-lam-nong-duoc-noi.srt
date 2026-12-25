@@ -1,0 +1,164 @@
+1
+00:00:00,000 --> 00:00:03,659
+Đặt nồi nước lên bếp từ, vài phút sau nước sôi sùng sục.
+
+2
+00:00:04,668 --> 00:00:07,538
+Nhưng khác với bếp ga, ở đây không có lửa.
+
+3
+00:00:07,918 --> 00:00:09,998
+Mặt bếp cũng không đỏ lên như bếp điện.
+
+4
+00:00:10,800 --> 00:00:14,870
+Lạ hơn nữa, bật bếp mà không có nồi, thì mặt bếp vẫn nguội.
+
+5
+00:00:15,894 --> 00:00:17,253
+Vậy nhiệt từ đâu ra?
+
+6
+00:00:20,516 --> 00:00:22,336
+Ta nhìn xuống dưới mặt kính.
+
+7
+00:00:23,112 --> 00:00:26,362
+Ở đó có một cuộn dây đồng, quấn phẳng thành nhiều vòng.
+
+8
+00:00:26,774 --> 00:00:30,104
+Khi bật bếp, dòng điện xoay chiều chạy trong cuộn dây.
+
+9
+00:00:30,916 --> 00:00:35,336
+Dòng điện ấy sinh ra từ trường xuyên qua mặt kính, lên tới đáy nồi.
+
+10
+00:00:36,256 --> 00:00:39,486
+Dòng điện đổi chiều, thì từ trường cũng đổi chiều theo.
+
+11
+00:00:39,882 --> 00:00:41,882
+Mỗi giây, hơn 40 000 lần.
+
+12
+00:00:43,083 --> 00:00:46,943
+Đáy nồi bằng kim loại, nằm ngay trong từ trường đang thay đổi.
+
+13
+00:00:47,831 --> 00:00:50,821
+Khi đó, từ thông qua đáy nồi biến thiên rất nhanh.
+
+14
+00:00:51,217 --> 00:00:55,607
+Theo định luật cảm ứng điện từ, trong đáy nồi xuất hiện dòng điện cảm ứng.
+
+15
+00:00:56,416 --> 00:00:58,286
+Dòng điện này không cần dây dẫn.
+
+16
+00:00:58,568 --> 00:01:01,988
+Nó chạy thành những vòng khép kín, ngay trong khối kim loại.
+
+17
+00:01:02,860 --> 00:01:05,090
+Người ta gọi đó là dòng điện Foucault.
+
+18
+00:01:05,900 --> 00:01:09,560
+Kim loại có điện trở, nên dòng điện chạy qua thì toả nhiệt.
+
+19
+00:01:10,568 --> 00:01:14,318
+Vậy là chính đáy nồi tự nóng lên, rồi truyền nhiệt cho nước.
+
+20
+00:01:15,533 --> 00:01:18,063
+Vì sao mặt kính không nóng theo cách ấy?
+
+21
+00:01:19,203 --> 00:01:20,833
+Vì kính là chất cách điện.
+
+22
+00:01:21,149 --> 00:01:24,549
+Từ trường đi qua, nhưng trong kính không có dòng điện nào.
+
+23
+00:01:25,350 --> 00:01:29,900
+Sau khi nấu, mặt kính vẫn nóng, nhưng đó là do đáy nồi truyền nhiệt sang.
+
+24
+00:01:30,836 --> 00:01:32,676
+Em nhớ đừng chạm tay vào ngay.
+
+25
+00:01:33,483 --> 00:01:34,513
+Bếp ga thì khác.
+
+26
+00:01:34,797 --> 00:01:38,697
+Ngọn lửa làm nóng cả không khí xung quanh, nên một phần nhiệt bay mất.
+
+27
+00:01:39,737 --> 00:01:44,027
+Còn ở đây, nhiệt sinh ra ngay trong nồi, nên hao phí ít hơn nhiều.
+
+28
+00:01:45,283 --> 00:01:47,443
+Nhưng không phải nồi nào cũng dùng được.
+
+29
+00:01:48,251 --> 00:01:50,911
+Nồi sắt, nồi gang thì nóng rất nhanh.
+
+30
+00:01:51,379 --> 00:01:54,409
+Còn nồi nhôm, nồi đồng thông thường thì bếp không nhận.
+
+31
+00:01:55,216 --> 00:01:58,466
+Sắt nhiễm từ rất mạnh, lại dẫn điện kém hơn nhôm.
+
+32
+00:01:59,322 --> 00:02:04,782
+Trong sắt, dòng điện bị dồn vào một lớp mỏng chưa tới 0,1 mm ở sát đáy nồi.
+
+33
+00:02:05,322 --> 00:02:09,192
+Lớp càng mỏng, điện trở càng lớn, nên toả nhiệt rất mạnh.
+
+34
+00:02:10,000 --> 00:02:13,770
+Muốn biết nồi có dùng được không, em chỉ cần một viên nam châm.
+
+35
+00:02:14,674 --> 00:02:17,974
+Nam châm hút chặt vào đáy nồi, thì nồi ấy dùng được.
+
+36
+00:02:19,233 --> 00:02:21,963
+Dòng điện Foucault không phải lúc nào cũng có ích.
+
+37
+00:02:22,819 --> 00:02:26,899
+Trong máy biến áp, nó làm lõi sắt nóng lên và hao phí điện năng.
+
+38
+00:02:27,359 --> 00:02:31,222
+Em có biết vì sao lõi sắt ở đó lại được ghép từ nhiều lá thép mỏng,
+
+39
+00:02:31,222 --> 00:02:33,019
+sơn cách điện với nhau không?
+
+40
+00:02:34,083 --> 00:02:36,013
+Bếp từ không đốt nóng cái nồi.
+
+41
+00:02:36,755 --> 00:02:41,785
+Nó tạo ra một từ trường luôn thay đổi, và để cái nồi tự làm nóng chính mình.
+
