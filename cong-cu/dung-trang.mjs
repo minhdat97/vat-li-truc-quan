@@ -123,7 +123,7 @@ for (const l of LOP) {
   <div><h1>Lớp <b>${l.lop}</b></h1><p>${l.mon}. ${dem(l.bai)}.</p></div>
   ${hoaTiet(l.lop)}
 </div></header>
-${co.length ? `<nav class="muc-luc" aria-label="Chủ đề lớp ${l.lop}"><ul class="khung">${co.map((d) => `<li><a href="#${d.ma}">${d.ten} <span aria-label="${d.bai.length} bài">${d.bai.length}</span></a></li>`).join('')}</ul></nav>` : ''}
+${co.length ? `<nav class="muc-luc" aria-label="Chủ đề lớp ${l.lop}"><ul class="khung">${co.map((d) => `<li><a href="#${d.ma}">${d.ten}</a></li>`).join('')}</ul></nav>` : ''}
 <main class="khung cac-muc">${co.map((d, i) => `
   <section class="muc" id="${d.ma}"><h2>${d.ten}</h2><ul class="luoi ${cot(d.bai.length)}">${d.bai.map((b, k) => the(b, l.lop, !i && k < 2)).join('\n')}</ul></section>`).join('')}
   ${chua.length ? `<section class="muc sap"><h2>Chưa có bài</h2><ul>${chua.map((d) => `<li>${d.ten}</li>`).join('')}</ul></section>` : ''}
