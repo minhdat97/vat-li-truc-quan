@@ -39,9 +39,9 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .dau a { color: var(--muc); text-decoration: none; }
 .hieu { display: flex; align-items: center; gap: 11px; font-weight: 600; font-size: 19px; white-space: nowrap; }
 .hieu svg { width: 46px; height: 30px; }
-.cac-lop { display: flex; gap: 4px 22px; }
-.cac-lop > span { display: flex; align-items: center; gap: 2px; } .cac-lop b { font-weight: 400; margin-right: 6px; }
-.cac-lop a { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; font-weight: 600; font-variant-numeric: tabular-nums; }
+.cac-lop { display: flex; align-items: center; gap: 18px; }
+.cac-lop > span { display: flex; gap: 6px; } .cac-lop b { font-weight: 400; margin-right: -6px; }
+.cac-lop a { position: relative; display: grid; place-items: center; background: rgb(255 255 255 / .55); width: 42px; height: 42px; border-radius: 50%; font-weight: 600; font-variant-numeric: tabular-nums; }
 .cac-lop a:hover { box-shadow: inset 0 0 0 2px var(--muc); } .cac-lop a[aria-current] { background: var(--muc); color: var(--mau); }
 .cuoi a:hover { text-decoration: underline; }
 
@@ -138,7 +138,8 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
   .cap > ol { gap: 12px; } .hang { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; padding: 18px 20px 16px; } .hang h3 { margin: 0; grid-column: 1; grid-row: 1; } .hang h3 + p { grid-column: 1; }
   .hang .hoa { grid-column: 2; grid-row: 1 / 3; width: 190px; max-width: 100%; margin: -10px -12px -8px auto; } .hang > ul { grid-column: 1 / -1; }
   .dau .khung { flex-wrap: wrap; padding-block: 12px; gap: 6px 24px; } .hieu { font-size: 17px; gap: 8px; } .hieu svg { width: 38px; height: 25px; }
-  .cac-lop { width: 100%; justify-content: space-between; gap: 0; } .cac-lop span + span b { display: none; } .cac-lop a { width: clamp(34px, 11vw, 44px); height: 44px; }
+  .cac-lop { width: 100%; gap: clamp(9px, 3vw, 18px); } .cac-lop > span { gap: clamp(3px, 1.2vw, 8px); } .cac-lop b { margin-right: -3px; }
+  .cac-lop a { width: clamp(28px, 9.4vw, 44px); height: auto; aspect-ratio: 1; } .cac-lop a::after { content: ""; position: absolute; inset: -5px -1px; }
   .bang .khung { gap: 0 8px; } .bang p { font-size: 1rem; margin-block: 16px 22px; } .bang .khung > div { flex: 1; } .bang .hoa { width: 48%; margin-block: 0 26px; align-self: center; }
   .cung ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 18px; }
 }
@@ -148,7 +149,7 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 <body style="--mau:#cba4fb">
 <div class="dau"><div class="khung">
   <a class="hieu" href="/"><svg viewBox="0 14 64 36" aria-hidden="true"><g fill="none" stroke="#17263a" stroke-width="4"><path d="M-6 47.38C-3.89 46.03 -1.78 44.2 0.33 42.04C2.44 39.89 4.56 37.42 6.67 34.86C8.78 32.29 10.89 29.64 13 27.14C15.11 24.64 17.22 22.3 19.33 20.33C21.44 18.35 23.56 16.75 25.67 15.66C27.78 14.57 29.89 14 32 14C34.11 14 36.22 14.57 38.33 15.66C40.44 16.75 42.56 18.35 44.67 20.33C46.78 22.3 48.89 24.64 51 27.14C53.11 29.64 55.22 32.29 57.33 34.86C59.44 37.42 61.56 39.89 63.67 42.04C65.78 44.2 67.89 46.03 70 47.38"/><path d="M-6 16.62C-3.89 17.97 -1.78 19.8 0.33 21.96C2.44 24.11 4.56 26.58 6.67 29.14C8.78 31.71 10.89 34.36 13 36.86C15.11 39.36 17.22 41.7 19.33 43.67C21.44 45.65 23.56 47.25 25.67 48.34C27.78 49.43 29.89 50 32 50C34.11 50 36.22 49.43 38.33 48.34C40.44 47.25 42.56 45.65 44.67 43.67C46.78 41.7 48.89 39.36 51 36.86C53.11 34.36 55.22 31.71 57.33 29.14C59.44 26.58 61.56 24.11 63.67 21.96C65.78 19.8 67.89 17.97 70 16.62"/></g><circle cx="32" cy="32" r="8" fill="#17263a"/></svg>Vật lí trực quan</a>
-  <nav class="cac-lop" aria-label="Chọn lớp"><span role="group" aria-label="Cấp 2"><b aria-hidden="true">Lớp</b><a href="/lop-6/" aria-label="Lớp 6" style="--mau:#ff8370">6</a><a href="/lop-7/" aria-label="Lớp 7" style="--mau:#ffa552">7</a><a href="/lop-8/" aria-label="Lớp 8" style="--mau:#ffc42e">8</a><a href="/lop-9/" aria-label="Lớp 9" style="--mau:#74d69f">9</a></span><span role="group" aria-label="Cấp 3"><b aria-hidden="true">Lớp</b><a href="/lop-10/" aria-label="Lớp 10" style="--mau:#6cc8f3">10</a><a href="/lop-11/" aria-label="Lớp 11" style="--mau:#9db0ff">11</a><a href="/lop-12/" aria-label="Lớp 12" style="--mau:#cba4fb" aria-current="true">12</a></span></nav>
+  <nav class="cac-lop" aria-label="Chọn lớp"><b aria-hidden="true">Lớp</b><span role="group" aria-label="Cấp 2"><a href="/lop-6/" aria-label="Lớp 6" style="--mau:#ff8370">6</a><a href="/lop-7/" aria-label="Lớp 7" style="--mau:#ffa552">7</a><a href="/lop-8/" aria-label="Lớp 8" style="--mau:#ffc42e">8</a><a href="/lop-9/" aria-label="Lớp 9" style="--mau:#74d69f">9</a></span><span role="group" aria-label="Cấp 3"><a href="/lop-10/" aria-label="Lớp 10" style="--mau:#6cc8f3">10</a><a href="/lop-11/" aria-label="Lớp 11" style="--mau:#9db0ff">11</a><a href="/lop-12/" aria-label="Lớp 12" style="--mau:#cba4fb" aria-current="true">12</a></span></nav>
 </div></div>
 <header class="bang"><div class="khung">
   <div><h1>Lớp <b>12</b></h1><p>Môn Vật lí. 6 thí nghiệm, 5 video.</p></div>

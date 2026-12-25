@@ -19,9 +19,9 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .dau a { color: var(--muc); text-decoration: none; }
 .hieu { display: flex; align-items: center; gap: 11px; font-weight: 600; font-size: 19px; white-space: nowrap; }
 .hieu svg { width: 46px; height: 30px; }
-.cac-lop { display: flex; gap: 4px 22px; }
-.cac-lop > span { display: flex; align-items: center; gap: 2px; } .cac-lop b { font-weight: 400; margin-right: 6px; }
-.cac-lop a { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; font-weight: 600; font-variant-numeric: tabular-nums; }
+.cac-lop { display: flex; align-items: center; gap: 18px; }
+.cac-lop > span { display: flex; gap: 6px; } .cac-lop b { font-weight: 400; margin-right: -6px; }
+.cac-lop a { position: relative; display: grid; place-items: center; background: rgb(255 255 255 / .55); width: 42px; height: 42px; border-radius: 50%; font-weight: 600; font-variant-numeric: tabular-nums; }
 .cac-lop a:hover { box-shadow: inset 0 0 0 2px var(--muc); } .cac-lop a[aria-current] { background: var(--muc); color: var(--mau); }
 .cuoi a:hover { text-decoration: underline; }
 
@@ -118,7 +118,8 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
   .cap > ol { gap: 12px; } .hang { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; padding: 18px 20px 16px; } .hang h3 { margin: 0; grid-column: 1; grid-row: 1; } .hang h3 + p { grid-column: 1; }
   .hang .hoa { grid-column: 2; grid-row: 1 / 3; width: 190px; max-width: 100%; margin: -10px -12px -8px auto; } .hang > ul { grid-column: 1 / -1; }
   .dau .khung { flex-wrap: wrap; padding-block: 12px; gap: 6px 24px; } .hieu { font-size: 17px; gap: 8px; } .hieu svg { width: 38px; height: 25px; }
-  .cac-lop { width: 100%; justify-content: space-between; gap: 0; } .cac-lop span + span b { display: none; } .cac-lop a { width: clamp(34px, 11vw, 44px); height: 44px; }
+  .cac-lop { width: 100%; gap: clamp(9px, 3vw, 18px); } .cac-lop > span { gap: clamp(3px, 1.2vw, 8px); } .cac-lop b { margin-right: -3px; }
+  .cac-lop a { width: clamp(28px, 9.4vw, 44px); height: auto; aspect-ratio: 1; } .cac-lop a::after { content: ""; position: absolute; inset: -5px -1px; }
   .bang .khung { gap: 0 8px; } .bang p { font-size: 1rem; margin-block: 16px 22px; } .bang .khung > div { flex: 1; } .bang .hoa { width: 48%; margin-block: 0 26px; align-self: center; }
   .cung ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 18px; }
 }

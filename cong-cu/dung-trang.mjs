@@ -28,7 +28,7 @@ const dauTrang = ({ ten, moTa, duong, anh = '/anh/chia-se.png', them = '', lop }
 <meta property="og:url" content="${TRANG.goc}${duong}">
 <meta property="og:image" content="${TRANG.goc}${anh}">
 <meta name="twitter:card" content="summary_large_image">${them}`;
-const chonLop = (dang) => `<nav class="cac-lop" aria-label="Chọn lớp">${CAP.map((c) => `<span role="group" aria-label="${c.ten}"><b aria-hidden="true">Lớp</b>${c.lop.map(({ lop }) => `<a href="/lop-${lop}/" aria-label="Lớp ${lop}" style="--mau:${MAU[lop]}"${lop === dang ? ' aria-current="true"' : ''}>${lop}</a>`).join('')}</span>`).join('')}</nav>`;
+const chonLop = (dang) => `<nav class="cac-lop" aria-label="Chọn lớp"><b aria-hidden="true">Lớp</b>${CAP.map((c) => `<span role="group" aria-label="${c.ten}">${c.lop.map(({ lop }) => `<a href="/lop-${lop}/" aria-label="Lớp ${lop}" style="--mau:${MAU[lop]}"${lop === dang ? ' aria-current="true"' : ''}>${lop}</a>`).join('')}</span>`).join('')}</nav>`;
 const khung = (o, than, js = '') => `<!doctype html>
 <html lang="vi">
 <head>
