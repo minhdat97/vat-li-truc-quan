@@ -126,6 +126,7 @@ td, th { padding: 5px 8px 5px 0; border-bottom: 1px solid var(--ke); }
 .dau-do-thi { display: flex; align-items: center; gap: 10px 14px; flex-wrap: wrap; }
 #phan-man { justify-items: stretch !important; }
 #man { height: 232px; width: 100%; }
+body[data-the=kham-pha] #man { height: 156px; }
 #man canvas { display: block; border-radius: 6px; }
 .hang-i { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; min-height: 40px; font-size: 18px; font-variant-numeric: tabular-nums; }
 #ghi { font-size: 16px; flex: none; margin-left: auto; }
@@ -169,6 +170,45 @@ td, th { padding: 5px 8px 5px 0; border-bottom: 1px solid var(--ke); }
   .nut-chinh { grid-template-columns: auto minmax(60px, 1fr) 72px; }
   aside { padding: 16px 14px 28px; }
 }
+
+/* Phần kết luận của bài nằm ngoài khung dẫn: chỉ hiện ở chặng 3 của phần Đo */
+body:not([data-the=do]) #ket-luan, body:not([data-chang="2"]) #ket-luan { display: none; }
+/* Khám phá: khung dẫn đứng trên cùng */
+body[data-the=kham-pha] #phan-man { order: 1; }
+body[data-the=kham-pha] aside > .phan[data-phan=kham-pha]:not(:has(.the-buoc)) { order: 2; }
+/* Khám phá: bỏ hai tiêu đề cho vừa một màn 1366 × 768 (hình và tên từng dòng đã đủ rõ) */
+body[data-the=kham-pha] aside .phan[data-phan~=kham-pha] > h2 { display: none; }
+/* Đo: thẻ dẫn đứng đầu cột như mọi bài khác */
+body[data-the=do] aside > .phan:has(.the-buoc) { order: -1; }
+/* Đi cùng de-dung.js */
+.an-han, body[data-the=do] .k-an-do { display: none !important; }
+header { align-items: center; } header h1, header nav { align-self: end; }
+.nut-nho { margin-left: auto; margin-bottom: 4px; font-weight: 600; }
+.the-buoc { justify-self: stretch; display: grid; gap: 12px; padding: 16px 18px; border-radius: 10px; background: #eef4fd; }
+.the-buoc p { margin: 0; } .k-viec { font-size: 18px; line-height: 1.45; } .k-dem { color: var(--muc-nhat); font-size: 15px; }
+.k-giai { padding-left: 12px; border-left: 3px solid var(--xanh); }
+.k-hang { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.k-vach, .k-chang, .k-ket { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; }
+.k-vach button { width: 40px; min-height: 40px; padding: 0; border-radius: 50%; font-weight: 600; }
+.k-vach [aria-current], .k-chang [aria-current] { background: var(--muc); border-color: var(--muc); color: #fff; }
+.k-chang { justify-self: stretch; } .k-chang li { flex: 1; } .k-chang button { width: 100%; padding: 6px 4px; white-space: nowrap; }
+.k-lua { display: grid; gap: 8px; } .k-lua button { text-align: left; min-height: 46px; } .k-lua [aria-pressed=true] { border-color: var(--xanh); box-shadow: inset 0 0 0 1px var(--xanh); font-weight: 600; }
+.k-ket { display: grid; gap: 14px; } .k-ket .k-chua { color: var(--muc-nhat); } .k-ket .k-co { padding-left: 12px; border-left: 3px solid var(--dung); }
+.k-ket li > p:first-child { font-weight: 600; }
+.nho-trong { border-top: 1px solid var(--ke); padding-top: 12px; }
+.hop-nho { max-width: 560px; border: 0; border-radius: 12px; padding: 22px 26px; color: inherit; } .hop-nho::backdrop { background: rgba(15, 25, 40, .55); }
+.hop-nho ul, .nho-trong ul { margin: 10px 0 16px; padding-left: 20px; display: grid; gap: 8px; } .hop-nho li { font-size: 18px; line-height: 1.5; }
+summary { cursor: pointer; min-height: 40px; display: inline-flex; align-items: center; color: var(--xanh); font-weight: 600; }
+.du-so { justify-self: stretch; } .du-so > :not(summary) { margin-bottom: 10px; } .k-them { grid-column: 1 / -1; } .dong-them { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; } .dong-them input[type=range] { width: 180px; } .dong-them output { min-width: 64px; font-weight: 600; }
+button.dang-chi { position: relative; z-index: 4; }
+.dang-chi { outline: 4px solid #f0a530 !important; outline-offset: 4px; border-radius: 8px; animation: nhay .8s 3; }
+@keyframes nhay { 50% { outline-offset: 10px; outline-color: rgba(240, 165, 48, .35); } }
+@media (prefers-reduced-motion: reduce) { .dang-chi { animation: none; } }
+.k-lien { white-space: nowrap; }
+@media (max-width: 900px) { .ban .phan { padding: 12px 12px 0; } }
+@media (max-width: 700px) { header h1 { flex: 1; } .nut-nho { order: 1; margin: 0; min-height: 36px; padding: 4px 10px; } header nav { order: 2; flex-basis: 100%; } }
+/* đầu trang cao 56 px: trang không dư ra vài px phải cuộn */
+main { min-height: calc(100vh - 60px); }
 </style>
 </head>
 <body data-the="kham-pha">
@@ -254,8 +294,9 @@ td, th { padding: 5px 8px 5px 0; border-bottom: 1px solid var(--ke); }
         <tbody id="bang-du-doan"></tbody>
       </table>
       <p id="nhac-du-doan" class="chu">Chọn đủ bốn dự đoán để bắt đầu đo. <button class="link" id="bo-qua">Bỏ qua dự đoán</button></p>
-      <div id="ket-luan" hidden></div>
     </div>
+
+    <div id="ket-luan" hidden></div>
 
     <!-- THỬ THÁCH -->
     <div class="phan" data-phan="thu-thach" id="phan-de">
@@ -297,8 +338,8 @@ td, th { padding: 5px 8px 5px 0; border-bottom: 1px solid var(--ke); }
           <tbody id="bang-so"></tbody>
         </table>
       </div>
+      <h2>Đồ thị</h2>
       <div class="dau-do-thi">
-        <h2>Đồ thị</h2>
         <label><span class="an">Loại đồ thị</span><select id="truc-x">
           <option value="d" selected>d′ theo d</option><option value="1/d">1/d′ theo 1/d</option>
           <option value="f">d′ theo f</option><option value="h">d′ theo h</option></select></label>
@@ -548,7 +589,7 @@ td, th { padding: 5px 8px 5px 0; border-bottom: 1px solid var(--ke); }
       p.drawingContext.setLineDash([]); p.noStroke(); p.fill(20, 23, 34, 205); p.rect(x0, y - 11, w, 22, 4); chu(s, x, y, mau, co, canh, true);
     };
     p.draw = () => {
-      if (!xong || h.H < 200) return;
+      if (!xong || h.H < 200 || h.W < 200) return;
       const { W, H, rong, yR, yO, Kx, Ky } = h, ctx = p.drawingContext, tb = thietBi(), { d, s, f, che } = tb, hv = tn.dat.h, A = V.anh(d, f);
       ctx.setLineDash([]); p.background(MAU.toi);
       // ánh nến hắt ra
@@ -646,13 +687,13 @@ td, th { padding: 5px 8px 5px 0; border-bottom: 1px solid var(--ke); }
   // ---- Hình trên màn ------------------------------------------------------------
   let veMan = () => {};
   new window.p5((p) => {
-    const khung = $('man'), { net, chu } = buTru(p), CAO = 232, lop = document.createElement('canvas');
-    let xong = false;
+    const khung = $('man'), { net, chu } = buTru(p), lop = document.createElement('canvas');
+    let xong = false, CAO = khung.clientHeight || 232;
     p.setup = () => {
       p.createCanvas(khung.clientWidth || 400, CAO);
       p.canvas.setAttribute('role', 'img'); p.canvas.setAttribute('aria-label', 'Hình của ngọn nến hiện trên màn');
       p.noLoop(); xong = true; veMan = () => p.redraw();
-      new ResizeObserver(() => { if (khung.clientWidth && khung.clientWidth !== p.width) p.resizeCanvas(khung.clientWidth, CAO); p.redraw(); }).observe(khung);
+      new ResizeObserver(() => { if (khung.clientWidth && (khung.clientWidth !== p.width || khung.clientHeight !== CAO)) { CAO = khung.clientHeight; p.resizeCanvas(khung.clientWidth, CAO); } p.redraw(); }).observe(khung);
     };
     p.draw = () => {
       if (!xong) return;
@@ -756,7 +797,7 @@ td, th { padding: 5px 8px 5px 0; border-bottom: 1px solid var(--ke); }
   }
   function moDo(mo) { tn.daDuDoan = tn.daDuDoan || mo; $('nhac-du-doan').hidden = tn.daDuDoan; veKhoa();
     // Màn hẹp: đoán xong thì đưa hình trên màn và ô đọc số lên sát thanh trượt
-    if (mo && !document.body.classList.contains('da-doan')) { document.body.classList.add('da-doan'); if (innerWidth <= 900) $('phan-man').scrollIntoView({ block: 'center' }); }
+    if (mo && !document.body.classList.contains('da-doan')) { document.body.classList.add('da-doan'); if (!window.DAN && innerWidth <= 900) $('phan-man').scrollIntoView({ block: 'center' }); }
   }
   function veKhoa() {
     const khoa = tn.the === 'do' && !tn.daDuDoan;
@@ -968,6 +1009,169 @@ td, th { padding: 5px 8px 5px 0; border-bottom: 1px solid var(--ke); }
   dongBo();
 
   window.__tn = { tn, h, X, dangNet, fThat }; // cho bài kiểm tự động đọc trạng thái
+})();
+</script>
+<script>// Lời dẫn của bài (dùng với dung-chung/de-dung.js)
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const chiDo = (doi) => () => {
+    const { tn, dangNet } = window.__tn, d = tn.dat, che = +$('#che').checked;
+    if (tn.ds.some((x) => x.d === d.d && x.f === d.f && x.h === d.h && x.che === che)) return doi;
+    return dangNet() ? '#ghi' : '#s';
+  };
+  window.DAN = {
+    buoc: [
+      { lam: 'Kéo thanh <b>Thấu kính – màn</b> tới khi ngọn nến trên màn rõ nét. Ảnh cùng chiều hay ngược chiều vật?', chi: '#s',
+        giai: 'Ngược chiều và nhỏ hơn vật, rõ nhất khi màn cách thấu kính 20 cm. Ở đó các tia đi ra từ một điểm B gặp lại nhau tại một điểm B′.' },
+      { lam: 'Đánh dấu <b>Cả chùm sáng từ B</b>, rồi kéo màn ra 26 cm. Vì sao ảnh nhoè?', chi: '.chon:has(#chum)',
+        giai: 'Chùm sáng từ B chỉ chụm thành một điểm tại B′. Màn ở chỗ khác thì mỗi điểm của nến thành một vệt, các vệt chồng lên nhau.' },
+      { lam: 'Kéo <b>Vật – thấu kính</b> còn 8 cm, nhỏ hơn tiêu cự 12 cm. Dịch màn: còn hứng được ảnh không?', chi: '#d',
+        giai: 'Không. Các tia ló toả ra, chỉ đường kéo dài ngược lại mới gặp nhau. Đó là ảnh ảo: cùng chiều, cao 9 cm, lớn hơn vật.' },
+    ],
+    nho: [
+      'Vật ngoài tiêu cự (d > f): <b>ảnh thật</b>, ngược chiều, hứng được trên màn.',
+      'Vật trong tiêu cự (d < f): <b>ảnh ảo</b>, cùng chiều, lớn hơn vật, không hứng được.',
+      'Ảnh thật lại gần thấu kính khi vật ra xa. Vị trí ảnh phụ thuộc d và f, không phụ thuộc chiều cao vật.',
+      'Che nửa thấu kính thì ảnh <b>vẫn đủ</b>, chỉ tối đi.',
+    ],
+    soChinh: ['#s-dp', '#s-loai', '#s-hp'],
+    hoi: ['d′ là khoảng cách từ thấu kính tới ảnh rõ nét. Đưa vật ra xa thấu kính thì d′', 'Tăng tiêu cự f thì d′', 'Tăng chiều cao h của vật thì d′', 'Che nửa thấu kính thì d′'],
+    viec: [
+      { lam: 'Đặt <b>Vật – thấu kính</b> 30 cm, kéo màn cho ảnh rõ nét, <b>Ghi vào bảng</b>. Đổi còn 20 cm, bắt nét, ghi nữa.', chi: () => (window.__tn.tn.dat.d <= window.__tn.tn.dat.f ? '#d' : chiDo('#d')()) },
+      { lam: 'Giữ như lần ghi cuối, chỉ đổi <b>Tiêu cự f</b> thành 9 cm. Bắt nét rồi ghi.', chi: chiDo('#f') },
+      { lam: 'Giữ như lần ghi cuối, chỉ đổi <b>Chiều cao vật</b> thành 2 cm. Bắt nét rồi ghi.', chi: chiDo('#h') },
+      { lam: 'Giữ như lần ghi cuối, chỉ đánh dấu (hoặc bỏ dấu) <b>Che nửa thấu kính</b>. Xem ảnh còn nét không rồi ghi.', chi: chiDo('.chon:has(#che)') },
+    ],
+    gon: ['Đồ thị'],
+  };
+})();
+</script>
+<script>// Dẫn từng bước, dùng chung cho mọi bài. Mỗi bài khai báo window.DAN trong dan.js; nạp sau tệp mã của bài.
+// Khám phá: ba bước có chỉ tay và lời giải thích. Đo: Dự đoán (từng câu) → Đo (việc tiếp theo) → Kết luận.
+// Cách khai báo dan.js: xem dung-chung/DE-DUNG.md
+(() => {
+  const D = window.DAN; if (!D) return;
+  const $ = (s, o = document) => o.querySelector(s), $$ = (s, o = document) => [...o.querySelectorAll(s)];
+  const tao = (the, lop, html = '') => { const e = document.createElement(the); e.className = lop; e.innerHTML = html; if (the === 'button') e.type = 'button'; return e; };
+  // số và đơn vị không bị xuống dòng tách nhau
+  const DV = '(?:%|°C?|Ω|lít|[kKMcmµnp]?(?:J|W|A|V|N|Pa|T|C|Hz|F|m|g|s|L|l)[²³]?(?:\\/[a-zA-Z]+[²³]?)?|K|u|eV|ngày|lần|vòng|ô)';
+  const dinh = (h) => h.replace(new RegExp(`(\\d) (?=${DV}(?![\\wÀ-ỹ]))`, 'g'), '$1\u00a0').replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0');
+  const lay = (x) => dinh(typeof x === 'function' ? x() : x);
+  const nut = (html) => html.replace(/<b>/g, '<b class="k-lien">');
+  const nho = () => `<h2>Cần nhớ</h2><ul>${D.nho.map((x) => `<li>${nut(lay(x))}</li>`).join('')}</ul>`;
+  // bài có nhiều cảnh: D.che là tên thuộc tính data-… trên <body>; buoc, viec, soan theo từng cảnh
+  const che = () => document.body.dataset[D.che] || '', theo = (x) => (Array.isArray(x) ? x : x[che()] || Object.values(x)[0]);   // cảnh không khai báo (thường là cảnh của Thử thách) thì lấy cảnh đầu
+  const thay = (e, html) => { if (e.cu !== html) { e.cu = html; e.innerHTML = html; } };   // chỉ vẽ lại khi có đổi, để không mất cú bấm
+
+  // ---- Chỉ tay vào nút cần bấm
+  let tat = 0;
+  const thoiChi = () => { clearTimeout(tat); $$('.dang-chi').forEach((e) => e.classList.remove('dang-chi')); };
+  function chi(s) {
+    thoiChi();
+    let e = $$(typeof s === 'function' ? s() : s).find((x) => x.offsetParent || x.closest('details')); if (!e) return;
+    if (e.type === 'checkbox' || e.type === 'radio') e = e.closest('label') || $('label[for="' + e.id + '"]') || e;   // khung ôm cả chữ của ô đánh dấu
+    for (let k = e.closest('details'); k; k = k.parentElement.closest('details')) k.open = true;
+    e.classList.add('dang-chi'); e.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); tat = setTimeout(thoiChi, 4000);
+  }
+
+  // ---- Cần nhớ: mở được từ mọi phần
+  const hop = tao('dialog', 'hop-nho', nho() + '<button class="chinh">Đóng</button>'), nutNho = tao('button', 'nut-nho', 'Cần nhớ');
+  document.body.append(hop); $('header').append(nutNho);
+  nutNho.onclick = () => hop.showModal(); hop.onclick = (e) => { if (e.target === hop || e.target.closest('button')) hop.close(); };
+
+  // ---- Bớt nút: những nút ít dùng gom vào "Thêm tuỳ chọn"
+  if (D.phu) {
+    const k = tao('details', 'k-them'); k.append(tao('summary', '', 'Thêm tuỳ chọn'), ...D.phu.map((nhom) => { const o = tao('div', 'dong-them'); o.append(...nhom.map((s) => $(s))); return o; }));
+    $(D.phuVao || '.dieu-khien').append(k);
+  }
+
+  // ---- Khám phá: từng bước
+  const kp = $('.phan[data-phan=kham-pha]'); let b = 0;
+  const the = tao('section', 'the-buoc'), vo = tao('div', 'phan'); vo.dataset.phan = 'kham-pha'; vo.append(the); kp.before(vo);
+  $$('.goi-y', kp).forEach((ds) => { let h = ds.previousElementSibling; while (h?.classList.contains('goi-y')) h = h.previousElementSibling; if (h?.tagName === 'H2') h.classList.add('an-han'); ds.classList.add('an-han'); });
+  function veBuoc(mo = false) {
+    const B = theo(D.buoc), x = B[b], cuoi = b === B.length - 1;
+    the.innerHTML = `<ol class="k-vach">${B.map((_, i) => `<li><button type="button" data-i="${i}" ${i === b ? 'aria-current="step"' : ''} aria-label="Bước ${i + 1}">${i + 1}</button></li>`).join('')}</ol>
+      <p class="k-viec">${lay(x.lam)}</p>${mo ? `<p class="k-giai">${lay(x.giai)}</p>` : ''}
+      <div class="k-hang"><button type="button" data-lam="chi">Chỉ chỗ bấm</button>${mo ? (cuoi ? '<button type="button" class="chinh" data-lam="nho">Xem phần cần nhớ</button>' : '<button type="button" class="chinh" data-lam="tiep">Bước tiếp</button>') : '<button type="button" data-lam="giai">Vì sao?</button>'}</div>`;
+  }
+  the.onclick = (e) => {
+    const n = e.target.closest('button'); if (!n) return;
+    if (n.dataset.i) { b = +n.dataset.i; thoiChi(); veBuoc(); } else ({ chi: () => chi(theo(D.buoc)[b].chi), giai: () => veBuoc(true), tiep: () => { b++; thoiChi(); veBuoc(); }, nho: () => hop.showModal() })[n.dataset.lam]();
+  };
+  veBuoc();
+  // số liệu: để lại vài dòng chính, phần còn lại bấm mới mở
+  if (D.soChinh) for (const dl of $$('.so-lieu', kp)) {
+    const thua = $$('dd', dl).filter((d) => !D.soChinh.some((s) => d.matches(s))); if (!thua.length) continue;
+    const k = tao('details', ['du-so', ...[...dl.classList].filter((c) => c !== 'so-lieu')].join(' '), '<summary>Xem đủ số liệu</summary>'), dl2 = tao('dl', 'so-lieu'); Object.assign(k.dataset, dl.dataset);   // dl chỉ hiện ở một cảnh thì phần thu gọn cũng vậy
+    thua.forEach((d) => dl2.append(d.previousElementSibling, d));
+    k.append(dl2); dl.after(k);
+  }
+  // chú thích dài: gom vào "Đọc thêm"
+  if (D.docThem) for (const s of D.docThem) {
+    const ds = $$(s, kp); if (!ds.length) continue;
+    const k = tao('details', 'du-so', '<summary>Đọc thêm</summary>'); ds[0].before(k); k.append(...ds);
+  }
+
+  // ---- Đo: ba chặng
+  const cu = $('#nhac-du-doan').closest('.phan'), dich = tao('div', 'phan'); dich.dataset.phan = 'do'; cu.before(dich); cu.classList.add('an-han');
+  const hop2 = tao('section', 'the-buoc'), thanh = tao('ol', 'k-chang'); dich.append(thanh, hop2);
+  // danh sách câu dự đoán, đọc lại mỗi lần vì có bài dựng lại các ô chọn khi đổi cảnh
+  const kqGan = (e) => { for (let a = e.parentElement; a && a !== cu.parentElement; a = a.parentElement) { const x = $('[id^=kq-]', a); if (x) return x; } return null; };
+  const hoiCua = (s) => { const l = (s.id && $(`label[for="${s.id}"]`)) || s.closest('label'); if (!l) return s.getAttribute('aria-label') || ''; const c = l.cloneNode(true); $$('select, [id^=kq-]', c).forEach((x) => x.remove()); return c.innerHTML.trim(); };
+  function cau() {
+    const hoi = D.hoi && theo(D.hoi), xong = D.xong || ((k, e) => !!$('b, .kq, .xong', e)), viec = theo(D.viec);
+    const goc = $$('select', cu).map((s) => ({ k: s.id.replace(/^dd-/, ''), hoi: hoiCua(s), e: s, chon: [...s.options].filter((x) => x.value).map((x) => [x.value, x.innerHTML]), gt: s.value,
+      dat: (v) => { s.value = v; s.dispatchEvent(new Event('input', { bubbles: true })); s.dispatchEvent(new Event('change', { bubbles: true })); } }));
+    const ten = [...new Set($$('input[type=radio]', cu).map((r) => r.name))].map((n) => { const r = $$(`input[name="${n}"]`, cu); return { k: n.replace(/^dd-/, ''), hoi: $('legend', r[0].closest('fieldset'))?.innerHTML || '', e: r[0], chon: r.map((x) => [x.value, x.closest('label').textContent.trim()]), gt: r.find((x) => x.checked)?.value || '', dat: (v) => r.find((x) => x.value === v).click() }; });
+    return [...goc, ...ten].map((c, i) => {
+      const e = D.kq ? D.kq(c.k, i) : kqGan(c.e), o = typeof e === 'string' ? $(e) : e;
+      return { ...c, hoi: dinh(hoi?.[i] || c.hoi), viec: viec[i], xong: !!o && xong(c.k, o), kq: () => dinh(o.innerHTML.replace(/ id="[^"]*"/g, '')), doan: c.chon.find(([v]) => v === c.gt)?.[1] };
+    });
+  }
+  const daMo = () => $('#nhac-du-doan').hidden;
+  const sau = $$('.phan[data-phan~=do]').filter((x) => x !== dich && x !== cu && !x.matches('[data-phan~=kham-pha]'));
+  // phần tính toán thêm: thu gọn, cần thì mở
+  for (const t of D.gon || []) sau.forEach((p) => $$('h2', p).filter((h) => h.textContent.trim() === t).forEach((h) => {
+    const k = []; for (let e = h.nextElementSibling; e && e.tagName !== 'H2'; e = e.nextElementSibling) k.push(e);
+    const de = tao('details', 'du-so', `<summary>${t}</summary>`); h.after(de); de.append(...k); h.classList.add('an-han', 'da-gon');
+  }));
+  let ch = 0, q = 0;
+  function veDo() {
+    if (!daMo()) ch = 0;
+    const C = cau(), n = C.filter((c) => c.xong).length; q = Math.min(q, C.length - 1);
+    thay(thanh, ['Dự đoán', 'Đo', 'Kết luận'].map((t, i) => `<li><button type="button" data-ch="${i}" ${i === ch ? 'aria-current="step"' : ''} ${i && !daMo() ? 'disabled' : ''}>${i + 1}. ${t}${i === 2 && daMo() ? ` <small>${n}/${C.length}</small>` : ''}</button></li>`).join(''));
+    sau.forEach((x) => x.classList.toggle('k-an-do', ch !== 1)); document.body.dataset.chang = ch;
+    if (ch === 0) {
+      const c = C[q];
+      thay(hop2, `<p class="k-dem">Câu ${q + 1} trên ${C.length}</p><p class="k-viec">${c.hoi}${/[?….:]$/.test(c.hoi.replace(/<[^>]*>/g, '').trim()) ? '' : '…'}</p><div class="k-lua">${c.chon.map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${c.gt === v}">${t}</button>`).join('')}</div>
+        <div class="k-hang">${q ? '<button type="button" class="link" data-lui>Câu trước</button>' : ''}${daMo() ? '' : '<button type="button" class="link" data-bo>Bỏ qua, đo luôn</button>'}</div>`);
+    } else if (ch === 1) {
+      const c = C.find((x) => !x.xong);
+      thay(hop2, !c ? '<p class="k-viec">Đủ số liệu rồi. Xem em đoán đúng mấy câu.</p><div class="k-hang"><button type="button" class="chinh" data-ch="2">Xem kết luận</button></div>'
+        : `<p class="k-dem">Việc tiếp theo</p><p class="k-viec">${lay(c.viec.lam)}</p><div class="k-hang"><button type="button" data-chi="${C.indexOf(c)}">Chỉ chỗ bấm</button></div>`);
+      // bảng còn trống thì chưa hiện
+      sau.forEach((p) => $$('h2', p).forEach((h) => { const k = []; for (let e = h; e && (e === h || e.tagName !== 'H2'); e = e.nextElementSibling) k.push(e); const t = h.textContent.trim(), rong = k.some((e) => e.matches('.trong') || $('.trong', e)) || (D.choDen?.[t] && !D.choDen[t]()); k.forEach((e) => e.classList.toggle('k-an-do', !!rong)); }));
+    } else {
+      thay(hop2, `<ol class="k-ket">${C.map((c) => `<li><p>${c.hoi}</p><p>${c.gt ? `Em đoán: <b>${c.doan}</b>` : 'Em chưa đoán câu này.'}</p><div class="${c.xong ? 'k-co' : 'k-chua'}">${c.xong ? c.kq() : 'Chưa đủ số liệu.'}</div></li>`).join('')}</ol>${n === C.length ? `<div class="nho-trong">${nho()}</div>` : '<div class="k-hang"><button type="button" class="chinh" data-ch="1">Đo tiếp</button></div>'}`);
+    }
+  }
+  dich.onclick = (e) => {
+    const n = e.target.closest('button'); if (!n || n.disabled) return; const d = n.dataset; thoiChi();
+    if (d.ch) { ch = +d.ch; q = 0; veDo(); }
+    else if (d.v !== undefined) { const C = cau(); C[q].dat(d.v); if (q < C.length - 1) q++; else ch = 1; veDo(); }
+    else if ('lui' in d) { q--; veDo(); } else if ('bo' in d) { $('#bo-qua').click(); ch = 1; veDo(); } else if (d.chi) chi(theo(D.viec)[+d.chi].chi);
+  };
+  let hen = 0; const goi = () => { if (!hen) hen = setTimeout(() => { hen = 0; veDo(); }, 120); };
+  const nhin = new MutationObserver(goi); [cu, ...sau].forEach((x) => nhin.observe(x, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['hidden'] }));
+  let canh = che();
+  new MutationObserver(() => { thoiChi(); if (che() !== canh) { canh = che(); b = q = 0; ch = daMo() ? Math.min(ch, 1) : 0; veBuoc(); } veDo(); }).observe(document.body, { attributes: true, attributeFilter: ['data-the', ...(D.che ? ['data-' + D.che] : [])] });
+  veDo();
+
+  // ---- Màn hẹp: thẻ dẫn nằm ngay dưới hình, trên các nút
+  const hep = matchMedia('(max-width: 900px)'), choCu = [vo, dich].map((x) => { const m = document.createComment(''); x.before(m); return m; });
+  const xep = () => [vo, dich].forEach((x, i) => { if (hep.matches) $(D.truoc || '.dieu-khien').before(x); else choCu[i].after(x); });
+  hep.addEventListener('change', xep); xep();
 })();
 </script>
 </body>

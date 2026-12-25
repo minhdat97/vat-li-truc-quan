@@ -187,6 +187,41 @@ td, th { padding: 5px 8px 5px 0; border-bottom: 1px solid var(--ke); }
   .nut-chinh { grid-template-columns: auto minmax(60px, 1fr) 72px; }
   aside { padding: 16px 14px 28px; }
 }
+/* phần Khám phá vừa màn 1366×768 khi có khung dẫn */
+body[data-the=kham-pha] aside { gap: 12px; padding-block: 12px; }
+body[data-the=kham-pha] .phan[data-phan=kham-pha] h2:not(:first-child) { margin-top: 2px; }
+#chu-hien:empty { display: none; }
+header .nut-nho { margin-bottom: 2px; }
+main { min-height: calc(100vh - 62px); }
+/* Đi cùng de-dung.js */
+.an-han, body[data-the=do] .k-an-do { display: none !important; }
+header { align-items: center; } header h1, header nav { align-self: end; }
+.nut-nho { margin-left: auto; margin-bottom: 4px; font-weight: 600; }
+.the-buoc { justify-self: stretch; display: grid; gap: 12px; padding: 16px 18px; border-radius: 10px; background: #eef4fd; }
+.the-buoc p { margin: 0; } .k-viec { font-size: 18px; line-height: 1.45; } .k-dem { color: var(--muc-nhat); font-size: 15px; }
+.k-giai { padding-left: 12px; border-left: 3px solid var(--xanh); }
+.k-hang { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.k-vach, .k-chang, .k-ket { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; }
+.k-vach button { width: 40px; min-height: 40px; padding: 0; border-radius: 50%; font-weight: 600; }
+.k-vach [aria-current], .k-chang [aria-current] { background: var(--muc); border-color: var(--muc); color: #fff; }
+.k-chang { justify-self: stretch; } .k-chang li { flex: 1; } .k-chang button { width: 100%; padding: 6px 4px; white-space: nowrap; }
+.k-lua { display: grid; gap: 8px; } .k-lua button { text-align: left; min-height: 46px; } .k-lua [aria-pressed=true] { border-color: var(--xanh); box-shadow: inset 0 0 0 1px var(--xanh); font-weight: 600; }
+.k-ket { display: grid; gap: 14px; } .k-ket .k-chua { color: var(--muc-nhat); } .k-ket .k-co { padding-left: 12px; border-left: 3px solid var(--dung); }
+.k-ket li > p:first-child { font-weight: 600; }
+.nho-trong { border-top: 1px solid var(--ke); padding-top: 12px; }
+.hop-nho { max-width: 560px; border: 0; border-radius: 12px; padding: 22px 26px; color: inherit; } .hop-nho::backdrop { background: rgba(15, 25, 40, .55); }
+.hop-nho ul, .nho-trong ul { margin: 10px 0 16px; padding-left: 20px; display: grid; gap: 8px; } .hop-nho li { font-size: 18px; line-height: 1.5; }
+summary { cursor: pointer; min-height: 40px; display: inline-flex; align-items: center; color: var(--xanh); font-weight: 600; }
+.du-so { justify-self: stretch; } .du-so > :not(summary) { margin-bottom: 10px; } .k-them { grid-column: 1 / -1; } .dong-them { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; } .dong-them input[type=range] { width: 180px; } .dong-them output { min-width: 64px; font-weight: 600; }
+button.dang-chi { position: relative; z-index: 4; }
+.dang-chi { outline: 4px solid #f0a530 !important; outline-offset: 4px; border-radius: 8px; animation: nhay .8s 3; }
+@keyframes nhay { 50% { outline-offset: 10px; outline-color: rgba(240, 165, 48, .35); } }
+@media (prefers-reduced-motion: reduce) { .dang-chi { animation: none; } }
+.k-lien { white-space: nowrap; }
+@media (max-width: 900px) { .ban .phan { padding: 12px 12px 0; } }
+@media (max-width: 700px) { header h1 { flex: 1; } .nut-nho { order: 1; margin: 0; min-height: 36px; padding: 4px 10px; } header nav { order: 2; flex-basis: 100%; } }
+/* đầu trang cao 56 px: trang không dư ra vài px phải cuộn */
+main { min-height: calc(100vh - 60px); }
 </style>
 </head>
 <body data-the="kham-pha">
@@ -245,9 +280,7 @@ td, th { padding: 5px 8px 5px 0; border-bottom: 1px solid var(--ke); }
       </div>
       <p class="chu" id="chu-hien"></p>
 
-      <h2>Tại đầu dò</h2>
-      <p class="doc-B"><b data-B>0,0</b> µT</p>
-      <p class="chu">Kéo viên bi xanh trên mặt kính để dời đầu dò. Mũi tên tím là hướng của từ trường.</p>
+      <p class="doc-B">Tại đầu dò: <b data-B>0,0</b> µT</p>
 
       <h2>Thử xem</h2>
       <ul class="goi-y">
@@ -310,9 +343,9 @@ td, th { padding: 5px 8px 5px 0; border-bottom: 1px solid var(--ke); }
           <tbody id="bang-so"></tbody>
         </table>
       </div>
+      <h2>Đồ thị</h2>
       <div class="dau-do-thi">
-        <h2>Đồ thị B theo</h2>
-        <label><span class="an">Trục ngang</span><select id="truc-x">
+        <label>B theo <select id="truc-x">
           <option value="I">I</option><option value="r" selected>r</option><option value="1/r">1/r</option>
           <option value="goc">góc</option><option value="doc">vị trí dọc</option></select></label>
         <label class="chon"><input type="checkbox" id="khop"> Kẻ đường thẳng</label>
@@ -5275,9 +5308,9 @@ three/build/three.module.js:
     $('nut-mach').textContent = tn.dong ? 'Ngắt mạch' : 'Đóng mạch'; $('dao').checked = tn.dao;
     dungDay(); dungDuong(); datTay(); nhamKim(); dongBoDo();
     const h = hinh();
-    $('chu-hien').textContent = !tn.dong ? 'Mạch đang hở. Đóng mạch để có dòng điện chạy qua dây.'
+    $('chu-hien').textContent = !tn.dong ? ''
       : $('tay').checked ? (h === 'day' ? 'Nắm dây bằng tay phải, ngón cái theo chiều dòng điện: bốn ngón cuộn theo chiều đường sức.' : 'Nắm tay phải, bốn ngón cuộn theo chiều dòng điện: ngón cái chỉ chiều từ trường trong lòng.')
-        : 'Đầu đỏ của kim là cực Bắc. Hạt vàng chạy theo chiều dòng điện.';
+        : 'Đầu đỏ của kim là cực Bắc. Mũi tên tím là hướng từ trường tại đầu dò.';
     $('nhac-canh').textContent = laTuong() ? 'Kéo viên bi xanh để dò. Kéo chỗ trống để xoay cảnh.'
       : h === 'day' ? 'Dây dài 2 m, hình chỉ vẽ đoạn giữa. Mỗi ô trên kính là 1 cm. Kéo chỗ trống để xoay.' : 'Mặt kính cắt ngang qua giữa. Mỗi ô là 1 cm. Kéo chỗ trống để xoay.';
   }
@@ -5288,7 +5321,7 @@ three/build/three.module.js:
     const cuoi = tn.ds.at(-1), l = lanNay(), trung = !!cuoi && YEU_TO.every((y) => cuoi[y] === l[y]);
     $('ghi').hidden = trongThu(); $('ghi').disabled = !tn.dong || trung;
     $('chu-do').textContent = !tn.dong ? 'Mạch đang hở nên máy chỉ 0. Bấm Đóng mạch rồi đo.'
-      : trongThu() ? 'Dời đầu dò bằng thanh trượt hoặc kéo viên bi xanh.' : trung ? 'Đã ghi. Đổi một đại lượng rồi đo tiếp.' : 'Mỗi lần chỉ nên đổi một đại lượng so với lần trước. Máy đã trừ từ trường Trái Đất.';
+      : trongThu() ? 'Dời đầu dò bằng thanh trượt hoặc kéo viên bi xanh.' : trung ? 'Đã ghi. Đổi một đại lượng rồi đo tiếp.' : 'Máy đã trừ từ trường Trái Đất.';
   }
   function ghiSo() {
     tn.ds.push({ lan: ++tn.lan, ...lanNay() });
@@ -5371,7 +5404,7 @@ three/build/three.module.js:
         micro: '<p>Xem lại đơn vị của B: 1 µT = 10⁻⁶ T.</p>',
         'he-so': '<p>Cách làm đúng nhưng lệch hệ số. Với dây thẳng, hệ số là 2·10⁻⁷, không có π.</p>',
       }[kq] || `<p>${kq === 'lon' ? 'Lớn' : 'Nhỏ'} hơn dòng điện thật.</p>` + (tn.saiMay++ < 1
-        ? '<p>Em đọc được B và r. Công thức nào ở phần Đo nối hai số đó với I?</p>'
+        ? '<p>Em đọc được B và r. Công thức nào trong mục Cần nhớ nối hai số đó với I?</p>'
         : '<p>Từ B = 2·10⁻⁷·I/r suy ra I = B·r/(2·10⁻⁷). Đổi B ra tesla, r ra mét rồi tính.</p>');
     } else {
       const { d, I } = tn.deBai.tuong, kq = V.chamSau(n, d, tn.do_.tuong[0]), B1 = (20 * I) / d, B2 = (20 * I) / (d + 5);
@@ -5490,6 +5523,172 @@ three/build/three.module.js:
     return { cai: cai.toArray(), cuon: cuon / 4, dong: dongCoDau(), B0: BTai([0, 0, 0]) };
   };
   window.__tn = { tn, may, doTay, dauDo, kims: () => kims, veLai: () => veKhung(0), thongTin: () => ve3D.info.render }; // cho bài kiểm tự động
+})();
+</script>
+<script>// Lời dẫn của bài (dùng với dung-chung/de-dung.js)
+(() => {
+  const q = (s) => document.querySelector(s), tn = () => window.__tn.tn;
+  // lần đo đang đặt so với lần vừa ghi: y đã đổi chưa
+  const doiChua = (y) => { const c = tn().ds.at(-1); if (!c) return false; const [r, goc, doc] = tn().do_.day; return { I: tn().I, r, goc, doc }[y] !== c[y]; };
+  const do_ = (y, o, ten, cach) => ({
+    lam: () => !tn().dong ? 'Bấm <b>Đóng mạch</b> để có dòng điện.'
+      : !tn().ds.length ? 'Bấm <b>Ghi vào bảng</b> để có số đo đầu tiên.'
+        : `So với lần vừa ghi, chỉ đổi <b>${ten}</b> ${cach}. Rồi bấm <b>Ghi vào bảng</b>.`,
+    chi: () => !tn().dong ? '#nut-mach' : !tn().ds.length || doiChua(y) ? '#ghi' : o,
+  });
+  window.DAN = {
+    buoc: [
+      { lam: 'Bấm <b>Đóng mạch</b>, rồi bấm <b>Từ trên</b>. Các kim nam châm xếp thành hình gì?', chi: () => (tn().dong ? '[data-nhin=tren]' : '#nut-mach'),
+        giai: 'Thành các vòng tròn quanh dây. Dòng điện sinh ra từ trường, mỗi kim quay theo hướng của từ trường tại chỗ nó đứng.' },
+      { lam: 'Bấm <b>Nhìn chéo</b>, bật <b>Bàn tay phải</b>, rồi bật <b>Đảo chiều dòng điện</b>. Các kim đổi thế nào?', chi: () => (q('#tay').checked ? '.chon:has(#dao)' : '.chon:has(#tay)'),
+        giai: 'Kim quay ngược lại. Ngón cái tay phải chỉ theo dòng điện, bốn ngón khum theo đường sức. Đổi chiều dòng điện thì chiều từ trường đổi theo.' },
+      { lam: 'Chọn <b>Ống dây</b>, bật <b>Đường sức từ</b>, tắt bàn tay cho dễ nhìn. Ống dây có điện giống vật nào?', chi: () => (tn().hinh !== 'ong' ? '[data-hinh=ong]' : q('#duong').checked ? '.chon:has(#tay)' : '.chon:has(#duong)'),
+        giai: 'Giống nam châm thẳng: đường sức đi ra ở cực Bắc, đi vào ở cực Nam. Trong lòng ống, các đường sức gần song song: từ trường gần đều.' },
+    ],
+    nho: [
+      'Xung quanh dòng điện có <b>từ trường</b>.',
+      'Dây thẳng dài: đường sức là các đường tròn quanh dây. Chiều theo <b>quy tắc nắm tay phải</b>: ngón cái theo dòng điện, bốn ngón khum theo đường sức.',
+      'Quanh dây thẳng dài: <b>B = 2·10⁻⁷·I/r</b> (B đo bằng T, I bằng A, r bằng m).',
+      'Ống dây có dòng điện giống một nam châm thẳng. Trong lòng ống, từ trường gần đều.',
+    ],
+    hoi: ['Tăng dòng điện I thì từ trường B', 'Ra xa dây (tăng r) thì từ trường B', 'Đi vòng quanh dây, giữ nguyên r, thì từ trường B', 'Đi dọc theo dây, giữ nguyên r, thì từ trường B'],
+    viec: [
+      do_('I', '#I', 'Dòng điện I', '(gấp đôi hoặc còn một nửa)'),
+      do_('r', '#p0', 'Khoảng cách r', '(gấp đôi hoặc còn một nửa)'),
+      do_('goc', '#p1', 'Góc quanh dây', '(thêm ít nhất 60°)'),
+      do_('doc', '#p2', 'Dọc theo dây', '(ít nhất 4 cm)'),
+    ],
+    gon: ['Đồ thị'],
+    choDen: { 'Đồ thị': () => tn().ds.length > 1 },
+  };
+})();
+</script>
+<script>// Dẫn từng bước, dùng chung cho mọi bài. Mỗi bài khai báo window.DAN trong dan.js; nạp sau tệp mã của bài.
+// Khám phá: ba bước có chỉ tay và lời giải thích. Đo: Dự đoán (từng câu) → Đo (việc tiếp theo) → Kết luận.
+// Cách khai báo dan.js: xem dung-chung/DE-DUNG.md
+(() => {
+  const D = window.DAN; if (!D) return;
+  const $ = (s, o = document) => o.querySelector(s), $$ = (s, o = document) => [...o.querySelectorAll(s)];
+  const tao = (the, lop, html = '') => { const e = document.createElement(the); e.className = lop; e.innerHTML = html; if (the === 'button') e.type = 'button'; return e; };
+  // số và đơn vị không bị xuống dòng tách nhau
+  const DV = '(?:%|°C?|Ω|lít|[kKMcmµnp]?(?:J|W|A|V|N|Pa|T|C|Hz|F|m|g|s|L|l)[²³]?(?:\\/[a-zA-Z]+[²³]?)?|K|u|eV|ngày|lần|vòng|ô)';
+  const dinh = (h) => h.replace(new RegExp(`(\\d) (?=${DV}(?![\\wÀ-ỹ]))`, 'g'), '$1\u00a0').replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0');
+  const lay = (x) => dinh(typeof x === 'function' ? x() : x);
+  const nut = (html) => html.replace(/<b>/g, '<b class="k-lien">');
+  const nho = () => `<h2>Cần nhớ</h2><ul>${D.nho.map((x) => `<li>${nut(lay(x))}</li>`).join('')}</ul>`;
+  // bài có nhiều cảnh: D.che là tên thuộc tính data-… trên <body>; buoc, viec, soan theo từng cảnh
+  const che = () => document.body.dataset[D.che] || '', theo = (x) => (Array.isArray(x) ? x : x[che()] || Object.values(x)[0]);   // cảnh không khai báo (thường là cảnh của Thử thách) thì lấy cảnh đầu
+  const thay = (e, html) => { if (e.cu !== html) { e.cu = html; e.innerHTML = html; } };   // chỉ vẽ lại khi có đổi, để không mất cú bấm
+
+  // ---- Chỉ tay vào nút cần bấm
+  let tat = 0;
+  const thoiChi = () => { clearTimeout(tat); $$('.dang-chi').forEach((e) => e.classList.remove('dang-chi')); };
+  function chi(s) {
+    thoiChi();
+    let e = $$(typeof s === 'function' ? s() : s).find((x) => x.offsetParent || x.closest('details')); if (!e) return;
+    if (e.type === 'checkbox' || e.type === 'radio') e = e.closest('label') || $('label[for="' + e.id + '"]') || e;   // khung ôm cả chữ của ô đánh dấu
+    for (let k = e.closest('details'); k; k = k.parentElement.closest('details')) k.open = true;
+    e.classList.add('dang-chi'); e.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); tat = setTimeout(thoiChi, 4000);
+  }
+
+  // ---- Cần nhớ: mở được từ mọi phần
+  const hop = tao('dialog', 'hop-nho', nho() + '<button class="chinh">Đóng</button>'), nutNho = tao('button', 'nut-nho', 'Cần nhớ');
+  document.body.append(hop); $('header').append(nutNho);
+  nutNho.onclick = () => hop.showModal(); hop.onclick = (e) => { if (e.target === hop || e.target.closest('button')) hop.close(); };
+
+  // ---- Bớt nút: những nút ít dùng gom vào "Thêm tuỳ chọn"
+  if (D.phu) {
+    const k = tao('details', 'k-them'); k.append(tao('summary', '', 'Thêm tuỳ chọn'), ...D.phu.map((nhom) => { const o = tao('div', 'dong-them'); o.append(...nhom.map((s) => $(s))); return o; }));
+    $(D.phuVao || '.dieu-khien').append(k);
+  }
+
+  // ---- Khám phá: từng bước
+  const kp = $('.phan[data-phan=kham-pha]'); let b = 0;
+  const the = tao('section', 'the-buoc'), vo = tao('div', 'phan'); vo.dataset.phan = 'kham-pha'; vo.append(the); kp.before(vo);
+  $$('.goi-y', kp).forEach((ds) => { let h = ds.previousElementSibling; while (h?.classList.contains('goi-y')) h = h.previousElementSibling; if (h?.tagName === 'H2') h.classList.add('an-han'); ds.classList.add('an-han'); });
+  function veBuoc(mo = false) {
+    const B = theo(D.buoc), x = B[b], cuoi = b === B.length - 1;
+    the.innerHTML = `<ol class="k-vach">${B.map((_, i) => `<li><button type="button" data-i="${i}" ${i === b ? 'aria-current="step"' : ''} aria-label="Bước ${i + 1}">${i + 1}</button></li>`).join('')}</ol>
+      <p class="k-viec">${lay(x.lam)}</p>${mo ? `<p class="k-giai">${lay(x.giai)}</p>` : ''}
+      <div class="k-hang"><button type="button" data-lam="chi">Chỉ chỗ bấm</button>${mo ? (cuoi ? '<button type="button" class="chinh" data-lam="nho">Xem phần cần nhớ</button>' : '<button type="button" class="chinh" data-lam="tiep">Bước tiếp</button>') : '<button type="button" data-lam="giai">Vì sao?</button>'}</div>`;
+  }
+  the.onclick = (e) => {
+    const n = e.target.closest('button'); if (!n) return;
+    if (n.dataset.i) { b = +n.dataset.i; thoiChi(); veBuoc(); } else ({ chi: () => chi(theo(D.buoc)[b].chi), giai: () => veBuoc(true), tiep: () => { b++; thoiChi(); veBuoc(); }, nho: () => hop.showModal() })[n.dataset.lam]();
+  };
+  veBuoc();
+  // số liệu: để lại vài dòng chính, phần còn lại bấm mới mở
+  if (D.soChinh) for (const dl of $$('.so-lieu', kp)) {
+    const thua = $$('dd', dl).filter((d) => !D.soChinh.some((s) => d.matches(s))); if (!thua.length) continue;
+    const k = tao('details', ['du-so', ...[...dl.classList].filter((c) => c !== 'so-lieu')].join(' '), '<summary>Xem đủ số liệu</summary>'), dl2 = tao('dl', 'so-lieu'); Object.assign(k.dataset, dl.dataset);   // dl chỉ hiện ở một cảnh thì phần thu gọn cũng vậy
+    thua.forEach((d) => dl2.append(d.previousElementSibling, d));
+    k.append(dl2); dl.after(k);
+  }
+  // chú thích dài: gom vào "Đọc thêm"
+  if (D.docThem) for (const s of D.docThem) {
+    const ds = $$(s, kp); if (!ds.length) continue;
+    const k = tao('details', 'du-so', '<summary>Đọc thêm</summary>'); ds[0].before(k); k.append(...ds);
+  }
+
+  // ---- Đo: ba chặng
+  const cu = $('#nhac-du-doan').closest('.phan'), dich = tao('div', 'phan'); dich.dataset.phan = 'do'; cu.before(dich); cu.classList.add('an-han');
+  const hop2 = tao('section', 'the-buoc'), thanh = tao('ol', 'k-chang'); dich.append(thanh, hop2);
+  // danh sách câu dự đoán, đọc lại mỗi lần vì có bài dựng lại các ô chọn khi đổi cảnh
+  const kqGan = (e) => { for (let a = e.parentElement; a && a !== cu.parentElement; a = a.parentElement) { const x = $('[id^=kq-]', a); if (x) return x; } return null; };
+  const hoiCua = (s) => { const l = (s.id && $(`label[for="${s.id}"]`)) || s.closest('label'); if (!l) return s.getAttribute('aria-label') || ''; const c = l.cloneNode(true); $$('select, [id^=kq-]', c).forEach((x) => x.remove()); return c.innerHTML.trim(); };
+  function cau() {
+    const hoi = D.hoi && theo(D.hoi), xong = D.xong || ((k, e) => !!$('b, .kq, .xong', e)), viec = theo(D.viec);
+    const goc = $$('select', cu).map((s) => ({ k: s.id.replace(/^dd-/, ''), hoi: hoiCua(s), e: s, chon: [...s.options].filter((x) => x.value).map((x) => [x.value, x.innerHTML]), gt: s.value,
+      dat: (v) => { s.value = v; s.dispatchEvent(new Event('input', { bubbles: true })); s.dispatchEvent(new Event('change', { bubbles: true })); } }));
+    const ten = [...new Set($$('input[type=radio]', cu).map((r) => r.name))].map((n) => { const r = $$(`input[name="${n}"]`, cu); return { k: n.replace(/^dd-/, ''), hoi: $('legend', r[0].closest('fieldset'))?.innerHTML || '', e: r[0], chon: r.map((x) => [x.value, x.closest('label').textContent.trim()]), gt: r.find((x) => x.checked)?.value || '', dat: (v) => r.find((x) => x.value === v).click() }; });
+    return [...goc, ...ten].map((c, i) => {
+      const e = D.kq ? D.kq(c.k, i) : kqGan(c.e), o = typeof e === 'string' ? $(e) : e;
+      return { ...c, hoi: dinh(hoi?.[i] || c.hoi), viec: viec[i], xong: !!o && xong(c.k, o), kq: () => dinh(o.innerHTML.replace(/ id="[^"]*"/g, '')), doan: c.chon.find(([v]) => v === c.gt)?.[1] };
+    });
+  }
+  const daMo = () => $('#nhac-du-doan').hidden;
+  const sau = $$('.phan[data-phan~=do]').filter((x) => x !== dich && x !== cu && !x.matches('[data-phan~=kham-pha]'));
+  // phần tính toán thêm: thu gọn, cần thì mở
+  for (const t of D.gon || []) sau.forEach((p) => $$('h2', p).filter((h) => h.textContent.trim() === t).forEach((h) => {
+    const k = []; for (let e = h.nextElementSibling; e && e.tagName !== 'H2'; e = e.nextElementSibling) k.push(e);
+    const de = tao('details', 'du-so', `<summary>${t}</summary>`); h.after(de); de.append(...k); h.classList.add('an-han', 'da-gon');
+  }));
+  let ch = 0, q = 0;
+  function veDo() {
+    if (!daMo()) ch = 0;
+    const C = cau(), n = C.filter((c) => c.xong).length; q = Math.min(q, C.length - 1);
+    thay(thanh, ['Dự đoán', 'Đo', 'Kết luận'].map((t, i) => `<li><button type="button" data-ch="${i}" ${i === ch ? 'aria-current="step"' : ''} ${i && !daMo() ? 'disabled' : ''}>${i + 1}. ${t}${i === 2 && daMo() ? ` <small>${n}/${C.length}</small>` : ''}</button></li>`).join(''));
+    sau.forEach((x) => x.classList.toggle('k-an-do', ch !== 1)); document.body.dataset.chang = ch;
+    if (ch === 0) {
+      const c = C[q];
+      thay(hop2, `<p class="k-dem">Câu ${q + 1} trên ${C.length}</p><p class="k-viec">${c.hoi}${/[?….:]$/.test(c.hoi.replace(/<[^>]*>/g, '').trim()) ? '' : '…'}</p><div class="k-lua">${c.chon.map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${c.gt === v}">${t}</button>`).join('')}</div>
+        <div class="k-hang">${q ? '<button type="button" class="link" data-lui>Câu trước</button>' : ''}${daMo() ? '' : '<button type="button" class="link" data-bo>Bỏ qua, đo luôn</button>'}</div>`);
+    } else if (ch === 1) {
+      const c = C.find((x) => !x.xong);
+      thay(hop2, !c ? '<p class="k-viec">Đủ số liệu rồi. Xem em đoán đúng mấy câu.</p><div class="k-hang"><button type="button" class="chinh" data-ch="2">Xem kết luận</button></div>'
+        : `<p class="k-dem">Việc tiếp theo</p><p class="k-viec">${lay(c.viec.lam)}</p><div class="k-hang"><button type="button" data-chi="${C.indexOf(c)}">Chỉ chỗ bấm</button></div>`);
+      // bảng còn trống thì chưa hiện
+      sau.forEach((p) => $$('h2', p).forEach((h) => { const k = []; for (let e = h; e && (e === h || e.tagName !== 'H2'); e = e.nextElementSibling) k.push(e); const t = h.textContent.trim(), rong = k.some((e) => e.matches('.trong') || $('.trong', e)) || (D.choDen?.[t] && !D.choDen[t]()); k.forEach((e) => e.classList.toggle('k-an-do', !!rong)); }));
+    } else {
+      thay(hop2, `<ol class="k-ket">${C.map((c) => `<li><p>${c.hoi}</p><p>${c.gt ? `Em đoán: <b>${c.doan}</b>` : 'Em chưa đoán câu này.'}</p><div class="${c.xong ? 'k-co' : 'k-chua'}">${c.xong ? c.kq() : 'Chưa đủ số liệu.'}</div></li>`).join('')}</ol>${n === C.length ? `<div class="nho-trong">${nho()}</div>` : '<div class="k-hang"><button type="button" class="chinh" data-ch="1">Đo tiếp</button></div>'}`);
+    }
+  }
+  dich.onclick = (e) => {
+    const n = e.target.closest('button'); if (!n || n.disabled) return; const d = n.dataset; thoiChi();
+    if (d.ch) { ch = +d.ch; q = 0; veDo(); }
+    else if (d.v !== undefined) { const C = cau(); C[q].dat(d.v); if (q < C.length - 1) q++; else ch = 1; veDo(); }
+    else if ('lui' in d) { q--; veDo(); } else if ('bo' in d) { $('#bo-qua').click(); ch = 1; veDo(); } else if (d.chi) chi(theo(D.viec)[+d.chi].chi);
+  };
+  let hen = 0; const goi = () => { if (!hen) hen = setTimeout(() => { hen = 0; veDo(); }, 120); };
+  const nhin = new MutationObserver(goi); [cu, ...sau].forEach((x) => nhin.observe(x, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['hidden'] }));
+  let canh = che();
+  new MutationObserver(() => { thoiChi(); if (che() !== canh) { canh = che(); b = q = 0; ch = daMo() ? Math.min(ch, 1) : 0; veBuoc(); } veDo(); }).observe(document.body, { attributes: true, attributeFilter: ['data-the', ...(D.che ? ['data-' + D.che] : [])] });
+  veDo();
+
+  // ---- Màn hẹp: thẻ dẫn nằm ngay dưới hình, trên các nút
+  const hep = matchMedia('(max-width: 900px)'), choCu = [vo, dich].map((x) => { const m = document.createComment(''); x.before(m); return m; });
+  const xep = () => [vo, dich].forEach((x, i) => { if (hep.matches) $(D.truoc || '.dieu-khien').before(x); else choCu[i].after(x); });
+  hep.addEventListener('change', xep); xep();
 })();
 </script>
 </body>

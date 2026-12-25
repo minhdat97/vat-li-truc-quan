@@ -1,0 +1,196 @@
+1
+00:00:00,000 --> 00:00:05,070
+Trên chiếc xích đu này là một bao cát 25 kg, nặng bằng một em bé.
+
+2
+00:00:06,070 --> 00:00:10,880
+Ta đẩy nó thật nhẹ, chỉ 20 N, bằng sức nhấc hai chai nước một lít.
+
+3
+00:00:11,683 --> 00:00:14,903
+Đẩy một cái, xích đu chỉ nhích đi khoảng 20 cm.
+
+4
+00:00:15,895 --> 00:00:19,994
+Nhưng đẩy đến cái thứ 15, nó đã văng xa gần 1,5 m.
+
+5
+00:00:20,550 --> 00:00:23,610
+Vẫn cái đẩy nhẹ ấy, lần nào cũng như lần nào.
+
+6
+00:00:24,586 --> 00:00:26,586
+Vì sao xích đu lại lên cao được?
+
+7
+00:00:28,100 --> 00:00:30,110
+Kéo xích đu ra một chút rồi thả.
+
+8
+00:00:30,408 --> 00:00:33,658
+Nó tự đi tới rồi đi lui, mỗi lượt hơn ba giây.
+
+9
+00:00:34,530 --> 00:00:37,490
+Kéo xa hơn một chút, mỗi lượt vẫn gần như vậy.
+
+10
+00:00:39,150 --> 00:00:42,580
+Nhịp ấy là của riêng nó, do chiều dài dây quyết định.
+
+11
+00:00:43,452 --> 00:00:46,742
+Số lượt đi về trong một giây gọi là tần số riêng.
+
+12
+00:00:47,610 --> 00:00:48,780
+Giờ ta đẩy đúng nhịp.
+
+13
+00:00:49,080 --> 00:00:52,480
+Mỗi lần xích đu vừa bắt đầu đi ra, ta đẩy theo một cái.
+
+14
+00:00:53,384 --> 00:00:57,474
+Lực cùng chiều với chuyển động, nên lần nào cũng thêm năng lượng cho nó.
+
+15
+00:00:58,283 --> 00:01:01,233
+Từng chút một cộng lại, xích đu lên cao dần.
+
+16
+00:01:02,073 --> 00:01:05,403
+Càng lên cao, nó càng mất nhiều năng lượng vì lực cản.
+
+17
+00:01:05,815 --> 00:01:10,275
+Tới lúc phần mất đi bằng đúng phần ta thêm vào, xích đu không lên cao hơn nữa.
+
+18
+00:01:10,983 --> 00:01:12,583
+Còn đẩy sai nhịp thì sao?
+
+19
+00:01:13,723 --> 00:01:17,473
+Có lần ta đẩy theo, có lần lại đẩy ngược, hãm xích đu lại.
+
+20
+00:01:17,917 --> 00:01:20,417
+Vừa thêm vừa bớt, nên nó chỉ lắc nhẹ.
+
+21
+00:01:21,383 --> 00:01:25,853
+Xích đu bị một lực đẩy đều đặn từ bên ngoài, đó là dao động cưỡng bức.
+
+22
+00:01:26,845 --> 00:01:29,330
+Ta giữ nguyên độ mạnh, chỉ đổi nhịp đẩy,
+
+23
+00:01:29,330 --> 00:01:31,845
+rồi ghi lại xích đu lắc rộng bao nhiêu.
+
+24
+00:01:32,650 --> 00:01:34,330
+Nhịp quá chậm, lắc ít.
+
+25
+00:01:34,630 --> 00:01:36,330
+Nhịp quá nhanh, lắc cũng ít.
+
+26
+00:01:37,106 --> 00:01:39,746
+Tới gần tần số riêng, biên độ vọt lên.
+
+27
+00:01:40,110 --> 00:01:42,170
+Hiện tượng đó gọi là cộng hưởng.
+
+28
+00:01:42,833 --> 00:01:45,393
+Lực cản lớn thì đỉnh này thấp và tròn.
+
+29
+00:01:46,217 --> 00:01:49,117
+Lực cản càng nhỏ, đỉnh càng cao và càng nhọn.
+
+30
+00:01:50,183 --> 00:01:52,263
+Cộng hưởng không chỉ có ở xích đu.
+
+31
+00:01:53,071 --> 00:01:56,349
+Treo mấy con lắc dài ngắn khác nhau lên cùng một sợi dây,
+
+32
+00:01:56,349 --> 00:01:58,421
+rồi cho một con lắc nặng đung đưa.
+
+33
+00:01:58,983 --> 00:02:02,103
+Con lắc nặng lay sợi dây, sợi dây lay cả hàng.
+
+34
+00:02:03,079 --> 00:02:05,867
+Nhưng chỉ con lắc dài bằng nó là lắc thật rộng,
+
+35
+00:02:05,867 --> 00:02:08,109
+vì hai con lắc có cùng tần số riêng.
+
+36
+00:02:08,966 --> 00:02:14,036
+Năm 2000, một cây cầu đi bộ ở Luân Đôn vừa mở được hai ngày đã phải đóng.
+
+37
+00:02:15,020 --> 00:02:17,730
+Mặt cầu lắc ngang, gần trùng nhịp bước chân.
+
+38
+00:02:18,094 --> 00:02:22,464
+Người đi phải bước theo cho khỏi ngã, và vô tình đẩy cầu lắc mạnh thêm.
+
+39
+00:02:23,116 --> 00:02:26,496
+Một toà tháp ở Đài Bắc thì dùng cộng hưởng để tự bảo vệ.
+
+40
+00:02:27,400 --> 00:02:30,392
+Trong tháp treo một quả cầu thép hơn 600 tấn,
+
+41
+00:02:30,392 --> 00:02:34,510
+lắc cùng tần số với tháp, để lấy bớt năng lượng khi gió mạnh.
+
+42
+00:02:35,566 --> 00:02:40,146
+Em có thể đã nghe kể rằng cầu Tacoma ở Mỹ sập vì gió thổi đúng nhịp.
+
+43
+00:02:41,098 --> 00:02:42,118
+Chuyện không phải vậy.
+
+44
+00:02:42,402 --> 00:02:43,992
+Hôm đó gió thổi khá đều.
+
+45
+00:02:44,308 --> 00:02:49,008
+Chính mặt cầu, khi xoắn qua xoắn lại, đã tự lấy thêm năng lượng từ gió.
+
+46
+00:02:49,816 --> 00:02:51,266
+Giờ em thử nghĩ xem.
+
+47
+00:02:51,566 --> 00:02:55,826
+Ngồi một mình trên xích đu, không ai đẩy, em làm cách nào để lên cao?
+
+48
+00:02:56,683 --> 00:03:00,963
+Đẩy nhẹ thôi, nhưng đúng nhịp, thì từng chút một sẽ cộng lại.
+
+49
+00:03:01,801 --> 00:03:03,031
+Đó là cộng hưởng.
+

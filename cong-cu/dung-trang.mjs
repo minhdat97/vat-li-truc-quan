@@ -1,6 +1,6 @@
 // Dựng toàn bộ trang từ noi-dung.mjs: node cong-cu/dung-trang.mjs
 import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
-import { TRANG, THI_NGHIEM, VIDEO } from './noi-dung.mjs'; import { CAP, xepBai } from './chuong-trinh.mjs'; import { net, oVuong, MUC } from './logo.mjs'; import { MAU, hoaTiet } from './hoa-tiet.mjs';
+import { TRANG, THI_NGHIEM, VIDEO } from './noi-dung.mjs'; import { CAP, xepBai } from './chuong-trinh.mjs'; import { net, oVuong, MUC } from './logo.mjs'; import { MAU, hoaTiet } from './hoa-tiet.mjs'; import { huongDan } from './huong-dan.mjs';
 const CC = path.dirname(fileURLToPath(import.meta.url)), GOC = path.join(CC, '..');
 const NGUON = process.env.MO_PHONG || path.join(GOC, '../mo-phong');
 const doc = (f) => fs.readFileSync(path.join(CC, f), 'utf8');
@@ -9,6 +9,9 @@ const h = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&
 const MB = (f) => { const b = fs.statSync(path.join(GOC, f)).size / 1e6; return (b < 10 ? b.toFixed(1) : b.toFixed(0)).replace('.', ',') + ' MB'; };
 const phut = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 const nhan = (extra = '') => `<svg viewBox="0 14 64 36" aria-hidden="true"${extra}>${net({ day: 4 })}</svg>`;
+// số và đơn vị đi liền nhau, không bị tách sang hai dòng
+const lien = (x) => typeof x === 'string' ? x.replace(/(\d) (?=\d{3}(?!\d)|(?:N|kg|g|cm|m|km|mm|nm|s|ms|J|kJ|W|V|A|K|T|Ω|Hz|kPa|Pa|°C|%|lần|tấn|năm|phút|vòng)(?!\p{L}))/gu, '$1\u00a0') : x.map(lien);
+for (const b of [...THI_NGHIEM, ...VIDEO]) for (const k of ['hoi', 'lam', 'moTa', 'cauHoi']) if (b[k]) b[k] = lien(b[k]);
 const LOP = xepBai(THI_NGHIEM, VIDEO), choCua = (b) => { const [l, d] = b.o[0].split('/'), lop = LOP.find((x) => x.lop === +l); return { lop, chuDe: lop.chuDe.find((x) => x.ma === d) }; };
 const dem = (bai) => { const t = bai.filter((b) => b.loai === 'thi-nghiem').length, v = bai.length - t; return [t && `${t}\u00a0thí\u00a0nghiệm`, v && `${v}\u00a0video`].filter(Boolean).join(', ') || 'Chưa có bài'; };
 const dauTrang = ({ ten, moTa, duong, anh = '/anh/chia-se.png', them = '', lop }) => `<title>${h(ten)}</title>
@@ -60,6 +63,21 @@ for (const t of THI_NGHIEM) {
   ghi(`thi-nghiem/${t.ma}/index.html`, s);
 }
 
+// — Hướng dẫn giáo viên: lấy từ index.md của bài (tìm theo tên tệp mà dong-goi.js tạo ra). Có đáp án nên không cho máy tìm kiếm lập chỉ mục
+const THU_MUC = Object.fromEntries(fs.readdirSync(NGUON).filter((d) => fs.existsSync(path.join(NGUON, d, 'dong-goi.js'))).map((d) => [/'\.\.', '([^']+\.html)'/.exec(fs.readFileSync(path.join(NGUON, d, 'dong-goi.js'), 'utf8'))[1], d]));
+for (const t of THI_NGHIEM) {
+  const { lop, chuDe } = choCua({ ...t, loai: 'thi-nghiem' });
+  ghi(`giao-vien/${t.ma}/index.html`, khung({ ten: `Hướng dẫn giáo viên: ${t.ten}`, moTa: `Gợi ý tiến trình, số liệu và đáp án của thí nghiệm ảo ${t.ten}.`, duong: `/giao-vien/${t.ma}/`, anh: `/anh/${t.ma}.jpg`, lop: lop.lop, them: '\n<meta name="robots" content="noindex">' }, `<main class="khung xem gv">
+  <header>
+    <p class="duong"><a href="/lop-${lop.lop}/">Lớp ${lop.lop}</a> <span aria-hidden="true">/</span> <a href="/lop-${lop.lop}/#${chuDe.ma}">${chuDe.ten}</a></p>
+    <h1>${t.ten}</h1>
+    <p class="hoi">Hướng dẫn cho giáo viên, có đáp án.</p>
+  </header>
+  <div class="duoi"><a href="/thi-nghiem/${t.ma}/">Mở thí nghiệm</a><button class="nut-loi" onclick="print()">In trang này</button></div>
+  <article>${lien(huongDan(fs.readFileSync(path.join(NGUON, THU_MUC[t.nguon], 'index.md'), 'utf8')))}</article>
+</main>`));
+}
+
 const loaiBai = (b) => (b.loai === 'video' ? `Video ${phut(b.giay)}` : 'Thí nghiệm');
 
 // — Video: phụ đề và lời thoại lấy từ .srt
@@ -94,7 +112,8 @@ for (const v of VIDEO) {
 const the = (b, lop, som) => { const v = b.loai === 'video', url = `/${b.loai}/${b.ma}/`, ghiChu = b.ghi?.[lop], chinh = +b.o[0].split('/')[0]; return `<li class="bai ${b.loai}"${lop ? '' : ` style="--mau:${MAU[chinh]}"`}>
       <a class="anh" href="${url}" tabindex="-1" aria-hidden="true"><img src="/anh/${b.ma}.jpg" width="1280" height="720" alt="${h(b.alt)}"${som ? '' : ' loading="lazy"'}><span class="nhan">${v ? `<svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="${MUC}"/></svg>${phut(b.giay)}` : 'Làm thử'}</span></a>
       <div><p class="loai">${lop ? '' : `<a class="lop-nho" href="/lop-${chinh}/">Lớp ${chinh}</a> `}${v ? 'Video' : 'Thí nghiệm'}${ghiChu ? `, ${ghiChu}` : ''}</p><h3><a href="${url}">${b.ten}</a></h3><p class="hoi">${b.hoi}</p>${v || !lop ? '' : `<p class="phu">${b.lam}</p>
-      <p class="phu tai"><a href="${url}" download="${h(b.ten)}.html">Tải về dùng không cần mạng (${MB(`thi-nghiem/${b.ma}/index.html`)})</a></p>`}</div></li>`; };
+      <p class="phu tai"><a href="${url}" download="${h(b.ten)}.html">Tải về dùng không cần mạng (${MB(`thi-nghiem/${b.ma}/index.html`)})</a></p>
+      <p class="phu tai"><a href="/giao-vien/${b.ma}/">Hướng dẫn cho giáo viên</a></p>`}</div></li>`; };
 
 // — Trang từng lớp: mỗi chủ đề một mục, theo thứ tự chương trình
 const cot = (n) => (n === 1 ? 'c1' : n === 2 || n === 4 ? 'c2' : 'c3');

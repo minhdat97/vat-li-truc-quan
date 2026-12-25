@@ -80,7 +80,7 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .anh:hover::after, .bai:has(h3 a:hover) .anh::after { box-shadow: inset 0 0 0 5px var(--mau); }
 .bai h3 { font-size: 1.32rem; margin-top: 4px; } .c1 .bai h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); } .bai h3 a { color: inherit; text-decoration: none; }
 .bai h3 a:hover, .anh:hover + div h3 a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
-.bai .hoi { margin-top: 8px; } .c1 .bai .hoi { font-size: 1.15rem; } .bai .hoi + .phu { margin-top: 6px; } .bai .tai { margin-top: 10px; }
+.bai .hoi { margin-top: 8px; } .c1 .bai .hoi { font-size: 1.15rem; } .bai .hoi + .phu { margin-top: 6px; } .bai .tai { margin-top: 10px; } .bai .tai + .tai { margin-top: 4px; }
 .loai { font-size: 15px; color: var(--muc-nhat); } .lop-nho { display: inline-block; background: var(--mau); color: var(--muc); font-weight: 600; text-decoration: none; line-height: 1; padding: 6px 11px 7px; border-radius: 99px; margin-right: 6px; } .lop-nho:hover { box-shadow: inset 0 0 0 2px var(--muc); }
 .nhan { position: absolute; left: 12px; bottom: 12px; display: flex; align-items: center; gap: 9px; background: var(--mau); color: var(--muc); font-weight: 600; font-size: 15px; line-height: 1; padding: 11px 16px 11px 15px; border-radius: 99px; font-variant-numeric: tabular-nums; }
 .nhan svg { width: 13px; height: 15px; }
@@ -125,6 +125,10 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .sau li { border-top: 1px solid var(--ke); padding-block: 16px; } .sau li:last-child { border-bottom: 1px solid var(--ke); }
 .sau summary { color: var(--xanh); cursor: pointer; margin-top: 6px; width: fit-content; } .sau details p { margin-top: 6px; }
 
+.gv article { max-width: 52em; margin-top: 32px; } .gv article > * + * { margin-top: 14px; } .gv h2 { font-size: 1.5rem; margin-top: 40px !important; } .gv h3 { font-size: 1.15rem; margin-top: 24px !important; }
+.gv article ul, .gv article ol { padding-left: 1.2em; list-style: disc; } .gv article ol { list-style: decimal; } .gv li + li { margin-top: 6px; }
+.gv .cuon-bang { overflow-x: auto; } .gv table { border-collapse: collapse; width: 100%; font-size: 16px; line-height: 1.45; } .gv th, .gv td { text-align: left; vertical-align: top; padding: 9px 16px 9px 0; border-bottom: 1px solid var(--ke); min-width: 4.5em; } .gv th { font-weight: 600; border-bottom: 2px solid var(--muc); }
+@media print { .dau, .cuoi, .duoi, .duong { display: none; } .gv article { max-width: none; } .gv { font-size: 11pt; } .gv tr, .gv li { break-inside: avoid; } .gv h2 { break-after: avoid; } .gv .cuon-bang { overflow: visible; } }
 @media (max-width: 1000px) { .rap { grid-template-columns: minmax(0, 1fr); } .loi { height: 300px; margin-top: 24px; } }
 @media (max-width: 1000px) {
   .cap > ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } .c3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -147,19 +151,33 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
   <nav class="cac-lop" aria-label="Chọn lớp"><span role="group" aria-label="Cấp 2"><b aria-hidden="true">Lớp</b><a href="/lop-6/" aria-label="Lớp 6" style="--mau:#ff8370">6</a><a href="/lop-7/" aria-label="Lớp 7" style="--mau:#ffa552">7</a><a href="/lop-8/" aria-label="Lớp 8" style="--mau:#ffc42e">8</a><a href="/lop-9/" aria-label="Lớp 9" style="--mau:#74d69f">9</a></span><span role="group" aria-label="Cấp 3"><b aria-hidden="true">Lớp</b><a href="/lop-10/" aria-label="Lớp 10" style="--mau:#6cc8f3" aria-current="true">10</a><a href="/lop-11/" aria-label="Lớp 11" style="--mau:#9db0ff">11</a><a href="/lop-12/" aria-label="Lớp 12" style="--mau:#cba4fb">12</a></span></nav>
 </div></div>
 <header class="bang"><div class="khung">
-  <div><h1>Lớp <b>10</b></h1><p>Môn Vật lí. 1 thí nghiệm, 1 video.</p></div>
+  <div><h1>Lớp <b>10</b></h1><p>Môn Vật lí. 3 thí nghiệm, 2 video.</p></div>
   <svg class="hoa hoa-10" viewBox="0 0 320 192" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="156" r="6.5" fill="currentColor" fill-opacity=".25"/><circle cx="43.4" cy="122" r="6.5" fill="currentColor" fill-opacity=".25"/><circle cx="62.9" cy="93.3" r="6.5" fill="currentColor" fill-opacity=".25"/><circle cx="82.3" cy="69.8" r="6.5" fill="currentColor" fill-opacity=".25"/><circle cx="101.7" cy="51.5" r="6.5" fill="currentColor" fill-opacity=".25"/><circle cx="121.1" cy="38.4" r="6.5" fill="currentColor" stroke="none"/><circle cx="140.6" cy="30.6" r="6.5"/><circle cx="160" cy="28" r="6.5"/><circle cx="179.4" cy="30.6" r="6.5"/><circle cx="198.9" cy="38.4" r="6.5"/><circle cx="218.3" cy="51.5" r="6.5"/><circle cx="237.7" cy="69.8" r="6.5"/><circle cx="257.1" cy="93.3" r="6.5"/><circle cx="276.6" cy="122" r="6.5"/><circle cx="296" cy="156" r="6.5"/><path d="M0 163H320"/></svg>
 </div></header>
-<nav class="muc-luc" aria-label="Chủ đề lớp 10"><ul class="khung"><li><a href="#dong-hoc">Động học <span aria-label="1 bài">1</span></a></li><li><a href="#chuyen-dong-tron">Chuyển động tròn <span aria-label="1 bài">1</span></a></li></ul></nav>
+<nav class="muc-luc" aria-label="Chủ đề lớp 10"><ul class="khung"><li><a href="#dong-hoc">Động học <span aria-label="1 bài">1</span></a></li><li><a href="#dong-luong">Động lượng <span aria-label="2 bài">2</span></a></li><li><a href="#chuyen-dong-tron">Chuyển động tròn <span aria-label="1 bài">1</span></a></li><li><a href="#bien-dang">Biến dạng của vật rắn <span aria-label="1 bài">1</span></a></li></ul></nav>
 <main class="khung cac-muc">
   <section class="muc" id="dong-hoc"><h2>Động học</h2><ul class="luoi c1"><li class="bai thi-nghiem">
       <a class="anh" href="/thi-nghiem/nem-xien/" tabindex="-1" aria-hidden="true"><img src="/anh/nem-xien.jpg" width="1280" height="720" alt="Súng bắn bi trên bàn, đường bay của bi là các chấm cách đều thời gian, kèm vectơ vận tốc"><span class="nhan">Làm thử</span></a>
       <div><p class="loai">Thí nghiệm</p><h3><a href="/thi-nghiem/nem-xien/">Ném xiên</a></h3><p class="hoi">Ném góc nào thì xa nhất? Vật nặng có rơi gần hơn không?</p><p class="phu">Bắn bi với góc, tốc độ, độ cao tuỳ chọn, để lại dấu cách đều thời gian. Đo tầm xa, rồi tính góc cho bi rơi trúng rổ.</p>
-      <p class="phu tai"><a href="/thi-nghiem/nem-xien/" download="Ném xiên.html">Tải về dùng không cần mạng (1,2 MB)</a></p></div></li></ul></section>
+      <p class="phu tai"><a href="/thi-nghiem/nem-xien/" download="Ném xiên.html">Tải về dùng không cần mạng (1,2 MB)</a></p>
+      <p class="phu tai"><a href="/giao-vien/nem-xien/">Hướng dẫn cho giáo viên</a></p></div></li></ul></section>
+  <section class="muc" id="dong-luong"><h2>Động lượng</h2><ul class="luoi c2"><li class="bai thi-nghiem">
+      <a class="anh" href="/thi-nghiem/va-cham-dem-khi/" tabindex="-1" aria-hidden="true"><img src="/anh/va-cham-dem-khi.jpg" width="1280" height="720" alt="Hai xe trượt trên băng đệm khí có thước, hai cổng quang và đồng hồ đo tốc độ" loading="lazy"><span class="nhan">Làm thử</span></a>
+      <div><p class="loai">Thí nghiệm</p><h3><a href="/thi-nghiem/va-cham-dem-khi/">Va chạm trên đệm khí</a></h3><p class="hoi">Hai xe đâm nhau, đại lượng nào giữ nguyên?</p><p class="phu">Cho hai xe trượt trên đệm khí va chạm, bật ra hoặc dính vào nhau. Đọc tốc độ ở cổng quang, tính động lượng và động năng trước, sau.</p>
+      <p class="phu tai"><a href="/thi-nghiem/va-cham-dem-khi/" download="Va chạm trên đệm khí.html">Tải về dùng không cần mạng (1,2 MB)</a></p>
+      <p class="phu tai"><a href="/giao-vien/va-cham-dem-khi/">Hướng dẫn cho giáo viên</a></p></div></li>
+<li class="bai video">
+      <a class="anh" href="/video/vi-sao-tui-khi-cuu-duoc-nguoi/" tabindex="-1" aria-hidden="true"><img src="/anh/vi-sao-tui-khi-cuu-duoc-nguoi.jpg" width="1280" height="720" alt="Hình nộm thử va chạm thắt dây an toàn trong khoang lái ô tô cắt bên, túi khí trắng vừa bung ra từ vô lăng ngay trước mặt" loading="lazy"><span class="nhan"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:22</span></a>
+      <div><p class="loai">Video</p><h3><a href="/video/vi-sao-tui-khi-cuu-duoc-nguoi/">Vì sao túi khí cứu được người?</a></h3><p class="hoi">Xe đang chạy 50 km/h thì đâm vào tường. Chỉ là một túi vải chứa khí, sao nó cứu được người?</p></div></li></ul></section>
   <section class="muc" id="chuyen-dong-tron"><h2>Chuyển động tròn</h2><ul class="luoi c1"><li class="bai video">
       <a class="anh" href="/video/ve-tinh-dang-roi/" tabindex="-1" aria-hidden="true"><img src="/anh/ve-tinh-dang-roi.jpg" width="1280" height="720" alt="Trạm Vũ trụ Quốc tế với tám cánh pin mặt trời bay phía trên đường chân trời cong của Trái Đất" loading="lazy"><span class="nhan"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>4:40</span></a>
-      <div><p class="loai">Video</p><h3><a href="/video/ve-tinh-dang-roi/">Vệ tinh đang rơi</a></h3><p class="hoi">Ở độ cao 400 km, trọng lực vẫn còn gần 90% so với mặt đất. Vậy vì sao trạm vũ trụ không rơi xuống?</p></div></li></ul></section>
-  <section class="muc sap"><h2>Chưa có bài</h2><ul><li>Động lực học</li><li>Công, năng lượng, công suất</li><li>Động lượng</li><li>Biến dạng của vật rắn</li></ul></section>
+      <div><p class="loai">Video</p><h3><a href="/video/ve-tinh-dang-roi/">Vệ tinh đang rơi</a></h3><p class="hoi">Ở độ cao 400 km, trọng lực vẫn còn gần 90% so với mặt đất. Vậy vì sao trạm vũ trụ không rơi xuống?</p></div></li></ul></section>
+  <section class="muc" id="bien-dang"><h2>Biến dạng của vật rắn</h2><ul class="luoi c1"><li class="bai thi-nghiem">
+      <a class="anh" href="/thi-nghiem/lo-xo-va-luc-ke/" tabindex="-1" aria-hidden="true"><img src="/anh/lo-xo-va-luc-ke.jpg" width="1280" height="720" alt="Lò xo treo trên giá cạnh thước có vạch, bên dưới là các quả nặng, khung phóng to cho thấy kim chỉ vạch nào" loading="lazy"><span class="nhan">Làm thử</span></a>
+      <div><p class="loai">Thí nghiệm, bật ô Dành cho lớp 10 để đo độ cứng k</p><h3><a href="/thi-nghiem/lo-xo-va-luc-ke/">Lò xo và lực kế</a></h3><p class="hoi">Lực không nhìn thấy được, vậy đo bằng cách nào?</p><p class="phu">Treo từng quả nặng lên lò xo, đọc độ giãn trên thước rồi tìm quy luật. Sau đó tự chia vạch một lực kế và dùng nó để cân vật.</p>
+      <p class="phu tai"><a href="/thi-nghiem/lo-xo-va-luc-ke/" download="Lò xo và lực kế.html">Tải về dùng không cần mạng (1,2 MB)</a></p>
+      <p class="phu tai"><a href="/giao-vien/lo-xo-va-luc-ke/">Hướng dẫn cho giáo viên</a></p></div></li></ul></section>
+  <section class="muc sap"><h2>Chưa có bài</h2><ul><li>Động lực học</li><li>Công, năng lượng, công suất</li></ul></section>
 </main>
 <footer class="cuoi"><div class="khung">
   <p>Mỗi thí nghiệm là một tệp duy nhất. Tải về máy là dùng được trong lớp không có mạng.</p>

@@ -80,7 +80,7 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .anh:hover::after, .bai:has(h3 a:hover) .anh::after { box-shadow: inset 0 0 0 5px var(--mau); }
 .bai h3 { font-size: 1.32rem; margin-top: 4px; } .c1 .bai h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); } .bai h3 a { color: inherit; text-decoration: none; }
 .bai h3 a:hover, .anh:hover + div h3 a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
-.bai .hoi { margin-top: 8px; } .c1 .bai .hoi { font-size: 1.15rem; } .bai .hoi + .phu { margin-top: 6px; } .bai .tai { margin-top: 10px; }
+.bai .hoi { margin-top: 8px; } .c1 .bai .hoi { font-size: 1.15rem; } .bai .hoi + .phu { margin-top: 6px; } .bai .tai { margin-top: 10px; } .bai .tai + .tai { margin-top: 4px; }
 .loai { font-size: 15px; color: var(--muc-nhat); } .lop-nho { display: inline-block; background: var(--mau); color: var(--muc); font-weight: 600; text-decoration: none; line-height: 1; padding: 6px 11px 7px; border-radius: 99px; margin-right: 6px; } .lop-nho:hover { box-shadow: inset 0 0 0 2px var(--muc); }
 .nhan { position: absolute; left: 12px; bottom: 12px; display: flex; align-items: center; gap: 9px; background: var(--mau); color: var(--muc); font-weight: 600; font-size: 15px; line-height: 1; padding: 11px 16px 11px 15px; border-radius: 99px; font-variant-numeric: tabular-nums; }
 .nhan svg { width: 13px; height: 15px; }
@@ -125,6 +125,10 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .sau li { border-top: 1px solid var(--ke); padding-block: 16px; } .sau li:last-child { border-bottom: 1px solid var(--ke); }
 .sau summary { color: var(--xanh); cursor: pointer; margin-top: 6px; width: fit-content; } .sau details p { margin-top: 6px; }
 
+.gv article { max-width: 52em; margin-top: 32px; } .gv article > * + * { margin-top: 14px; } .gv h2 { font-size: 1.5rem; margin-top: 40px !important; } .gv h3 { font-size: 1.15rem; margin-top: 24px !important; }
+.gv article ul, .gv article ol { padding-left: 1.2em; list-style: disc; } .gv article ol { list-style: decimal; } .gv li + li { margin-top: 6px; }
+.gv .cuon-bang { overflow-x: auto; } .gv table { border-collapse: collapse; width: 100%; font-size: 16px; line-height: 1.45; } .gv th, .gv td { text-align: left; vertical-align: top; padding: 9px 16px 9px 0; border-bottom: 1px solid var(--ke); min-width: 4.5em; } .gv th { font-weight: 600; border-bottom: 2px solid var(--muc); }
+@media print { .dau, .cuoi, .duoi, .duong { display: none; } .gv article { max-width: none; } .gv { font-size: 11pt; } .gv tr, .gv li { break-inside: avoid; } .gv h2 { break-after: avoid; } .gv .cuon-bang { overflow: visible; } }
 @media (max-width: 1000px) { .rap { grid-template-columns: minmax(0, 1fr); } .loi { height: 300px; margin-top: 24px; } }
 @media (max-width: 1000px) {
   .cap > ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } .c3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -147,25 +151,32 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
   <nav class="cac-lop" aria-label="Chọn lớp"><span role="group" aria-label="Cấp 2"><b aria-hidden="true">Lớp</b><a href="/lop-6/" aria-label="Lớp 6" style="--mau:#ff8370">6</a><a href="/lop-7/" aria-label="Lớp 7" style="--mau:#ffa552">7</a><a href="/lop-8/" aria-label="Lớp 8" style="--mau:#ffc42e" aria-current="true">8</a><a href="/lop-9/" aria-label="Lớp 9" style="--mau:#74d69f">9</a></span><span role="group" aria-label="Cấp 3"><b aria-hidden="true">Lớp</b><a href="/lop-10/" aria-label="Lớp 10" style="--mau:#6cc8f3">10</a><a href="/lop-11/" aria-label="Lớp 11" style="--mau:#9db0ff">11</a><a href="/lop-12/" aria-label="Lớp 12" style="--mau:#cba4fb">12</a></span></nav>
 </div></div>
 <header class="bang"><div class="khung">
-  <div><h1>Lớp <b>8</b></h1><p>Phần vật lí của môn Khoa học tự nhiên. 2 thí nghiệm, 2 video.</p></div>
+  <div><h1>Lớp <b>8</b></h1><p>Phần vật lí của môn Khoa học tự nhiên. 3 thí nghiệm, 2 video.</p></div>
   <svg class="hoa hoa-8" viewBox="0 0 320 192" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M26.099999999999994 78H277.2" stroke-width="7"/><path d="M54 69V62"/><path d="M116 69V62"/><path d="M240 69V62"/><path d="M54 78V100"/><rect x="41" y="100" width="26" height="18" rx="3" fill="currentColor" stroke="none"/><path d="M240 78V100"/><rect x="227" y="100" width="26" height="18" rx="3" fill="currentColor" stroke="none"/><rect x="227" y="121" width="26" height="18" rx="3" fill="currentColor" stroke="none"/><path d="M178 82L154 150H202Z" fill="currentColor" stroke="none"/><path d="M134 150H222"/></svg>
 </div></header>
-<nav class="muc-luc" aria-label="Chủ đề lớp 8"><ul class="khung"><li><a href="#ap-suat">Khối lượng riêng và áp suất <span aria-label="2 bài">2</span></a></li><li><a href="#lam-quay">Tác dụng làm quay của lực <span aria-label="1 bài">1</span></a></li><li><a href="#nhiet">Nhiệt <span aria-label="1 bài">1</span></a></li></ul></nav>
+<nav class="muc-luc" aria-label="Chủ đề lớp 8"><ul class="khung"><li><a href="#ap-suat">Khối lượng riêng và áp suất <span aria-label="3 bài">3</span></a></li><li><a href="#lam-quay">Tác dụng làm quay của lực <span aria-label="1 bài">1</span></a></li><li><a href="#nhiet">Nhiệt <span aria-label="1 bài">1</span></a></li></ul></nav>
 <main class="khung cac-muc">
-  <section class="muc" id="ap-suat"><h2>Khối lượng riêng và áp suất</h2><ul class="luoi c2"><li class="bai thi-nghiem">
+  <section class="muc" id="ap-suat"><h2>Khối lượng riêng và áp suất</h2><ul class="luoi c3"><li class="bai thi-nghiem">
+      <a class="anh" href="/thi-nghiem/ap-suat-nuoc/" tabindex="-1" aria-hidden="true"><img src="/anh/ap-suat-nuoc.jpg" width="1280" height="720" alt="Máy nâng thủy lực: pit-tông nhỏ bên trái, pit-tông lớn bên phải đỡ một chiếc ô tô"><span class="nhan">Làm thử</span></a>
+      <div><p class="loai">Thí nghiệm</p><h3><a href="/thi-nghiem/ap-suat-nuoc/">Áp suất trong nước và máy nâng thủy lực</a></h3><p class="hoi">Tay ấn nhẹ, sao nâng được cả ô tô?</p><p class="phu">Thả đầu dò xuống bể nước để đo áp suất theo độ sâu, đổi chất lỏng và hình bể. Rồi bơm dầu vào máy nâng, chọn hai pit-tông để nâng một chiếc ô tô.</p>
+      <p class="phu tai"><a href="/thi-nghiem/ap-suat-nuoc/" download="Áp suất trong nước và máy nâng thủy lực.html">Tải về dùng không cần mạng (1,2 MB)</a></p>
+      <p class="phu tai"><a href="/giao-vien/ap-suat-nuoc/">Hướng dẫn cho giáo viên</a></p></div></li>
+<li class="bai thi-nghiem">
       <a class="anh" href="/thi-nghiem/noi-hay-chim/" tabindex="-1" aria-hidden="true"><img src="/anh/noi-hay-chim.jpg" width="1280" height="720" alt="Khối vật treo dưới lực kế, nhúng trong bình tràn; nước tràn chảy sang cốc đặt trên cân"><span class="nhan">Làm thử</span></a>
       <div><p class="loai">Thí nghiệm</p><h3><a href="/thi-nghiem/noi-hay-chim/">Nổi hay chìm</a></h3><p class="hoi">Vật nặng gấp đôi có được nước đẩy mạnh gấp đôi không?</p><p class="phu">Nhúng vật vào bình tràn, đọc lực kế và cân phần nước tràn để tìm ra lực đẩy Archimedes. Rồi thử xem vương miện có phải vàng ròng không.</p>
-      <p class="phu tai"><a href="/thi-nghiem/noi-hay-chim/" download="Nổi hay chìm.html">Tải về dùng không cần mạng (1,2 MB)</a></p></div></li>
+      <p class="phu tai"><a href="/thi-nghiem/noi-hay-chim/" download="Nổi hay chìm.html">Tải về dùng không cần mạng (1,2 MB)</a></p>
+      <p class="phu tai"><a href="/giao-vien/noi-hay-chim/">Hướng dẫn cho giáo viên</a></p></div></li>
 <li class="bai video">
-      <a class="anh" href="/video/vi-sao-tau-thep-noi-duoc/" tabindex="-1" aria-hidden="true"><img src="/anh/vi-sao-tau-thep-noi-duoc.jpg" width="1280" height="720" alt="Viên bi thép chìm dưới đáy bể kính, bên cạnh là tàu chở container đang nổi trên biển, thấy cả phần vỏ đỏ chìm dưới nước"><span class="nhan"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:46</span></a>
-      <div><p class="loai">Video</p><h3><a href="/video/vi-sao-tau-thep-noi-duoc/">Vì sao tàu thép nổi được</a></h3><p class="hoi">Viên bi thép 10 gam chìm, con tàu thép 50 000 tấn lại nổi. Vì sao?</p></div></li></ul></section>
+      <a class="anh" href="/video/vi-sao-tau-thep-noi-duoc/" tabindex="-1" aria-hidden="true"><img src="/anh/vi-sao-tau-thep-noi-duoc.jpg" width="1280" height="720" alt="Viên bi thép chìm dưới đáy bể kính, bên cạnh là tàu chở container đang nổi trên biển, thấy cả phần vỏ đỏ chìm dưới nước" loading="lazy"><span class="nhan"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:46</span></a>
+      <div><p class="loai">Video</p><h3><a href="/video/vi-sao-tau-thep-noi-duoc/">Vì sao tàu thép nổi được</a></h3><p class="hoi">Viên bi thép 10 gam chìm, con tàu thép 50 000 tấn lại nổi. Vì sao?</p></div></li></ul></section>
   <section class="muc" id="lam-quay"><h2>Tác dụng làm quay của lực</h2><ul class="luoi c1"><li class="bai thi-nghiem">
       <a class="anh" href="/thi-nghiem/don-bay/" tabindex="-1" aria-hidden="true"><img src="/anh/don-bay.jpg" width="1280" height="720" alt="Thanh đòn bẩy có vạch chia, hai bên treo các quả nặng kim loại, đang thăng bằng trên trục" loading="lazy"><span class="nhan">Làm thử</span></a>
-      <div><p class="loai">Thí nghiệm</p><h3><a href="/thi-nghiem/don-bay/">Đòn bẩy</a></h3><p class="hoi">Tay chỉ đè được 200 N, làm sao nâng tảng đá 600 N?</p><p class="phu">Treo quả nặng lên thanh có vạch cho tới khi thăng bằng, tìm ra quy tắc moment. Rồi dùng nó để cân vật lạ và đặt điểm tựa nâng tảng đá.</p>
-      <p class="phu tai"><a href="/thi-nghiem/don-bay/" download="Đòn bẩy.html">Tải về dùng không cần mạng (1,2 MB)</a></p></div></li></ul></section>
+      <div><p class="loai">Thí nghiệm</p><h3><a href="/thi-nghiem/don-bay/">Đòn bẩy</a></h3><p class="hoi">Tay chỉ đè được 200 N, làm sao nâng tảng đá 600 N?</p><p class="phu">Treo quả nặng lên thanh có vạch cho tới khi thăng bằng, tìm ra quy tắc moment. Rồi dùng nó để cân vật lạ và đặt điểm tựa nâng tảng đá.</p>
+      <p class="phu tai"><a href="/thi-nghiem/don-bay/" download="Đòn bẩy.html">Tải về dùng không cần mạng (1,2 MB)</a></p>
+      <p class="phu tai"><a href="/giao-vien/don-bay/">Hướng dẫn cho giáo viên</a></p></div></li></ul></section>
   <section class="muc" id="nhiet"><h2>Nhiệt</h2><ul class="luoi c1"><li class="bai video">
       <a class="anh" href="/video/vi-sao-sat-lanh-hon-go/" tabindex="-1" aria-hidden="true"><img src="/anh/vi-sao-sat-lanh-hon-go.jpg" width="1280" height="720" alt="Bàn tay chạm vào thanh sắt trên bàn gỗ, chỗ chạm ánh xanh kèm chữ lạnh hẳn, bên cạnh là khúc gỗ ghi bình thường." loading="lazy"><span class="nhan"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:22</span></a>
-      <div><p class="loai">Video</p><h3><a href="/video/vi-sao-sat-lanh-hon-go/">Vì sao sờ sắt thấy lạnh hơn gỗ?</a></h3><p class="hoi">Thanh sắt và khúc gỗ để cùng phòng suốt đêm, nhiệt kế chỉ cùng 20 °C. Vậy tay ta đã cảm thấy điều gì?</p></div></li></ul></section>
+      <div><p class="loai">Video</p><h3><a href="/video/vi-sao-sat-lanh-hon-go/">Vì sao sờ sắt thấy lạnh hơn gỗ?</a></h3><p class="hoi">Thanh sắt và khúc gỗ để cùng phòng suốt đêm, nhiệt kế chỉ cùng 20 °C. Vậy tay ta đã cảm thấy điều gì?</p></div></li></ul></section>
   <section class="muc sap"><h2>Chưa có bài</h2><ul><li>Điện</li></ul></section>
 </main>
 <footer class="cuoi"><div class="khung">

@@ -5,6 +5,7 @@ Thí nghiệm ảo và video về vật lí, khoa học cho học sinh cấp 2 v
 Trang chủ là mục lục Cấp → Lớp → Chủ đề (khung ở `cong-cu/chuong-trinh.mjs`, theo Chương trình 2018). Mỗi lớp có một trang `lop-6/` … `lop-12/`.
 
 - **Thí nghiệm** (`thi-nghiem/`): mỗi bài là một tệp HTML chạy được không cần mạng.
+- **Hướng dẫn cho giáo viên** (`giao-vien/`): mục tiêu, tiến trình và đáp án của từng thí nghiệm, mở từ trang của mỗi lớp. Sinh từ `index.md` của bài (`cong-cu/huong-dan.mjs`), không cho máy tìm kiếm ghi nhận.
 - **Video** (`video/`): có lời đọc, phụ đề, lời thoại bấm được và câu hỏi kèm lời giải.
 
 ## Thêm bài

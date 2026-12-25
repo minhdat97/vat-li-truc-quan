@@ -80,7 +80,7 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .anh:hover::after, .bai:has(h3 a:hover) .anh::after { box-shadow: inset 0 0 0 5px var(--mau); }
 .bai h3 { font-size: 1.32rem; margin-top: 4px; } .c1 .bai h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); } .bai h3 a { color: inherit; text-decoration: none; }
 .bai h3 a:hover, .anh:hover + div h3 a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
-.bai .hoi { margin-top: 8px; } .c1 .bai .hoi { font-size: 1.15rem; } .bai .hoi + .phu { margin-top: 6px; } .bai .tai { margin-top: 10px; }
+.bai .hoi { margin-top: 8px; } .c1 .bai .hoi { font-size: 1.15rem; } .bai .hoi + .phu { margin-top: 6px; } .bai .tai { margin-top: 10px; } .bai .tai + .tai { margin-top: 4px; }
 .loai { font-size: 15px; color: var(--muc-nhat); } .lop-nho { display: inline-block; background: var(--mau); color: var(--muc); font-weight: 600; text-decoration: none; line-height: 1; padding: 6px 11px 7px; border-radius: 99px; margin-right: 6px; } .lop-nho:hover { box-shadow: inset 0 0 0 2px var(--muc); }
 .nhan { position: absolute; left: 12px; bottom: 12px; display: flex; align-items: center; gap: 9px; background: var(--mau); color: var(--muc); font-weight: 600; font-size: 15px; line-height: 1; padding: 11px 16px 11px 15px; border-radius: 99px; font-variant-numeric: tabular-nums; }
 .nhan svg { width: 13px; height: 15px; }
@@ -125,6 +125,10 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
 .sau li { border-top: 1px solid var(--ke); padding-block: 16px; } .sau li:last-child { border-bottom: 1px solid var(--ke); }
 .sau summary { color: var(--xanh); cursor: pointer; margin-top: 6px; width: fit-content; } .sau details p { margin-top: 6px; }
 
+.gv article { max-width: 52em; margin-top: 32px; } .gv article > * + * { margin-top: 14px; } .gv h2 { font-size: 1.5rem; margin-top: 40px !important; } .gv h3 { font-size: 1.15rem; margin-top: 24px !important; }
+.gv article ul, .gv article ol { padding-left: 1.2em; list-style: disc; } .gv article ol { list-style: decimal; } .gv li + li { margin-top: 6px; }
+.gv .cuon-bang { overflow-x: auto; } .gv table { border-collapse: collapse; width: 100%; font-size: 16px; line-height: 1.45; } .gv th, .gv td { text-align: left; vertical-align: top; padding: 9px 16px 9px 0; border-bottom: 1px solid var(--ke); min-width: 4.5em; } .gv th { font-weight: 600; border-bottom: 2px solid var(--muc); }
+@media print { .dau, .cuoi, .duoi, .duong { display: none; } .gv article { max-width: none; } .gv { font-size: 11pt; } .gv tr, .gv li { break-inside: avoid; } .gv h2 { break-after: avoid; } .gv .cuon-bang { overflow: visible; } }
 @media (max-width: 1000px) { .rap { grid-template-columns: minmax(0, 1fr); } .loi { height: 300px; margin-top: 24px; } }
 @media (max-width: 1000px) {
   .cap > ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } .c3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -147,31 +151,41 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
   <nav class="cac-lop" aria-label="Chọn lớp"><span role="group" aria-label="Cấp 2"><b aria-hidden="true">Lớp</b><a href="/lop-6/" aria-label="Lớp 6" style="--mau:#ff8370">6</a><a href="/lop-7/" aria-label="Lớp 7" style="--mau:#ffa552">7</a><a href="/lop-8/" aria-label="Lớp 8" style="--mau:#ffc42e">8</a><a href="/lop-9/" aria-label="Lớp 9" style="--mau:#74d69f">9</a></span><span role="group" aria-label="Cấp 3"><b aria-hidden="true">Lớp</b><a href="/lop-10/" aria-label="Lớp 10" style="--mau:#6cc8f3">10</a><a href="/lop-11/" aria-label="Lớp 11" style="--mau:#9db0ff">11</a><a href="/lop-12/" aria-label="Lớp 12" style="--mau:#cba4fb" aria-current="true">12</a></span></nav>
 </div></div>
 <header class="bang"><div class="khung">
-  <div><h1>Lớp <b>12</b></h1><p>Môn Vật lí. 5 thí nghiệm, 5 video.</p></div>
+  <div><h1>Lớp <b>12</b></h1><p>Môn Vật lí. 6 thí nghiệm, 5 video.</p></div>
   <svg class="hoa hoa-12" viewBox="0 0 320 192" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="160" cy="96" r="21"/><circle cx="160" cy="96" r="34"/><circle cx="160" cy="96" r="55"/><circle cx="160" cy="96" r="88"/><g transform="translate(211.7 77.2) rotate(-110)"><path d="M-8 -7.5L9 0L-8 7.5Z" fill="currentColor" stroke="none"/></g><g transform="translate(117.9 60.6) rotate(-230)"><path d="M-8 -7.5L9 0L-8 7.5Z" fill="currentColor" stroke="none"/></g><g transform="translate(150.4 150.2) rotate(-350)"><path d="M-8 -7.5L9 0L-8 7.5Z" fill="currentColor" stroke="none"/></g><g transform="translate(175.3 9.3) rotate(-170)"><path d="M-8 -7.5L9 0L-8 7.5Z" fill="currentColor" stroke="none"/></g><g transform="translate(82.3 54.7) rotate(-242)"><path d="M-8 -7.5L9 0L-8 7.5Z" fill="currentColor" stroke="none"/></g><g transform="translate(96.7 157.1) rotate(-314)"><path d="M-8 -7.5L9 0L-8 7.5Z" fill="currentColor" stroke="none"/></g><g transform="translate(198.6 175.1) rotate(-386)"><path d="M-8 -7.5L9 0L-8 7.5Z" fill="currentColor" stroke="none"/></g><g transform="translate(247.1 83.8) rotate(-98)"><path d="M-8 -7.5L9 0L-8 7.5Z" fill="currentColor" stroke="none"/></g><circle cx="160" cy="96" r="9" fill="#fff"/><circle cx="160" cy="96" r="3.2" fill="currentColor" stroke="none"/></svg>
 </div></header>
-<nav class="muc-luc" aria-label="Chủ đề lớp 12"><ul class="khung"><li><a href="#khi-li-tuong">Khí lí tưởng <span aria-label="1 bài">1</span></a></li><li><a href="#tu-truong">Từ trường <span aria-label="8 bài">8</span></a></li><li><a href="#hat-nhan">Vật lí hạt nhân <span aria-label="1 bài">1</span></a></li></ul></nav>
+<nav class="muc-luc" aria-label="Chủ đề lớp 12"><ul class="khung"><li><a href="#nhiet">Vật lí nhiệt <span aria-label="1 bài">1</span></a></li><li><a href="#khi-li-tuong">Khí lí tưởng <span aria-label="1 bài">1</span></a></li><li><a href="#tu-truong">Từ trường <span aria-label="8 bài">8</span></a></li><li><a href="#hat-nhan">Vật lí hạt nhân <span aria-label="1 bài">1</span></a></li></ul></nav>
 <main class="khung cac-muc">
+  <section class="muc" id="nhiet"><h2>Vật lí nhiệt</h2><ul class="luoi c1"><li class="bai thi-nghiem">
+      <a class="anh" href="/thi-nghiem/dun-nuoc-da/" tabindex="-1" aria-hidden="true"><img src="/anh/dun-nuoc-da.jpg" width="1280" height="720" alt="Cốc nước đá đang đun trên bếp điện có nhiệt kế và cân, bên cạnh là đồ thị nhiệt độ theo thời gian"><span class="nhan">Làm thử</span></a>
+      <div><p class="loai">Thí nghiệm</p><h3><a href="/thi-nghiem/dun-nuoc-da/">Đun nước đá tới sôi</a></h3><p class="hoi">Bếp vẫn đun, sao có lúc nhiệt độ đứng yên?</p><p class="phu">Đun cốc nước đá từ −20 °C tới khi sôi, xem đồ thị nhiệt độ vẽ dần. Tính nhiệt dung riêng, nhiệt nóng chảy, rồi thử nấu nước trên đỉnh Everest.</p>
+      <p class="phu tai"><a href="/thi-nghiem/dun-nuoc-da/" download="Đun nước đá tới sôi.html">Tải về dùng không cần mạng (1,2 MB)</a></p>
+      <p class="phu tai"><a href="/giao-vien/dun-nuoc-da/">Hướng dẫn cho giáo viên</a></p></div></li></ul></section>
   <section class="muc" id="khi-li-tuong"><h2>Khí lí tưởng</h2><ul class="luoi c1"><li class="bai thi-nghiem">
-      <a class="anh" href="/thi-nghiem/hop-khi/" tabindex="-1" aria-hidden="true"><img src="/anh/hop-khi.jpg" width="1280" height="720" alt="Xi lanh trong suốt có pit-tông kim loại, bên trong là các phân tử khí đang chuyển động, cạnh đó là áp kế và nhiệt kế"><span class="nhan">Làm thử</span></a>
+      <a class="anh" href="/thi-nghiem/hop-khi/" tabindex="-1" aria-hidden="true"><img src="/anh/hop-khi.jpg" width="1280" height="720" alt="Xi lanh trong suốt có pit-tông kim loại, bên trong là các phân tử khí đang chuyển động, cạnh đó là áp kế và nhiệt kế" loading="lazy"><span class="nhan">Làm thử</span></a>
       <div><p class="loai">Thí nghiệm</p><h3><a href="/thi-nghiem/hop-khi/">Hộp khí</a></h3><p class="hoi">Áp suất của khí ở đâu ra?</p><p class="phu">Nén, nung nóng, bơm thêm khí và nhìn các phân tử va vào thành bình. Tự đo để tìm ra định luật Boyle, Charles và độ không tuyệt đối.</p>
-      <p class="phu tai"><a href="/thi-nghiem/hop-khi/" download="Hộp khí.html">Tải về dùng không cần mạng (1,0 MB)</a></p></div></li></ul></section>
+      <p class="phu tai"><a href="/thi-nghiem/hop-khi/" download="Hộp khí.html">Tải về dùng không cần mạng (1,0 MB)</a></p>
+      <p class="phu tai"><a href="/giao-vien/hop-khi/">Hướng dẫn cho giáo viên</a></p></div></li></ul></section>
   <section class="muc" id="tu-truong"><h2>Từ trường</h2><ul class="luoi c3"><li class="bai thi-nghiem">
       <a class="anh" href="/thi-nghiem/nam-cham-va-cuon-day/" tabindex="-1" aria-hidden="true"><img src="/anh/nam-cham-va-cuon-day.jpg" width="1280" height="720" alt="Nam châm thanh đang đưa vào cuộn dây đồng nối với điện kế và hai đèn LED" loading="lazy"><span class="nhan">Làm thử</span></a>
       <div><p class="loai">Thí nghiệm</p><h3><a href="/thi-nghiem/nam-cham-va-cuon-day/">Nam châm và cuộn dây</a></h3><p class="hoi">Không có pin, làm sao đèn sáng?</p><p class="phu">Đưa nam châm vào, rút ra khỏi cuộn dây rồi nhìn kim điện kế. Đo xem nhanh hơn, nhiều vòng dây hơn thì khác gì, sau đó quay thử máy phát điện.</p>
-      <p class="phu tai"><a href="/thi-nghiem/nam-cham-va-cuon-day/" download="Nam châm và cuộn dây.html">Tải về dùng không cần mạng (1,0 MB)</a></p></div></li>
+      <p class="phu tai"><a href="/thi-nghiem/nam-cham-va-cuon-day/" download="Nam châm và cuộn dây.html">Tải về dùng không cần mạng (1,0 MB)</a></p>
+      <p class="phu tai"><a href="/giao-vien/nam-cham-va-cuon-day/">Hướng dẫn cho giáo viên</a></p></div></li>
 <li class="bai thi-nghiem">
       <a class="anh" href="/thi-nghiem/luc-tu-len-day-dan/" tabindex="-1" aria-hidden="true"><img src="/anh/luc-tu-len-day-dan.jpg" width="1280" height="720" alt="Thanh dẫn treo giữa hai cực nam châm bị lực từ đẩy lệch sang một bên" loading="lazy"><span class="nhan">Làm thử</span></a>
       <div><p class="loai">Thí nghiệm</p><h3><a href="/thi-nghiem/luc-tu-len-day-dan/">Lực từ lên dây dẫn</a></h3><p class="hoi">Dây dẫn không phải nam châm, vì sao nam châm đẩy được nó?</p><p class="phu">Đóng mạch cho thanh dẫn văng khỏi nam châm. Dùng cân dòng điện đo lực khi đổi dòng điện, chiều dài và góc, rồi tìm cảm ứng từ của nam châm lạ.</p>
-      <p class="phu tai"><a href="/thi-nghiem/luc-tu-len-day-dan/" download="Lực từ lên dây dẫn.html">Tải về dùng không cần mạng (1,3 MB)</a></p></div></li>
+      <p class="phu tai"><a href="/thi-nghiem/luc-tu-len-day-dan/" download="Lực từ lên dây dẫn.html">Tải về dùng không cần mạng (1,3 MB)</a></p>
+      <p class="phu tai"><a href="/giao-vien/luc-tu-len-day-dan/">Hướng dẫn cho giáo viên</a></p></div></li>
 <li class="bai thi-nghiem">
       <a class="anh" href="/thi-nghiem/hat-dien-trong-tu-truong/" tabindex="-1" aria-hidden="true"><img src="/anh/hat-dien-trong-tu-truong.jpg" width="1280" height="720" alt="Hạt mang điện để lại vệt xoắn ốc quanh các đường sức từ" loading="lazy"><span class="nhan">Làm thử</span></a>
       <div><p class="loai">Thí nghiệm, phần mở rộng về lực Lorentz</p><h3><a href="/thi-nghiem/hat-dien-trong-tu-truong/">Hạt điện trong từ trường</a></h3><p class="hoi">Hạt bay nhanh gấp đôi, nó đi hết một vòng có nhanh hơn không?</p><p class="phu">Bắn electron, proton, hạt alpha vào từ trường để thấy đường tròn và đường xoắn ốc. Đo bán kính, chu kì, rồi dùng khối phổ kế nhận ra đồng vị.</p>
-      <p class="phu tai"><a href="/thi-nghiem/hat-dien-trong-tu-truong/" download="Hạt điện trong từ trường.html">Tải về dùng không cần mạng (1,3 MB)</a></p></div></li>
+      <p class="phu tai"><a href="/thi-nghiem/hat-dien-trong-tu-truong/" download="Hạt điện trong từ trường.html">Tải về dùng không cần mạng (1,3 MB)</a></p>
+      <p class="phu tai"><a href="/giao-vien/hat-dien-trong-tu-truong/">Hướng dẫn cho giáo viên</a></p></div></li>
 <li class="bai thi-nghiem">
       <a class="anh" href="/thi-nghiem/tu-truong-dong-dien/" tabindex="-1" aria-hidden="true"><img src="/anh/tu-truong-dong-dien.jpg" width="1280" height="720" alt="Dây dẫn thẳng xuyên qua bàn, các kim nam châm xếp thành vòng quanh dây" loading="lazy"><span class="nhan">Làm thử</span></a>
       <div><p class="loai">Thí nghiệm</p><h3><a href="/thi-nghiem/tu-truong-dong-dien/">Từ trường của dòng điện</a></h3><p class="hoi">Đóng mạch điện, vì sao kim nam châm quay?</p><p class="phu">Không gian 3D xoay được. Xem đường sức quanh dây thẳng, vòng dây, ống dây, đo từ trường rồi tìm sợi dây giấu trong tường.</p>
-      <p class="phu tai"><a href="/thi-nghiem/tu-truong-dong-dien/" download="Từ trường của dòng điện.html">Tải về dùng không cần mạng (1,3 MB)</a></p></div></li>
+      <p class="phu tai"><a href="/thi-nghiem/tu-truong-dong-dien/" download="Từ trường của dòng điện.html">Tải về dùng không cần mạng (1,4 MB)</a></p>
+      <p class="phu tai"><a href="/giao-vien/tu-truong-dong-dien/">Hướng dẫn cho giáo viên</a></p></div></li>
 <li class="bai video">
       <a class="anh" href="/video/electron-cham-dong-co-quay/" tabindex="-1" aria-hidden="true"><img src="/anh/electron-cham-dong-co-quay.jpg" width="1280" height="720" alt="Cuộn dây đồng quay giữa hai cực nam châm, một cạnh bị đẩy lên, cạnh kia bị đẩy xuống" loading="lazy"><span class="nhan"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>4:07</span></a>
       <div><p class="loai">Video</p><h3><a href="/video/electron-cham-dong-co-quay/">Electron trôi rất chậm, sao động cơ vẫn quay?</a></h3><p class="hoi">Trong dây dẫn, electron trôi còn chậm hơn ốc sên bò. Vậy cái gì làm động cơ quay?</p></div></li>
@@ -180,14 +194,14 @@ a { color: var(--xanh); text-underline-offset: .2em; text-decoration-thickness: 
       <div><p class="loai">Video</p><h3><a href="/video/do-tu-truong-bang-can/">Đo từ trường bằng một cái cân</a></h3><p class="hoi">Không ai đặt thêm gì lên đĩa, chỉ bật dòng điện, mà số trên cân tăng lên. Cái gì vừa đè xuống?</p></div></li>
 <li class="bai video">
       <a class="anh" href="/video/nam-cham-roi-trong-ong-dong/" tabindex="-1" aria-hidden="true"><img src="/anh/nam-cham-roi-trong-ong-dong.jpg" width="1280" height="720" alt="Ống đồng dựng đứng trên giá thí nghiệm, bên cạnh là mặt cắt phóng to thấy viên nam châm đang rơi chậm bên trong, đồng hồ chỉ 5,88 s" loading="lazy"><span class="nhan"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:58</span></a>
-      <div><p class="loai">Video</p><h3><a href="/video/nam-cham-roi-trong-ong-dong/">Vì sao nam châm rơi chậm trong ống đồng?</a></h3><p class="hoi">Đồng không hút nam châm. Vậy sao viên nam châm rơi qua ống đồng lại lâu gấp khoảng 27 lần viên thép?</p></div></li>
+      <div><p class="loai">Video</p><h3><a href="/video/nam-cham-roi-trong-ong-dong/">Vì sao nam châm rơi chậm trong ống đồng?</a></h3><p class="hoi">Đồng không hút nam châm. Vậy sao viên nam châm rơi qua ống đồng lại lâu gấp khoảng 27 lần viên thép?</p></div></li>
 <li class="bai video">
       <a class="anh" href="/video/vi-sao-cuc-quang-gan-hai-cuc/" tabindex="-1" aria-hidden="true"><img src="/anh/vi-sao-cuc-quang-gan-hai-cuc.jpg" width="1280" height="720" alt="Cực quang xanh lục trên vịnh hẹp phủ tuyết ở Na Uy, soi bóng xuống mặt nước" loading="lazy"><span class="nhan"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:57</span></a>
       <div><p class="loai">Video, phần mở rộng về lực Lorentz</p><h3><a href="/video/vi-sao-cuc-quang-gan-hai-cuc/">Vì sao cực quang ở gần hai cực?</a></h3><p class="hoi">Na Uy thấy cực quang rất nhiều đêm trong năm, Việt Nam gần như không bao giờ. Vì sao?</p></div></li></ul></section>
   <section class="muc" id="hat-nhan"><h2>Vật lí hạt nhân</h2><ul class="luoi c1"><li class="bai video">
       <a class="anh" href="/video/mat-troi-chay-bang-gi/" tabindex="-1" aria-hidden="true"><img src="/anh/mat-troi-chay-bang-gi.jpg" width="1280" height="720" alt="Mặt Trời mọc trên sa mạc sau các kim tự tháp, với câu hỏi: Mặt Trời cháy bằng gì mà mãi chưa hết?" loading="lazy"><span class="nhan"><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0L13 7.5L0 15Z" fill="#17263a"/></svg>3:44</span></a>
-      <div><p class="loai">Video</p><h3><a href="/video/mat-troi-chay-bang-gi/">Mặt Trời cháy bằng gì mà mãi chưa hết?</a></h3><p class="hoi">Nếu là một khối than, Mặt Trời chỉ cháy được khoảng 5 000 năm. Vậy nó lấy năng lượng ở đâu suốt 4,6 tỉ năm?</p></div></li></ul></section>
-  <section class="muc sap"><h2>Chưa có bài</h2><ul><li>Vật lí nhiệt</li></ul></section>
+      <div><p class="loai">Video</p><h3><a href="/video/mat-troi-chay-bang-gi/">Mặt Trời cháy bằng gì mà mãi chưa hết?</a></h3><p class="hoi">Nếu là một khối than, Mặt Trời chỉ cháy được khoảng 5 000 năm. Vậy nó lấy năng lượng ở đâu suốt 4,6 tỉ năm?</p></div></li></ul></section>
+  
 </main>
 <footer class="cuoi"><div class="khung">
   <p>Mỗi thí nghiệm là một tệp duy nhất. Tải về máy là dùng được trong lớp không có mạng.</p>
