@@ -126,7 +126,7 @@ for (const l of LOP) {
 ${co.length ? `<nav class="muc-luc" aria-label="Chủ đề lớp ${l.lop}"><ul class="khung">${co.map((d) => `<li><a href="#${d.ma}">${d.ten}</a></li>`).join('')}</ul></nav>` : ''}
 <main class="khung cac-muc">${co.map((d, i) => `
   <section class="muc" id="${d.ma}"><h2>${d.ten}</h2><ul class="luoi ${cot(d.bai.length)}">${d.bai.map((b, k) => the(b, l.lop, !i && k < 2)).join('\n')}</ul></section>`).join('')}
-  ${chua.length ? `<section class="muc sap"><h2>Chưa có bài</h2><ul>${chua.map((d) => `<li>${d.ten}</li>`).join('')}</ul></section>` : ''}
+  ${chua.length ? `<section class="muc sap"><h2>Sẽ bổ sung</h2><ul>${chua.map((d) => `<li>${d.ten}</li>`).join('')}</ul></section>` : ''}
 </main>`, doc('lop.js')));
 }
 
@@ -135,7 +135,7 @@ const moi = [...VIDEO.map((b) => ({ ...b, loai: 'video' })), ...THI_NGHIEM.map((
 const o = (l) => `<li class="hang" style="--mau:${MAU[l.lop]}">
       ${hoaTiet(l.lop)}
       <h3><a href="/lop-${l.lop}/"><span>Lớp</span> ${l.lop}</a></h3><p>${dem(l.bai)}</p>
-      <ul>${l.chuDe.map((d) => `<li>${d.bai.length ? `<a href="/lop-${l.lop}/#${d.ma}">${d.ten}</a>` : `<span class="chua">${d.ten}</span>`}</li>`).join('')}</ul></li>`;
+      <ul>${l.chuDe.filter((d) => d.bai.length).map((d) => `<li><a href="/lop-${l.lop}/#${d.ma}">${d.ten.replace(/lượng riêng|làm quay|vật rắn|áp suất/g, (c) => c.replace(' ', '&nbsp;'))}</a></li>`).join('')}</ul></li>`; // chủ đề chưa có bài chỉ hiện ở cuối trang lớp
 ghi('index.html', khung({ ten: `${TRANG.ten}: thí nghiệm ảo và video cho cấp 2, cấp 3`, moTa: TRANG.moTa, duong: '/' }, `<div class="mo"><div class="khung">
   <h1><span>Đoán trước.</span> <span>Làm thử.</span> <span>Rồi xem vì sao.</span></h1>
   <p>${TRANG.moTa.replace(/cấp (\d)/g, 'cấp&nbsp;$1')}</p>
