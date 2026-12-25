@@ -1,0 +1,196 @@
+1
+00:00:00,000 --> 00:00:04,430
+Một tia sét dài vài km, ngoằn ngoèo từ đám mây xuống tới mặt đất.
+
+2
+00:00:05,332 --> 00:00:10,032
+Nó không đi thẳng, mà rẽ trái, rẽ phải, toả nhánh như rễ cây.
+
+3
+00:00:10,983 --> 00:00:12,893
+Có lúc nó đánh vào ngọn cây cao.
+
+4
+00:00:13,241 --> 00:00:16,271
+Có lúc lại đánh xuống bãi đất trống, ngay gần đó.
+
+5
+00:00:17,247 --> 00:00:19,226
+Vậy sét chọn đường như thế nào?
+
+6
+00:00:20,933 --> 00:00:24,783
+Trong đám mây dông, các hạt băng va vào nhau và trao đổi điện tích.
+
+7
+00:00:25,703 --> 00:00:28,413
+Phần dưới của mây thường tích rất nhiều điện tích âm.
+
+8
+00:00:30,066 --> 00:00:32,919
+Điện tích âm ấy đẩy electron trong đất ra xa,
+
+9
+00:00:32,919 --> 00:00:35,426
+làm mặt đất phía dưới mang điện dương.
+
+10
+00:00:36,394 --> 00:00:39,068
+Giữa mây và đất, xuất hiện một điện trường,
+
+11
+00:00:39,068 --> 00:00:42,074
+với hiệu điện thế có thể tới hàng trăm triệu V.
+
+12
+00:00:43,333 --> 00:00:45,283
+Bình thường, không khí cách điện.
+
+13
+00:00:46,179 --> 00:00:49,480
+Nhưng ở chỗ điện trường quá mạnh, cỡ 3 triệu V/m,
+
+14
+00:00:49,480 --> 00:00:53,129
+electron bị kéo nhanh tới mức đập vỡ các phân tử khí.
+
+15
+00:00:53,669 --> 00:00:56,629
+Không khí bị ion hoá, và trở thành dẫn điện.
+
+16
+00:00:58,483 --> 00:01:01,063
+Tia sét không bật ra một lần là tới đất.
+
+17
+00:01:01,903 --> 00:01:06,203
+Từ đáy mây, một luồng không khí dẫn điện dài dần xuống, từng bước một.
+
+18
+00:01:06,663 --> 00:01:10,113
+Mỗi bước vài chục mét, rồi dừng một chút, rồi đi tiếp.
+
+19
+00:01:11,066 --> 00:01:14,796
+Đầu luồng này mang nhiều điện tích, nên điện trường quanh đó rất mạnh.
+
+20
+00:01:15,700 --> 00:01:19,630
+Chỗ nào không khí bị đánh thủng trước, thì luồng dài ra về phía ấy.
+
+21
+00:01:20,583 --> 00:01:22,843
+Mà không khí không chỗ nào giống chỗ nào.
+
+22
+00:01:23,207 --> 00:01:27,667
+Mỗi bước đều có phần ngẫu nhiên, nên đường đi ngoằn ngoèo, toả ra nhiều nhánh.
+
+23
+00:01:28,603 --> 00:01:31,537
+Ta tính thử nhiều lần trên máy, cùng một đám mây,
+
+24
+00:01:31,537 --> 00:01:33,683
+mà lần nào cũng ra một đường khác.
+
+25
+00:01:34,750 --> 00:01:39,070
+Vậy là, ở trên cao, tia sét chưa hề biết nó sẽ đánh vào đâu.
+
+26
+00:01:40,833 --> 00:01:44,543
+Khi luồng dẫn điện xuống gần mặt đất, điện trường dưới đất tăng vọt.
+
+27
+00:01:45,447 --> 00:01:50,197
+Mạnh nhất là ở những chỗ nhọn và cao: ngọn cây, cột thép, mái nhà.
+
+28
+00:01:51,200 --> 00:01:54,070
+Ở các vật nhọn, điện tích dồn về phía đầu nhọn,
+
+29
+00:01:54,070 --> 00:01:56,910
+nên điện trường ở đó mạnh hơn hẳn xung quanh.
+
+30
+00:01:57,966 --> 00:02:02,766
+Từ những chỗ ấy, vài luồng dẫn điện nhỏ mọc ngược lên, như đưa tay ra đón.
+
+31
+00:02:03,718 --> 00:02:07,748
+Luồng nào chạm được luồng từ trên xuống trước, nơi đó bị sét đánh.
+
+32
+00:02:08,750 --> 00:02:12,900
+Nghĩa là, đích đến chỉ được quyết định ở khoảng vài chục mét cuối cùng.
+
+33
+00:02:13,820 --> 00:02:17,950
+Vật cao dễ bị đánh hơn, nhưng không phải lúc nào cũng là vật cao nhất.
+
+34
+00:02:19,666 --> 00:02:23,816
+Ngay khi hai luồng nối liền, điện tích ào xuống theo con đường vừa mở.
+
+35
+00:02:24,736 --> 00:02:29,166
+Dòng điện lên tới khoảng 30 000 A, và cả đường sét sáng rực lên.
+
+36
+00:02:30,183 --> 00:02:34,793
+Không khí trong đó nóng tới gần 30 000 °C, gấp 5 lần bề mặt Mặt Trời.
+
+37
+00:02:35,711 --> 00:02:38,891
+Nó nở ra đột ngột, và ta nghe thấy tiếng sấm.
+
+38
+00:02:39,849 --> 00:02:41,739
+Cột thu lôi dựa vào đúng điều này.
+
+39
+00:02:42,547 --> 00:02:46,445
+Một thanh kim loại nhọn, đặt cao hơn mái nhà, đón lấy tia sét,
+
+40
+00:02:46,445 --> 00:02:50,307
+rồi dẫn dòng điện xuống đất theo dây to, thay vì đi qua nhà.
+
+41
+00:02:52,216 --> 00:02:56,596
+Còn em, khi nghe tiếng sấm, hãy vào trong nhà hoặc trong ô tô.
+
+42
+00:02:57,500 --> 00:02:58,930
+Đừng đứng giữa đồng trống.
+
+43
+00:02:59,230 --> 00:03:02,703
+Và tuyệt đối không trú dưới gốc cây, vì cây cao dễ bị đánh,
+
+44
+00:03:02,703 --> 00:03:05,400
+dòng điện có thể phóng sang người đứng cạnh.
+
+45
+00:03:06,416 --> 00:03:07,846
+Em thử giải thích xem.
+
+46
+00:03:08,266 --> 00:03:13,436
+Vì sao ngồi trong ô tô vỏ kim loại, đóng kín cửa, thì khá an toàn khi có sét?
+
+47
+00:03:15,099 --> 00:03:17,629
+Tia sét không nhắm trước mục tiêu nào cả.
+
+48
+00:03:18,403 --> 00:03:20,773
+Nó đi từng bước, tới chỗ điện trường mạnh.
+
+49
+00:03:21,137 --> 00:03:25,117
+Và chỉ ở vài chục mét cuối, mặt đất mới đưa tay ra đón nó.
+

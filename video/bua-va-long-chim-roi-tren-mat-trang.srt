@@ -1,0 +1,212 @@
+1
+00:00:00,000 --> 00:00:06,630
+Năm 1971, trên Mặt Trăng, một nhà du hành tàu Apollo 15 giơ hai tay ra.
+
+2
+00:00:07,630 --> 00:00:09,130
+Một tay cầm chiếc búa.
+
+3
+00:00:09,430 --> 00:00:11,450
+Tay kia cầm một chiếc lông chim.
+
+4
+00:00:12,233 --> 00:00:16,123
+Chiếc búa nặng hơn 1 kg, còn chiếc lông thì nhẹ tênh.
+
+5
+00:00:17,027 --> 00:00:19,046
+Rồi cả hai được thả ra cùng một lúc.
+
+6
+00:00:19,850 --> 00:00:22,570
+Chúng rơi cạnh nhau, và chạm đất cùng một lúc.
+
+7
+00:00:23,530 --> 00:00:25,920
+Vì sao vật nặng lại không rơi nhanh hơn?
+
+8
+00:00:28,216 --> 00:00:30,516
+Thử ở nhà, em sẽ thấy khác hẳn.
+
+9
+00:00:31,324 --> 00:00:35,314
+Búa rơi xuống ngay, còn lông chim thì chao lượn mãi mới tới sàn.
+
+10
+00:00:36,099 --> 00:00:37,857
+Vì vậy, suốt gần 2 000 năm,
+
+11
+00:00:37,857 --> 00:00:41,209
+người ta tin rằng vật càng nặng thì rơi càng nhanh.
+
+12
+00:00:42,177 --> 00:00:44,347
+Nghe rất hợp lí, nhưng không đúng.
+
+13
+00:00:45,483 --> 00:00:47,543
+Em lấy hai tờ giấy giống hệt nhau.
+
+14
+00:00:47,891 --> 00:00:51,741
+Một tờ để phẳng, một tờ vo tròn thật chặt, rồi thả cùng lúc.
+
+15
+00:00:52,645 --> 00:00:56,005
+Tờ vo tròn chạm đất trước, dù hai tờ nặng bằng nhau.
+
+16
+00:00:56,537 --> 00:00:58,467
+Vậy thủ phạm không phải là cân nặng.
+
+17
+00:01:00,033 --> 00:01:03,393
+Trước hết, hãy bỏ không khí đi, chỉ còn lại trọng lực.
+
+18
+00:01:04,265 --> 00:01:07,235
+Giả sử chiếc búa nặng gấp 1 000 lần chiếc lông.
+
+19
+00:01:07,631 --> 00:01:10,811
+Khi ấy, Trái Đất cũng kéo búa mạnh gấp 1 000 lần.
+
+20
+00:01:11,600 --> 00:01:15,210
+Nhưng khối lượng càng lớn, thì càng khó làm vật thay đổi vận tốc.
+
+21
+00:01:16,114 --> 00:01:18,964
+Búa khó tăng tốc hơn chiếc lông đúng 1 000 lần.
+
+22
+00:01:19,310 --> 00:01:21,240
+Hai điều ấy bù cho nhau vừa khít.
+
+23
+00:01:22,383 --> 00:01:26,133
+Theo định luật II Newton, gia tốc bằng lực chia cho khối lượng.
+
+24
+00:01:27,037 --> 00:01:28,617
+Trọng lực bằng m·g.
+
+25
+00:01:28,933 --> 00:01:32,823
+Chia cho m, khối lượng bị triệt tiêu, và chỉ còn lại g.
+
+26
+00:01:33,966 --> 00:01:37,766
+Vậy khi chỉ có trọng lực, mọi vật rơi với cùng một gia tốc.
+
+27
+00:01:38,670 --> 00:01:40,410
+Nặng hay nhẹ đều như nhau.
+
+28
+00:01:41,550 --> 00:01:43,320
+Bây giờ, trả lại không khí.
+
+29
+00:01:44,096 --> 00:01:48,146
+Vật rơi phải rẽ không khí ra, nên bị một lực cản đẩy ngược lên.
+
+30
+00:01:48,606 --> 00:01:51,006
+Rơi càng nhanh, lực cản càng lớn.
+
+31
+00:01:51,800 --> 00:01:54,801
+Với chiếc búa, lực cản nhỏ xíu so với trọng lực,
+
+32
+00:01:54,801 --> 00:01:57,280
+nên nó rơi gần như không bị ảnh hưởng.
+
+33
+00:01:58,067 --> 00:02:00,397
+Chiếc lông thì vừa nhẹ, vừa xoè rộng.
+
+34
+00:02:01,235 --> 00:02:04,185
+Mới rơi một chút, lực cản đã lớn bằng trọng lực.
+
+35
+00:02:04,541 --> 00:02:07,531
+Hai lực cân bằng, và chiếc lông không nhanh thêm được nữa.
+
+36
+00:02:07,893 --> 00:02:09,643
+Nó rơi chậm, đều đều.
+
+37
+00:02:11,183 --> 00:02:13,403
+Mặt Trăng thì gần như không có không khí.
+
+38
+00:02:13,767 --> 00:02:16,707
+Không có lực cản, nên lông chim rơi y như búa.
+
+39
+00:02:17,563 --> 00:02:20,763
+Thí nghiệm năm ấy đã cho cả thế giới nhìn thấy điều này.
+
+40
+00:02:21,916 --> 00:02:24,266
+Nhưng hai vật rơi chậm hơn ở Trái Đất.
+
+41
+00:02:25,210 --> 00:02:28,970
+Vì gia tốc rơi trên Mặt Trăng chỉ bằng khoảng 1/6 ở đây.
+
+42
+00:02:29,783 --> 00:02:34,313
+Từ độ cao 1,6 m, trên Trái Đất, búa rơi mất gần 0,6 giây.
+
+43
+00:02:34,925 --> 00:02:37,905
+Còn trên Mặt Trăng, mất khoảng 1,4 giây.
+
+44
+00:02:39,050 --> 00:02:41,090
+Cũng không cần lên tận Mặt Trăng.
+
+45
+00:02:41,882 --> 00:02:44,756
+Hút hết không khí trong một ống thuỷ tinh kín,
+
+46
+00:02:44,756 --> 00:02:48,452
+lông chim và viên bi sẽ rơi cạnh nhau, ngay trong lớp học.
+
+47
+00:02:50,216 --> 00:02:51,536
+Em thử làm ngay nhé.
+
+48
+00:02:51,836 --> 00:02:56,526
+Đặt một mảnh giấy nhỏ lên mặt quyển sách, giữ quyển sách nằm ngang, rồi thả.
+
+49
+00:02:57,462 --> 00:03:01,682
+Đoán xem, mảnh giấy rơi cùng quyển sách, hay bị bỏ lại phía sau?
+
+50
+00:03:03,066 --> 00:03:06,156
+Vật nặng rơi nhanh hơn, là điều mắt ta thấy hằng ngày.
+
+51
+00:03:07,148 --> 00:03:10,538
+Nhưng muốn biết vì sao, phải tách riêng từng lực ra mà xem.
+
+52
+00:03:11,983 --> 00:03:15,243
+Bỏ không khí đi, chiếc búa và chiếc lông rơi như nhau.
+
+53
+00:03:16,115 --> 00:03:18,365
+Nặng hay nhẹ, không quan trọng nữa.
+

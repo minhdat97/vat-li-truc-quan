@@ -1,0 +1,232 @@
+1
+00:00:00,000 --> 00:00:03,199
+Ở tâm Mặt Trời, nhiệt độ lên tới 15 triệu độ.
+
+2
+00:00:03,612 --> 00:00:06,452
+Có những nơi trong vũ trụ còn nóng hơn thế nhiều lần.
+
+3
+00:00:07,444 --> 00:00:08,704
+Còn lạnh thì sao?
+
+4
+00:00:09,767 --> 00:00:12,317
+Ngăn đá tủ lạnh lạnh khoảng −18 °C.
+
+5
+00:00:12,697 --> 00:00:17,256
+Nơi lạnh nhất từng đo được trên mặt đất, ở Nam Cực, là −89 °C.
+
+6
+00:00:18,225 --> 00:00:20,615
+Liệu có thể lạnh mãi, lạnh mãi không?
+
+7
+00:00:21,667 --> 00:00:23,107
+Câu trả lời là không.
+
+8
+00:00:23,867 --> 00:00:26,047
+Có một nhiệt độ mà không gì lạnh hơn được.
+
+9
+00:00:26,427 --> 00:00:29,517
+Và người ta tìm ra nó từ một bình khí rất bình thường.
+
+10
+00:00:31,733 --> 00:00:35,303
+Lấy một bình thuỷ tinh kín chứa khí, nối với áp kế.
+
+11
+00:00:35,715 --> 00:00:38,475
+Thể tích khí không đổi, ta chỉ thay đổi nhiệt độ.
+
+12
+00:00:39,341 --> 00:00:41,751
+Nhúng bình vào nước sôi, áp suất tăng.
+
+13
+00:00:42,099 --> 00:00:44,159
+Nhúng vào nước đá, áp suất giảm.
+
+14
+00:00:50,266 --> 00:00:52,116
+Ghi từng cặp số lên đồ thị.
+
+15
+00:00:52,908 --> 00:00:54,918
+Các điểm nằm trên một đường thẳng.
+
+16
+00:00:55,733 --> 00:00:58,088
+Thay bằng khí khác, hoặc cho ít khí hơn,
+
+17
+00:00:58,088 --> 00:01:01,283
+ta được những đường thẳng khác, dốc nhiều hay dốc ít.
+
+18
+00:01:02,403 --> 00:01:06,443
+Nhưng nếu kéo dài tất cả về phía lạnh, chúng gặp nhau tại cùng một điểm.
+
+19
+00:01:07,250 --> 00:01:09,030
+Tại đó, áp suất bằng 0.
+
+20
+00:01:09,346 --> 00:01:12,936
+Và nhiệt độ là −273,15 °C.
+
+21
+00:01:15,000 --> 00:01:16,570
+Vì sao lại có điểm ấy?
+
+22
+00:01:17,710 --> 00:01:19,470
+Hãy nhìn vào bên trong bình khí.
+
+23
+00:01:19,801 --> 00:01:23,062
+Các phân tử bay loạn xạ, liên tục đập vào thành bình.
+
+24
+00:01:23,474 --> 00:01:26,124
+Vô số cú va chạm ấy tạo ra áp suất.
+
+25
+00:01:26,933 --> 00:01:29,353
+Khí càng nóng, phân tử bay càng nhanh.
+
+26
+00:01:30,160 --> 00:01:33,675
+Nhiệt độ chính là thước đo động năng trung bình của các phân tử,
+
+27
+00:01:33,675 --> 00:01:35,501
+khi chúng chuyển động hỗn loạn.
+
+28
+00:01:36,317 --> 00:01:39,097
+Làm lạnh, tức là lấy bớt động năng ấy đi.
+
+29
+00:01:39,937 --> 00:01:43,707
+Phân tử chậm dần, va chạm yếu dần, áp suất giảm dần.
+
+30
+00:01:44,517 --> 00:01:46,707
+Mà động năng thì không thể nhỏ hơn 0.
+
+31
+00:01:47,530 --> 00:01:51,801
+Khi đã lấy hết phần có thể lấy, thì không còn gì để làm lạnh thêm nữa.
+
+32
+00:01:52,363 --> 00:01:55,693
+Nóng không có giới hạn trên như vậy, nhưng lạnh thì có đáy.
+
+33
+00:01:57,750 --> 00:02:00,160
+Đáy ấy gọi là độ 0 tuyệt đối.
+
+34
+00:02:00,968 --> 00:02:03,190
+Nhà vật lí Kelvin lấy nó làm mốc,
+
+35
+00:02:03,190 --> 00:02:06,348
+và lập ra một thang nhiệt độ mới bắt đầu từ 0.
+
+36
+00:02:07,150 --> 00:02:11,710
+Mỗi độ trong thang Kelvin bằng đúng 1 °C, chỉ khác điểm xuất phát.
+
+37
+00:02:12,630 --> 00:02:15,290
+Nước đá tan ở 273 K.
+
+38
+00:02:15,686 --> 00:02:17,866
+Căn phòng của em, khoảng 300 K.
+
+39
+00:02:18,667 --> 00:02:21,237
+Dùng thang này, công thức trở nên rất gọn.
+
+40
+00:02:22,061 --> 00:02:25,801
+Giữ nguyên thể tích, áp suất tỉ lệ thuận với nhiệt độ tuyệt đối.
+
+41
+00:02:26,245 --> 00:02:29,975
+Nhiệt độ tuyệt đối tăng gấp đôi, thì áp suất cũng tăng gấp đôi.
+
+42
+00:02:32,033 --> 00:02:35,323
+Thật ra, khí thật không giữ được đường thẳng tới tận cùng.
+
+43
+00:02:36,195 --> 00:02:38,365
+Trước khi tới đó, nó đã hoá lỏng.
+
+44
+00:02:38,713 --> 00:02:41,793
+Khí nitrogen hoá lỏng ở −196 °C.
+
+45
+00:02:42,341 --> 00:02:44,961
+Vì thế, ta phải kéo dài đường thẳng ra.
+
+46
+00:02:45,766 --> 00:02:49,206
+Ngay cả khoảng không giữa các thiên hà cũng không lạnh tới đáy.
+
+47
+00:02:50,044 --> 00:02:55,704
+Nó vẫn còn khoảng 2,7 K, là hơi ấm còn sót lại từ thuở vũ trụ mới ra đời.
+
+48
+00:02:56,516 --> 00:02:57,959
+Trong phòng thí nghiệm,
+
+49
+00:02:57,959 --> 00:03:01,687
+người ta đã làm lạnh một đám nguyên tử tới sát độ 0 tuyệt đối,
+
+50
+00:03:01,687 --> 00:03:04,036
+chỉ còn cách chưa tới một phần tỉ độ.
+
+51
+00:03:05,036 --> 00:03:07,576
+Rất gần, nhưng chưa bao giờ chạm tới.
+
+52
+00:03:07,924 --> 00:03:11,804
+Vật lí cho biết, ta chỉ có thể tới gần mãi, chứ không tới được.
+
+53
+00:03:13,866 --> 00:03:14,986
+Em thử nghĩ xem.
+
+54
+00:03:15,270 --> 00:03:18,510
+Hôm qua trời 10 °C, hôm nay 20 °C.
+
+55
+00:03:19,382 --> 00:03:22,302
+Có thể nói hôm nay nóng gấp đôi hôm qua không?
+
+56
+00:03:24,166 --> 00:03:27,836
+Nóng hay lạnh, là chuyện các phân tử chuyển động nhanh hay chậm.
+
+57
+00:03:28,724 --> 00:03:30,234
+Nhanh thì có thể nhanh mãi.
+
+58
+00:03:30,670 --> 00:03:33,890
+Nhưng chậm, thì chỉ chậm được tới một mức mà thôi.
+
