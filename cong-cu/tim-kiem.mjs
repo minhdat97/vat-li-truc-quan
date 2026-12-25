@@ -1,5 +1,17 @@
 // Từ khoá thêm cho ô tìm kiếm: những từ người dùng hay gõ mà tên, câu hỏi, mô tả của bài không có.
 export const TU_KHOA = {
+  'he-mat-troi': 'hành tinh, quỹ đạo, Thuỷ tinh, Kim tinh, Hoả tinh, Mộc tinh, Thổ tinh, Ngân Hà, thiên văn, Kepler',
+  'chuyen-hoa-nang-luong': 'bảo toàn năng lượng, hao phí, tua bin, máy phát điện, pin mặt trời, đèn LED, tiết kiệm điện',
+  'do-khoi-luong-rieng': 'khối lượng, thể tích, ống đong, bình chia độ, cân, mật độ, D = m/V',
+  'dien-tro-cua-day-dan': 'điện trở suất, tiết diện, chiều dài dây, nicrom, constantan, định luật Ohm, ôm',
+  'luc-va-chuyen-dong': 'định luật Newton, quán tính, gia tốc, khối lượng, F = ma, đệm khí, cổng quang',
+  'tong-hop-va-phan-tich-luc': 'hợp lực, quy tắc hình bình hành, vectơ, lực thành phần, cân bằng lực, lực đồng quy',
+  'con-lac-va-cong-huong': 'con lắc đơn, dao động tắt dần, dao động cưỡng bức, cộng hưởng, chu kì, tần số riêng',
+  'song-ngang-va-song-doc': 'bước sóng, tần số, tốc độ truyền sóng, chu kì, biên độ, lò xo, động đất, sóng cơ',
+  'giao-thoa-song-nuoc': 'hiệu đường đi, cực đại, cực tiểu, hai nguồn kết hợp, bước sóng, vân giao thoa',
+  'dinh-luat-coulomb': 'lực điện, lực tương tác điện, điện tích, cân xoắn, lực hút, lực đẩy, hằng số điện',
+  'ran-long-khi-va-chuyen-dong-brown': 'động học phân tử, cấu trúc chất, nóng chảy, hoá hơi, khuếch tán, phấn hoa, phân tử',
+  'nang-luong-lien-ket-hat-nhan': 'độ hụt khối, E = mc², phân hạch, tổng hợp hạt nhân, nucleon, proton, neutron, MeV',
   'luc-ma-sat': 'ma sát nghỉ, ma sát trượt, ma sát lăn, lực kế, phanh xe, quán tính', 'vi-sao-co-ngay-va-dem': 'Trái Đất tự quay, Mặt Trời mọc lặn, múi giờ, thiên văn',
   'no-vi-nhiet': 'dãn nở, giãn nở, sự nở, băng kép, đường ray, nhiệt độ', 'lang-kinh-va-mau-sac': 'tán sắc, quang phổ, kính lọc màu, màu của vật, ánh sáng trắng, đơn sắc',
   'tu-dien': 'điện dung, fara, nạp phóng, năng lượng điện trường, ghép tụ', 'ban-hat-alpha-vao-la-vang': 'Rutherford, mẫu nguyên tử, tán xạ alpha, hạt nhân, cấu tạo nguyên tử',
