@@ -209,6 +209,7 @@ header { align-items: center; } header h1, header nav { align-self: end; }
 .k-vach [aria-current], .k-chang [aria-current] { background: var(--muc); border-color: var(--muc); color: #fff; }
 .k-chang { justify-self: stretch; } .k-chang li { flex: 1; } .k-chang button { width: 100%; padding: 6px 4px; white-space: nowrap; }
 .k-lua { display: grid; gap: 8px; } .k-lua button { text-align: left; min-height: 46px; } .k-lua [aria-pressed=true] { border-color: var(--xanh); box-shadow: inset 0 0 0 1px var(--xanh); font-weight: 600; }
+.k-lua button:disabled { opacity: 1; color: var(--muc-nhat); background: transparent; cursor: default; } .k-lua button[aria-pressed=true]:disabled { color: var(--muc); background: #fff; }
 .k-ket { display: grid; gap: 14px; } .k-ket .k-chua { color: var(--muc-nhat); } .k-ket .k-co { padding-left: 12px; border-left: 3px solid var(--dung); }
 .k-ket li > p:first-child { font-weight: 600; }
 .nho-trong { border-top: 1px solid var(--ke); padding-top: 12px; }
@@ -1543,15 +1544,18 @@ main { min-height: calc(100vh - 60px); }
     const de = tao('details', 'du-so', `<summary>${t}</summary>`); h.after(de); de.append(...k); h.classList.add('an-han', 'da-gon');
   }));
   let ch = 0, q = 0;
+  // Câu đã có kết quả thì khoá dự đoán. Nhớ lại để xoá số liệu rồi cũng không đoán lại được; tải lại trang mới làm lại từ đầu.
+  const daKhoa = new Set(), khoa = (c) => daMo() && (c.xong || daKhoa.has(che() + '|' + c.k));
   function veDo() {
     if (!daMo()) ch = 0;
     const C = cau(), n = C.filter((c) => c.xong).length; q = Math.min(q, C.length - 1);
     thay(thanh, ['Dự đoán', 'Đo', 'Kết luận'].map((t, i) => `<li><button type="button" data-ch="${i}" ${i === ch ? 'aria-current="step"' : ''} ${i && !daMo() ? 'disabled' : ''}>${i + 1}. ${t}${i === 2 && daMo() ? ` <small>${n}/${C.length}</small>` : ''}</button></li>`).join(''));
     sau.forEach((x) => x.classList.toggle('k-an-do', ch !== 1)); document.body.dataset.chang = ch;
     if (ch === 0) {
-      const c = C[q];
-      thay(hop2, `<p class="k-dem">Câu ${q + 1} trên ${C.length}</p><p class="k-viec">${c.hoi}${/[?….:]$/.test(c.hoi.replace(/<[^>]*>/g, '').trim()) ? '' : '…'}</p><div class="k-lua">${c.chon.map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${c.gt === v}">${t}</button>`).join('')}</div>
-        <div class="k-hang">${q ? '<button type="button" class="link" data-lui>Câu trước</button>' : ''}${daMo() ? '' : '<button type="button" class="link" data-bo>Bỏ qua, đo luôn</button>'}</div>`);
+      const c = C[q], k = khoa(c);
+      thay(hop2, `<p class="k-dem">Câu ${q + 1} trên ${C.length}</p><p class="k-viec">${c.hoi}${/[?….:]$/.test(c.hoi.replace(/<[^>]*>/g, '').trim()) ? '' : '…'}</p><div class="k-lua">${c.chon.map(([v, t]) => `<button type="button" data-v="${v}" aria-pressed="${c.gt === v}" ${k ? 'disabled' : ''}>${t}</button>`).join('')}</div>
+        ${k ? '<p class="k-dem k-khoa">Đã có kết quả nên không đổi dự đoán được nữa. Muốn đoán lại, hãy tải lại trang.</p>' : ''}
+        <div class="k-hang">${q ? '<button type="button" class="link" data-lui>Câu trước</button>' : ''}${k && q < C.length - 1 ? '<button type="button" class="link" data-toi>Câu sau</button>' : ''}${daMo() ? '' : '<button type="button" class="link" data-bo>Bỏ qua, đo luôn</button>'}</div>`);
     } else if (ch === 1) {
       const c = C.find((x) => !x.xong);
       thay(hop2, !c ? '<p class="k-viec">Đủ số liệu rồi. Xem em đoán đúng mấy câu.</p><div class="k-hang"><button type="button" class="chinh" data-ch="2">Xem kết luận</button></div>'
@@ -1565,13 +1569,13 @@ main { min-height: calc(100vh - 60px); }
   dich.onclick = (e) => {
     const n = e.target.closest('button'); if (!n || n.disabled) return; const d = n.dataset; thoiChi();
     if (d.ch) { ch = +d.ch; q = 0; veDo(); }
-    else if (d.v !== undefined) { const C = cau(); C[q].dat(d.v); if (q < C.length - 1) q++; else ch = 1; veDo(); }
-    else if ('lui' in d) { q--; veDo(); } else if ('bo' in d) { $('#bo-qua').click(); ch = 1; veDo(); } else if (d.chi) chi(theo(D.viec)[+d.chi].chi);
+    else if (d.v !== undefined) { const C = cau(); if (khoa(C[q])) { veDo(); return; } C[q].dat(d.v); if (q < C.length - 1) q++; else ch = 1; veDo(); }
+    else if ('lui' in d) { q--; veDo(); } else if ('toi' in d) { q++; veDo(); } else if ('bo' in d) { $('#bo-qua').click(); ch = 1; veDo(); } else if (d.chi) chi(theo(D.viec)[+d.chi].chi);
   };
-  let hen = 0; const goi = () => { if (!hen) hen = setTimeout(() => { hen = 0; veDo(); }, 120); };
+  let hen = 0; const goi = () => { if (!hen) hen = setTimeout(() => { hen = 0; if (daMo()) cau().forEach((c) => c.xong && daKhoa.add(che() + '|' + c.k)); veDo(); }, 120); };
   const nhin = new MutationObserver(goi); [cu, ...sau].forEach((x) => nhin.observe(x, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['hidden'] }));
   let canh = che();
-  new MutationObserver(() => { thoiChi(); if (che() !== canh) { canh = che(); b = q = 0; ch = daMo() ? Math.min(ch, 1) : 0; veBuoc(); } veDo(); }).observe(document.body, { attributes: true, attributeFilter: ['data-the', ...(D.che ? ['data-' + D.che] : [])] });
+  new MutationObserver(() => { thoiChi(); if (che() !== canh) { canh = che(); clearTimeout(hen); hen = 0; goi(); b = q = 0; ch = daMo() ? Math.min(ch, 1) : 0; veBuoc(); } veDo(); }).observe(document.body, { attributes: true, attributeFilter: ['data-the', ...(D.che ? ['data-' + D.che] : [])] });
   veDo();
 
   // ---- Màn hẹp: thẻ dẫn nằm ngay dưới hình, trên các nút
