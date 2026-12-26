@@ -1,5 +1,10 @@
 // Từ khoá thêm cho ô tìm kiếm: những từ người dùng hay gõ mà tên, câu hỏi, mô tả của bài không có.
 export const TU_KHOA = {
+  'truong-hap-dan-va-ve-tinh': 'lực hấp dẫn, cường độ trường hấp dẫn, thế hấp dẫn, vệ tinh địa tĩnh, tốc độ vũ trụ cấp 1, trạm vũ trụ, trọng lực, Newton',
+  'may-bien-ap': 'biến thế, cuộn sơ cấp, cuộn thứ cấp, số vòng dây, truyền tải điện, hao phí, cảm ứng điện từ, tăng áp, hạ áp',
+  'chinh-luu-dong-dien-xoay-chieu': 'diode, đi-ốt, chỉnh lưu nửa chu kì, chỉnh lưu cả chu kì, cầu diode, tụ lọc, cục sạc, đường đặc trưng vôn – ampe, máy hiện sóng',
+  'hieu-ung-quang-dien': 'photon, lượng tử ánh sáng, công thoát, giới hạn quang điện, Einstein, Planck, hiệu điện thế hãm, electron, tế bào quang điện',
+  'quang-pho-hydrogen': 'quang phổ vạch, vạch phát xạ, vạch hấp thụ, mức năng lượng, photon, Bohr, Balmer, helium, neon, ánh sáng sao, hiđrô',
   'he-mat-troi': 'hành tinh, quỹ đạo, Thuỷ tinh, Kim tinh, Hoả tinh, Mộc tinh, Thổ tinh, Ngân Hà, thiên văn, Kepler',
   'chuyen-hoa-nang-luong': 'bảo toàn năng lượng, hao phí, tua bin, máy phát điện, pin mặt trời, đèn LED, tiết kiệm điện',
   'do-khoi-luong-rieng': 'khối lượng, thể tích, ống đong, bình chia độ, cân, mật độ, D = m/V',
